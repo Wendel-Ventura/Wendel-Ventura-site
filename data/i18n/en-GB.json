@@ -1,0 +1,1032 @@
+{
+ "_leia": "Tradução de fonte.json (inglês britânico, en-GB).",
+ "ui": {
+  "cert.alt": "Course certificate",
+  "certs.lead": "{n} completed courses, {h} hours in total, each with the original certificate for you to check. Course names appear exactly as they do on the certificate.",
+  "certs.todas": "All areas",
+  "certs.todos": "All topics",
+  "certs.vazio": "No courses match this filter. Clear the search or pick another area or topic.",
+  "ct.conversa": "start a chat",
+  "ct.copiar": "click to copy",
+  "ct.perfil": "open profile",
+  "ct.repos": "see repositories",
+  "cursos.001": "Skip to content",
+  "cursos.002": "Back to CVs",
+  "cursos.003": "ls certificates/",
+  "cursos.004": "Certificates",
+  "cursos.005": "Completed courses, each with the original certificate for you to check.",
+  "cursos.006": "Search courses",
+  "cursos.007": "Close",
+  "cursos.008": "Open PDF",
+  "cursos.009": "Ventura Analytics, back to home",
+  "cursos.010": "Search by course name",
+  "cursos.011": "Filter by field",
+  "cursos.012": "Filter by topic",
+  "cv.001": "Back to site",
+  "cv.002": "Version",
+  "cv.003": "Download PDF",
+  "cv.004": "Loading…",
+  "cv.005": "CV version",
+  "cv.baixar": "Download PDF",
+  "cv.cert.todos": "See all certificates for this area",
+  "cv.cert.vazio": "No certificates specific to this area.",
+  "cv.cert.ver": "View certificate:",
+  "cv.h.certs": "certificates for this area",
+  "cv.h.proj": "projects that back it up",
+  "cv.h.skills": "skills",
+  "cv.h.skills.dica": "click to see where it shows up",
+  "cv.h.xp": "experience",
+  "cv.h.xp.dica": "most recent first",
+  "cv.lang": "Language",
+  "cv.lang.aria": "Language",
+  "cv.ler": "Read the full version",
+  "cv.log": "{e} jobs, {t} highlights, {p} projects, {c} certificates",
+  "cv.log.pronto": "ready",
+  "cv.prev.area": "area",
+  "cv.prev.certs": "certificates",
+  "cv.prev.projetos": "projects that back it up",
+  "cv.prev.skills": "skills",
+  "cv.prev.topicos": "experience highlights",
+  "cv.skill.achou": "{lista} in this version.",
+  "cv.skill.semmencao": "listed as a skill, but not mentioned directly in this version's highlights. See the general version or the certificates.",
+  "cv.tipo": "CV",
+  "emp.fundada": "founded in",
+  "erro.dados": "Couldn't load the site data. Open it through the local server (python -m http.server) or",
+  "erro.pdf": "download the CV as a PDF",
+  "hero.fonte.banco": "database",
+  "hero.fonte.dw": "data warehouse",
+  "idi.escrita": "Written work, with translation support",
+  "idi.fala": "I speak and work in",
+  "idi.titulo": "Languages",
+  "index.001": "~/projects/<b>adiante</b>/case.md",
+  "index.002": "The project started as a single repository, with frontend and backend together. <strong>I started this codebase in June 2026</strong>: authentication, roles and hierarchy, users, audit logging, self-service tools and lookups. During the infrastructure phase, we split the code into two repositories so each part could be deployed separately.",
+  "index.003": "After the split, I was the main author of <strong>collections and renegotiation, coupons, the dashboard and Redshift views, access groups, multiple roles per user, bulk download and invoice approval</strong>. Other developers led corporate SSO, the migration to Lambda, the deploy pipeline and the credit and partnerships modules. Everything goes through pull requests, code review and CI.",
+  "index.004": "Skip to content",
+  "index.005": "CVs",
+  "index.006": "Adiante case study",
+  "index.007": "Projects",
+  "index.008": "Career",
+  "index.009": "Services",
+  "index.010": "Certificates",
+  "index.011": "Contact",
+  "index.012": "Home",
+  "index.013": "CVs",
+  "index.014": "Projects",
+  "index.015": "Career",
+  "index.016": "Learning",
+  "index.017": "Services",
+  "index.018": "About",
+  "index.019": "Contact",
+  "index.020": "Data engineering, automation and systems for the people who run the business.",
+  "index.021": "Every day I reconcile datasets, dig through logs on AWS, write SQL and turn manual routines into workflows with validation and logging. Through Ventura Analytics, I do the same for other companies.",
+  "index.022": "Choose an area",
+  "index.023": "See the Adiante case study",
+  "index.024": "reconciled",
+  "index.025": "mismatches",
+  "index.026": "simulation · click the background to send records",
+  "index.027": "cv --area",
+  "index.028": "One CV for each area",
+  "index.029": "The facts are the same in every version. What changes is what comes first, what gets left out and which certificates count. Click a skill to see where it shows up.",
+  "index.030": "Which area of my experience would you like to explore?",
+  "index.031": "Loading…",
+  "index.032": "download the CV as a PDF",
+  "index.033": "ls projects/",
+  "index.034": "Projects and deliverables",
+  "index.035": "Professional work, freelance work through Ventura Analytics, my own products and course projects, each labelled for what it is.",
+  "index.036": "git log --career",
+  "index.037": "Career",
+  "index.038": "From budgeting and HR data to operations engineering at a credit and investment group.",
+  "index.039": "git checkout -b next",
+  "index.040": "Where I'm headed",
+  "index.041": "What I'm studying now and the projects that come next. It's kept apart from my experience on purpose: this is learning in progress, not delivered work.",
+  "index.042": "Upcoming projects",
+  "index.043": "ventura-analytics --services",
+  "index.044": "What I do for companies",
+  "index.045": "Through Ventura Analytics, I work with companies that need to organise their data, automate routines or get a tool of their own. You talk directly to the person doing the work.",
+  "index.046": "Request a quote on WhatsApp",
+  "index.047": "whoami",
+  "index.048": "About",
+  "index.049": "I started as an apprentice in budget management at Grupo Casas Bahia, then moved into HR data, metrics at Tok&Stok and people analytics at Allied Brasil. Since 2025 I've been at Grupo GCB, where operations, data and engineering meet.",
+  "index.050": "What drives me is taking a routine out of spreadsheets and direct database access and putting it into a workflow with validation, permissions and logging. In August 2025 I founded Ventura Analytics to do this work with other companies too.",
+  "index.051": "See the certificates",
+  "index.052": "ping wendel",
+  "index.053": "Shall we",
+  "index.054": "talk?",
+  "index.055": "For projects, job opportunities or a conversation about data and automation.",
+  "index.056": "handcrafted in HTML, CSS and JavaScript",
+  "index.057": "Skip animation",
+  "index.058": "Close",
+  "index.059": "case --adiante",
+  "index.060": "Adiante admin panel",
+  "index.061": "A team project at Grupo GCB. I cover the problem, what the panel does, what I delivered and what's still open. Partner names, data and internal addresses are left out.",
+  "index.062": "Adiante advances receivables and extends credit to businesses. Approving invoices, adjusting charges, looking up clients and handling renegotiations depended on direct database access, local scripts and several separate systems.",
+  "index.063": "There was no single place where each person saw only what they were allowed to do and where every action was recorded. In financial operations, a duplicate click or an overly broad permission turns into a loss. The answer was an internal web panel with self-service tools, lookups, client profiles, credit and collections, behind corporate login, access control and audit logging.",
+  "index.064": "period",
+  "index.065": "to date",
+  "index.066": "self-service tools live",
+  "index.067": "operational actions",
+  "index.068": "test files",
+  "index.069": "93 backend, 36 frontend",
+  "index.070": "recorded decisions",
+  "index.071": "ADRs in the repository",
+  "index.072": "simulator · approve a renegotiation agreement",
+  "index.073": "Approve agreement",
+  "index.074": "Double-click",
+  "index.075": "No permission",
+  "index.076": "Path of a request through the panel",
+  "index.077": "The browser sends the action to the NestJS API, which runs authentication, role and group checks, an atomic lock and audit logging before calling the receivables core. Analytical reads go to Redshift, and state lives in PostgreSQL.",
+  "index.078": "Hover over or focus each step to see what it does. The buttons run three panel scenarios.",
+  "index.079": "Swipe the diagram sideways to see all of it.",
+  "index.080": "audit log",
+  "index.081": "0 events",
+  "index.082": "No events yet. Run a scenario.",
+  "index.083": "Frontend and backend deliverables",
+  "index.084": "frontend",
+  "index.085": "Collections and renegotiation: debtor search, settlement proposals via PIX or boleto, an approval queue and history.",
+  "index.086": "Coupons with paginated search and bulk deactivation.",
+  "index.087": "Dashboard with metrics and daily series built on a reusable chart kit.",
+  "index.088": "Management of users, roles, access groups and audit logs.",
+  "index.089": "Bulk document download, zipped right in the browser.",
+  "index.090": "Forms validated with Zod before they reach the API.",
+  "index.091": "backend",
+  "index.092": "Renegotiation with an atomic lock (pending to processing) to prevent duplicate approvals.",
+  "index.093": "Access groups that combine role, group and direct permissions, with deny by default.",
+  "index.094": "Role hierarchy: admins can only manage the people below them.",
+  "index.095": "Audit logging of successes, errors, denials and alerts, including denied attempts and failed logins, without ever storing passwords.",
+  "index.096": "Redshift views feeding the dashboard without touching the transactional database.",
+  "index.097": "Integration with n8n workflows using parameterised SQL.",
+  "index.098": "What's done",
+  "index.099": "implemented",
+  "index.100": "Corporate SSO, roles and hierarchy, access groups, audit logging, self-service tools, lookups with export, client profiles, dashboard, collections and renegotiation, coupons, bulk credit via spreadsheet, partnerships and settings.",
+  "index.101": "partial",
+  "index.102": "Large credit limit analysis: the code is ready, pending credentials from the credit bureau.",
+  "index.103": "planned",
+  "index.104": "Reports module, included in the original plan and not started yet.",
+  "index.105": "Technical decisions",
+  "index.106": "PostgreSQL stores the panel state and the audit log. Redshift is read-only, so heavy queries don't compete with operations.",
+  "index.107": "Permission sync is additive: a deploy never removes access that someone granted through the interface.",
+  "index.108": "Every financial write changes the status atomically before calling the core. Two clicks or two tabs don't create two agreements. The simulator above shows this.",
+  "index.109": "No production address or public password as a default value, a required initial admin per environment, and a frontend build that fails if mock data is switched on.",
+  "index.110": "The API was prepared to run on AWS Lambda from a container image, which meant making flows that relied on in-memory state synchronous.",
+  "index.111": "Tech stack",
+  "index.112": "My contribution",
+  "index.113": "Close",
+  "index.114": "Open PDF",
+  "index.115": "Ventura Analytics, home",
+  "index.116": "Sections",
+  "index.117": "Open quick search (Ctrl+K)",
+  "index.118": "Page sections",
+  "index.119": "Wendel Ventura",
+  "index.120": "Go to CVs",
+  "index.121": "Filter projects by type",
+  "index.122": "Wendel Ventura speaking into a microphone next to a projection",
+  "index.123": "Quick search",
+  "index.124": "Search",
+  "index.125": "Go to a section, area or PDF",
+  "index.126": "Results",
+  "intro.enter": "press enter",
+  "intro.pronto": "ready",
+  "lang.escolher": "Choose language",
+  "meta.description.cursos": "Wendel Ventura's course certificates in Python, Data Science, SQL, JavaScript, Java and web development.",
+  "meta.description.cv": "Wendel Ventura's CV by field, for reading and printing.",
+  "meta.description.index": "Wendel Ventura: data engineering, automation, analytics and systems development. CVs by field, the Adiante panel case study and projects.",
+  "meta.title.cursos": "Certificates · Wendel Ventura",
+  "meta.title.cv": "CV · Wendel Ventura",
+  "meta.title.index": "Wendel Ventura · Ventura Analytics",
+  "pal.case": "Adiante case study",
+  "pal.certs": "Certificates",
+  "pal.contato": "Contact",
+  "pal.curriculo": "CV",
+  "pal.curriculos": "CVs by area",
+  "pal.idioma": "language",
+  "pal.pagina": "page",
+  "pal.projetos": "Projects and deliverables",
+  "pal.rumo": "Where I'm headed",
+  "pal.secao": "section",
+  "pal.servicos": "Services",
+  "pal.sim": "Panel simulator",
+  "pal.sobre": "About, education and languages",
+  "pal.trajetoria": "Career",
+  "pdf.competencias": "Skills",
+  "pdf.curriculo": "CV",
+  "pdf.cursos": "Courses and certifications",
+  "pdf.estudos": "Ongoing studies",
+  "pdf.experiencia": "Professional experience",
+  "pdf.formacao": "Education",
+  "pdf.idiomas": "Languages",
+  "pdf.outras": "Other versions and projects at",
+  "pdf.programa": "programme",
+  "pdf.projetos": "Selected projects",
+  "pdf.resumo": "Professional summary",
+  "pdf.tecnologias": "Technologies:",
+  "pdf.versao": "Version",
+  "proj.todos": "All",
+  "rodape.atualizado": "data updated {d} · handcrafted",
+  "sim.audit.d": "<b>Audit log.</b> Every action becomes a record with actor, action and status: success, error, denied or alert. Passwords never go into the log.",
+  "sim.audit.s": "PostgreSQL",
+  "sim.audit.t": "Audit",
+  "sim.core.d": "<b>Receivables core.</b> It only receives the write after every check has passed. No production address is left as a default in the code.",
+  "sim.core.s": "receivables",
+  "sim.core.t": "Core",
+  "sim.dw.d": "<b>Data warehouse.</b> The dashboard and lookups read from Redshift, without competing with operations on the transactional database.",
+  "sim.dw.s": "read-only",
+  "sim.dw.t": "Redshift",
+  "sim.evento": "event",
+  "sim.eventos": "events",
+  "sim.jwt.d": "<b>Authentication.</b> A global guard checks the token. Without a valid token, nothing gets through, and the failure is audited too.",
+  "sim.jwt.s": "JWT",
+  "sim.jwt.t": "Token",
+  "sim.log.403": "role lacks cobranca.aprovar",
+  "sim.log.409": "agreement {a} already processing",
+  "sim.log.auditoria": "audit",
+  "sim.log.core": "core · agreement recorded",
+  "sim.log.dois": "two clicks in under 1 s",
+  "sim.log.permissao": "permission granted · role + group",
+  "sim.log.token": "valid token · actor identified",
+  "sim.log.trava": "agreement {a} · pending → processing",
+  "sim.nav.d": "<b>Browser.</b> The collections screen validates the form with Zod and sends the action with the corporate login token.",
+  "sim.nav.s": "React · OIDC",
+  "sim.nav.t": "Browser",
+  "sim.papel.d": "<b>Permission.</b> Combines role, access groups and direct permissions. The default is deny.",
+  "sim.papel.s": "role + group",
+  "sim.papel.t": "Permission",
+  "sim.trava.d": "<b>Atomic lock.</b> The agreement moves from pending to processing in a single operation. A second attempt finds the status already changed and stops here.",
+  "sim.trava.s": "atomic",
+  "sim.trava.t": "Lock",
+  "sobre.certs": "See all {n} certificates ({h} h)",
+  "srv.apartir": "from",
+  "srv.pordash": "per dashboard",
+  "tipo.estudo": "Course project",
+  "tipo.freelance": "Freelance",
+  "tipo.pessoal": "Own product",
+  "tipo.profissional": "Professional",
+  "tl.mais": "Show more",
+  "tl.menos": "Show less",
+  "toast.copiado": "Email copied:",
+  "w.certificado": "certificate",
+  "w.certificados": "certificates",
+  "w.projeto": "project",
+  "w.projetos": "projects",
+  "w.topico": "highlight",
+  "w.topicos": "highlights",
+  "wa.msg": "Hello, Wendel. I'd like to talk about a project with Ventura Analytics.",
+  "hero.tag": "Operations Analyst at Grupo GCB",
+  "hero.rolar": "scroll"
+ },
+ "conteudo": {
+  "pessoa": {
+   "titulo": "Data, automation and systems for operations",
+   "local": "São Paulo, Brazil",
+   "idiomas": "Portuguese (native, Brazil and Portugal); intermediate English, comfortable in meetings; basic Spanish, French, Italian and Japanese, in writing only and with translation support."
+  },
+  "empresa": {
+   "regime": "Brazilian Simples Nacional tax regime; issues invoices",
+   "fundada": "August 2025"
+  },
+  "competencias": {
+   "dados": {
+    "nome": "Data engineering",
+    "itens": [
+     "ETL/ELT",
+     "Analytical SQL (Redshift, PostgreSQL, MySQL)",
+     "Data warehouse and data lake",
+     "Data modelling",
+     "Data quality and reconciliation"
+    ]
+   },
+   "automacao": {
+    "nome": "Automation and integrations",
+    "itens": [
+     "Python",
+     "n8n",
+     "Pipefy (GraphQL)",
+     "REST APIs and webhooks",
+     "Idempotency and audit trails in workflows"
+    ]
+   },
+   "bi": {
+    "nome": "BI and analytics",
+    "itens": [
+     "Metabase",
+     "Power BI and DAX",
+     "Tableau",
+     "Operational and HR metrics",
+     "Excel"
+    ]
+   },
+   "ds": {
+    "nome": "Data Science",
+    "itens": [
+     "Pandas and NumPy",
+     "Scikit-learn",
+     "TF-IDF and logistic regression",
+     "Cross-validation",
+     "Random Forest, XGBoost and clustering (studied)"
+    ]
+   },
+   "backend": {
+    "nome": "Backend",
+    "itens": [
+     "TypeScript and NestJS",
+     "Prisma and PostgreSQL",
+     "Python with Flask and FastAPI",
+     "JWT authentication and RBAC",
+     "Testing with Vitest and pytest"
+    ]
+   },
+   "frontend": {
+    "nome": "Frontend",
+    "itens": [
+     "React and Vite",
+     "TanStack Query",
+     "react-hook-form and Zod",
+     "Tailwind CSS",
+     "HTML, CSS and JavaScript"
+    ]
+   },
+   "cloud": {
+    "nome": "Cloud and DevOps",
+    "itens": [
+     "AWS: EC2, RDS, S3, Redshift, Lambda, CloudWatch",
+     "Docker",
+     "Caddy (reverse proxy)",
+     "GitHub Actions (CI/CD)",
+     "Git and GitHub"
+    ]
+   },
+   "ops": {
+    "nome": "Operations",
+    "itens": [
+     "L2 support and incident investigation",
+     "Log analysis",
+     "Runbooks and on-call handover",
+     "Process redesign",
+     "Operational documentation"
+    ]
+   },
+   "linguagens": {
+    "nome": "Languages",
+    "itens": [
+     "Python",
+     "SQL",
+     "TypeScript",
+     "JavaScript",
+     "C#",
+     "R"
+    ]
+   }
+  },
+  "busca": {
+   "Power BI e DAX": [
+    "power bi",
+    "dax"
+   ],
+   "Metabase": [
+    "metabase"
+   ],
+   "Tableau": [
+    "tableau"
+   ],
+   "Indicadores operacionais e de RH": [
+    "metric",
+    "kpi",
+    "headcount",
+    "indicator"
+   ],
+   "Excel": [
+    "excel",
+    "spreadsheet"
+   ],
+   "ETL/ELT": [
+    "etl",
+    "pipeline"
+   ],
+   "SQL analítico (Redshift, PostgreSQL, MySQL)": [
+    "sql",
+    "redshift",
+    "postgres",
+    "mysql"
+   ],
+   "Data Warehouse e Data Lake": [
+    "data warehouse",
+    "data lake",
+    "redshift"
+   ],
+   "Modelagem de dados": [
+    "modelling",
+    "modelled"
+   ],
+   "Qualidade e conciliação de dados": [
+    "quality",
+    "reconcil",
+    "mismatch"
+   ],
+   "Python": [
+    "python"
+   ],
+   "n8n": [
+    "n8n"
+   ],
+   "Pipefy (GraphQL)": [
+    "pipefy",
+    "graphql"
+   ],
+   "APIs REST e webhooks": [
+    "api",
+    "webhook"
+   ],
+   "Idempotência e trilha de auditoria em fluxos": [
+    "idempot",
+    "audit"
+   ],
+   "Pandas e NumPy": [
+    "pandas",
+    "numpy"
+   ],
+   "Scikit-learn": [
+    "scikit"
+   ],
+   "TF-IDF e regressão logística": [
+    "tf-idf",
+    "logistic regression"
+   ],
+   "Validação cruzada": [
+    "cross-validation",
+    "k-fold"
+   ],
+   "Random Forest, XGBoost e clustering (estudo)": [
+    "xgboost",
+    "random forest",
+    "cluster"
+   ],
+   "TypeScript e NestJS": [
+    "typescript",
+    "nestjs"
+   ],
+   "Prisma e PostgreSQL": [
+    "prisma",
+    "postgres"
+   ],
+   "Python com Flask e FastAPI": [
+    "flask",
+    "fastapi"
+   ],
+   "Autenticação JWT e RBAC": [
+    "jwt",
+    "rbac",
+    "roles",
+    "permission",
+    "access"
+   ],
+   "Testes com Vitest e pytest": [
+    "test",
+    "vitest",
+    "pytest"
+   ],
+   "React e Vite": [
+    "react",
+    "vite"
+   ],
+   "TanStack Query": [
+    "tanstack"
+   ],
+   "react-hook-form e Zod": [
+    "zod",
+    "form"
+   ],
+   "Tailwind CSS": [
+    "tailwind"
+   ],
+   "HTML, CSS e JavaScript": [
+    "html",
+    "css",
+    "javascript"
+   ],
+   "AWS: EC2, RDS, S3, Redshift, Lambda, CloudWatch": [
+    "aws",
+    "ec2",
+    "rds",
+    "s3",
+    "lambda",
+    "cloudwatch",
+    "redshift"
+   ],
+   "Docker": [
+    "docker"
+   ],
+   "Caddy (proxy reverso)": [
+    "caddy"
+   ],
+   "GitHub Actions (CI/CD)": [
+    "github actions",
+    "deploy",
+    "ci "
+   ],
+   "Git e GitHub": [
+    "git"
+   ],
+   "Suporte N2 e investigação de incidentes": [
+    "l2",
+    "incident",
+    "investigat"
+   ],
+   "Análise de logs": [
+    "log"
+   ],
+   "Runbooks e handover de plantão": [
+    "runbook",
+    "handover",
+    "on-call"
+   ],
+   "Redesenho de processos": [
+    "process",
+    "revamp",
+    "workflow"
+   ],
+   "Documentação operacional": [
+    "document",
+    "knowledge base"
+   ],
+   "SQL": [
+    "sql"
+   ],
+   "TypeScript": [
+    "typescript"
+   ],
+   "JavaScript": [
+    "javascript"
+   ],
+   "C#": [
+    "c#"
+   ],
+   "R": [
+    ", r,",
+    " r and "
+   ]
+  },
+  "experiencias": {
+   "gcb": {
+    "cargo": "Operations Analyst | Data, Automation and Integrations (Contractor)",
+    "local": "São Paulo, Brazil",
+    "inicio": "Sep 2025",
+    "fim": "Present",
+    "bullets": {
+     "gcb-pipelines": "Build and maintain pipelines, SQL routines and Python and n8n automations for critical operational processes.",
+     "gcb-painel": "Team development of Adiante's back-office admin panel (NestJS, Prisma, PostgreSQL, React and TypeScript), with modules for collections and renegotiation, coupons, a Redshift-backed dashboard, access groups and bulk document download.",
+     "gcb-integracoes": "Integrate internal and external systems through REST/GraphQL APIs, webhooks and event-driven workflows.",
+     "gcb-conciliacao": "Automate validations, reconciliations, reports and status updates across databases, Pipefy and external systems.",
+     "gcb-sql-analise": "Write the Redshift SQL queries used for collections, reconciliation between business units and diagnosing mismatches between datasets, and open data quality tickets for the engineering team.",
+     "gcb-metabase": "Build operational dashboards and analyses in Metabase to monitor metrics and support decision-making.",
+     "gcb-n2": "L2 investigation covering log analysis, data validation and systemic bottlenecks, in alignment with Product and Engineering.",
+     "gcb-ferramentas": "Internal Python tools (Streamlit and Tkinter) for administrative and credit operations that used to depend on direct database access.",
+     "gcb-classificador": "Classification model for operational tickets using TF-IDF and logistic regression, stratified cross-validation and a confidence-based triage rule.",
+     "gcb-aws": "Daily work on AWS for data, integrations and monitoring: investigating logs in CloudWatch, querying Redshift and RDS, and supporting S3 tasks.",
+     "gcb-fluxos": "n8n and Pipefy workflows with approval, idempotency, deduplication and pre- and post-execution checks, with the result posted back to the card itself.",
+     "gcb-revamp": "Revamped an operational workflow in Pipefy and n8n, cutting complexity, consolidating processes and improving traceability.",
+     "gcb-jupyter": "Replaced manual processes and Jupyter notebooks with controlled applications and workflows for generating reports, emails and validations.",
+     "gcb-docs": "Operational documentation for the systems, incident runbooks and handover material for the L2 on-call rota.",
+     "gcb-governanca": "Set up an operations repository with CI on GitHub Actions, issue and PR templates, a quality gate and tests for read-only SQL queries."
+    },
+    "detalhes": [
+     {
+      "grupo": "Systems",
+      "itens": [
+       "Adiante admin panel (team project): I started the project's codebase and was the main author of collections and renegotiation, coupons, the dashboard, access groups and bulk download.",
+       "Internal Streamlit and Tkinter tools for administrative operations and credit release, replacing direct database access."
+      ]
+     },
+     {
+      "grupo": "Automation and integrations",
+      "itens": [
+       "Self-service tools in n8n and Pipefy with approval, idempotency, pre- and post-execution checks and results posted back to the card.",
+       "A workflow that opens one card per pending distribution item, with deduplication and risk alerts.",
+       "Monthly closing report for partners built from MySQL and Redshift and sent automatically.",
+       "Reconciliation of PIX and boleto payments against three bank sources.",
+       "Generation of delinquency and protest notices, and bulk card moves in Pipefy."
+      ]
+     },
+     {
+      "grupo": "Data and SQL",
+      "itens": [
+       "Redshift queries for collection lists with eligibility rules and an audit funnel.",
+       "Reconciled vintage queries that disagreed, tracing each difference back to its cause.",
+       "Alert for receivables settled in one business unit but not in the other.",
+       "Data quality tickets for the engineering team when a column didn't mean what it seemed to.",
+       "Ticket classifier with TF-IDF and logistic regression, with human triage when confidence is low."
+      ]
+     },
+     {
+      "grupo": "Operations and AWS",
+      "itens": [
+       "Daily incident investigation: logs in CloudWatch, data in RDS and Redshift, and tracing integration failures.",
+       "Investigated a renegotiation bug and wrote a remediation runbook.",
+       "Reverse-engineered a legacy support app, producing a risk map and a migration plan."
+      ]
+     },
+     {
+      "grupo": "Documentation and governance",
+      "itens": [
+       "Knowledge base covering systems, workflows and processes, built with AI assistance and an automated link checker.",
+       "Operational runbooks, investigation playbooks and handover material for the L2 on-call rota.",
+       "Operations repository with CI, issue and PR templates, a quality gate and AI agents configured for read-only access."
+      ]
+     }
+    ]
+   },
+   "ventura": {
+    "cargo": "Founder | Data, ML & Automation Consulting",
+    "local": "São Paulo, Brazil",
+    "inicio": "Aug 2025",
+    "fim": "Present",
+    "bullets": {
+     "va-solucoes": "Design end-to-end data and automation solutions: assessment, architecture, pipelines, dashboards and rollout.",
+     "va-scripts": "Build scripts, integrations and analytics products with Python, SQL, APIs and BI.",
+     "va-ml": "Apply machine learning and automation to optimise processes, classify requests and generate insights.",
+     "va-dffinance": "My own product, DF Finance: a personal finance SaaS in Flask that I deployed and ran on AWS (EC2, Docker, Caddy, RDS PostgreSQL, S3 and deploys via GitHub Actions); now shut down, with the code preserved."
+    },
+    "detalhes": [
+     {
+      "grupo": "What I do",
+      "itens": [
+       "Process and data assessments, architecture, pipelines, dashboards, automations and custom systems, with direct contact with the person doing the work."
+      ]
+     },
+     {
+      "grupo": "Projects",
+      "itens": [
+       "WhatsApp campaign manager (freelance): direct integration with Meta's official API, delivered as a single Windows executable.",
+       "DF Finance: a personal finance SaaS in Flask that I deployed and ran on AWS with Docker, Caddy, RDS, S3 and GitHub Actions; shut down in 2026.",
+       "LAWEN: a Flask e-commerce store with internationalisation, stock reservation and automated tests.",
+       "NutriFlow: a web platform for patients and dietitians built with FastAPI and Next.js, currently in development.",
+       "Jarvis: an Alexa voice assistant in Node.js and TypeScript that only calls a language model when it needs to.",
+       "Enrolment app for a nursery, built in Python with SQLite and slide generation.",
+       "This site, handcrafted in HTML, CSS and JavaScript, with CVs generated from a single source."
+      ]
+     }
+    ]
+   },
+   "allied": {
+    "cargo": "Data Analyst | People Analytics",
+    "local": "São Paulo, Brazil",
+    "inicio": "Jul 2024",
+    "fim": "Sep 2025",
+    "bullets": {
+     "al-dw": "Owned the HR data warehouse routines, Python automations and the integration of multiple corporate sources.",
+     "al-camadas": "Organised the HR data warehouse into bronze, silver and gold layers, from raw data to metrics ready for Power BI.",
+     "al-pbi": "Built strategic Power BI dashboards for leadership and HR teams.",
+     "al-modelagem": "Data modelling, cleaning and standardisation with SQL and Python, improving data quality and availability.",
+     "al-resultado": "Delivered automations that saved 10+ hours a week and dashboards that cut analysis time by 25%."
+    },
+    "detalhes": [
+     {
+      "grupo": "Day to day",
+      "itens": [
+       "Power BI as the main tool: modelling, DAX and dashboards for leadership and HR.",
+       "ETL from multiple corporate sources into the HR data warehouse, with cleaning and standardisation in SQL and Python.",
+       "Bronze, silver and gold layered architecture, separating raw data, cleaned data and ready-to-use metrics.",
+       "People metrics analysis and automations that took manual work out of the routine."
+      ]
+     }
+    ]
+   },
+   "tokstok": {
+    "cargo": "KPI Analyst",
+    "local": "São Paulo, Brazil",
+    "inicio": "Nov 2023",
+    "fim": "Jun 2024",
+    "bullets": {
+     "ts-bases": "Modelled KPI datasets and data routines across a data lake, Excel, Google Drive and Power BI.",
+     "ts-auto": "Automated analyses with Python, SQL, R and C# to reduce manual tasks and improve operational efficiency.",
+     "ts-dash": "Built dashboards and headcount and budget analyses to support decision-making."
+    },
+    "detalhes": [
+     {
+      "grupo": "Day to day",
+      "itens": [
+       "KPI datasets in a data lake, Excel, Google Drive and Power BI.",
+       "Headcount and budget analyses to support decisions.",
+       "Automated analyses with Python, SQL, R and C#."
+      ]
+     }
+    ]
+   },
+   "casasbahia": {
+    "cargo": "HR Assistant | Data, BI & SQL",
+    "local": "São Caetano do Sul, Brazil",
+    "inicio": "Dec 2022",
+    "fim": "Oct 2023",
+    "bullets": {
+     "cb-sql": "Supported SQL databases, ETL, access control and security tables.",
+     "cb-paineis": "Built and evolved Power BI and Tableau dashboards, plus reports on headcount, overtime, absenteeism and other HR metrics.",
+     "cb-sensiveis": "Handled sensitive data and high file volumes, and served internal client teams."
+    },
+    "detalhes": [
+     {
+      "grupo": "Day to day",
+      "itens": [
+       "HR data analysis: headcount, overtime, absenteeism and other metrics.",
+       "Power BI and Tableau dashboards for internal client teams.",
+       "SQL databases, ETL, access control and security tables, handling sensitive data and high file volumes."
+      ]
+     }
+    ]
+   },
+   "casasbahia-aprendiz": {
+    "cargo": "Apprentice | Budget Management",
+    "local": "São Caetano do Sul, Brazil",
+    "inicio": "2020",
+    "fim": "2021",
+    "bullets": {
+     "cba-orcamento": "Supported the Budget Management team with planning and the monthly close, analysing actuals versus budget and tracking metrics such as absenteeism."
+    },
+    "detalhes": [
+     {
+      "grupo": "Day to day",
+      "itens": [
+       "Hands-on budgeting: comparing actuals against budget and handling the month-end close.",
+       "Tracking HR and general metrics, such as absenteeism."
+      ]
+     }
+    ]
+   }
+  },
+  "projetos": {
+   "adiante": {
+    "nome": "Adiante admin panel",
+    "contexto": "Grupo GCB · team project",
+    "descricao": "Back-office panel that brings together operational self-service tools, lookups, client profiles, credit and collections, with role-based access control and audit logging. NestJS and Prisma on the backend, React on the frontend, PostgreSQL and Redshift.",
+    "link_rotulo": "Read the case study"
+   },
+   "suite-gcb": {
+    "nome": "Back-office automation suite",
+    "contexto": "Grupo GCB",
+    "descricao": "Monthly closing report for partners built from MySQL and Redshift, reconciliation of PIX and boleto payments against three bank sources, protest notice generation, bulk card moves in Pipefy and a Streamlit panel for administrative operations."
+   },
+   "fluxos-n8n": {
+    "nome": "Self-service tools and queues in n8n and Pipefy",
+    "contexto": "Grupo GCB",
+    "descricao": "Workflows that replace manual routines with cards backed by validation, approval, idempotency and pre- and post-execution checks, posting the result back to the card itself and deduplicating pending items."
+   },
+   "qualidade-dados": {
+    "nome": "Collections data reconciliation and quality",
+    "contexto": "Grupo GCB",
+    "descricao": "Collection lists with eligibility rules and an audit funnel, reconciliation of two vintage queries that disagreed, and an alert for receivables settled in one business unit but not in the other."
+   },
+   "classificador": {
+    "nome": "Operational ticket classifier",
+    "contexto": "Grupo GCB",
+    "descricao": "Text pipeline with cleaning, TF-IDF and logistic regression. It's validated with stratified k-fold and only classifies on its own when confidence and margin clear the threshold; everything else goes to human triage."
+   },
+   "base-conhecimento": {
+    "nome": "AI-assisted operational knowledge base",
+    "contexto": "Grupo GCB",
+    "descricao": "Obsidian vault with systems, workflows, runbooks and the support hub, maintained with help from Claude Code, an automated link checker and agents configured for read-only access."
+   },
+   "dffinance": {
+    "nome": "DF Finance",
+    "contexto": "Own product, shut down in 2026",
+    "descricao": "Personal finance SaaS with detailed transactions, multi-user support, PWA, audit logging and attachments. It ran on AWS with EC2, Docker, Caddy, RDS, S3 and continuous deployment through GitHub Actions; it was shut down in 2026 and the code is preserved."
+   },
+   "wacm": {
+    "nome": "WhatsApp campaign manager",
+    "contexto": "Ventura Analytics",
+    "descricao": "Local application that integrates directly with the official WhatsApp API (Meta Cloud API) for campaigns, delivered as a single Windows executable, with protection against CSRF and DNS rebinding."
+   },
+   "nutriflow": {
+    "nome": "NutriFlow",
+    "contexto": "In development",
+    "descricao": "Web platform that connects patients and dietitians, with check-ins, progress tracking and chat. Still in local development, with no users in production."
+   },
+   "lawen": {
+    "nome": "LAWEN",
+    "contexto": "E-commerce",
+    "descricao": "Flask e-commerce store with internationalisation, stock reservation, private file storage and an automated test suite."
+   },
+   "jarvis": {
+    "nome": "Jarvis",
+    "contexto": "Voice assistant",
+    "descricao": "Alexa voice assistant that handles what it can with local tools and only calls a language model when it needs to, keeping costs low."
+   },
+   "creche": {
+    "nome": "Enrolment management app",
+    "contexto": "Built for a nursery",
+    "descricao": "Python app that automates enrolment: it generates forms and slide decks with the children's details for contract signing, backed by an SQLite database."
+   },
+   "credit-scoring": {
+    "nome": "Credit scoring API",
+    "contexto": "Course project",
+    "descricao": "Microservice that serves an XGBoost credit scoring model: feature engineering on transaction history, payload validation with Pydantic, a response with the score and risk band, all packaged in Docker."
+   },
+   "pipeline-eventos": {
+    "nome": "Event-driven ingestion pipeline",
+    "contexto": "Course project",
+    "descricao": "Ingestion via webhooks and APIs, validation and transformation in Python, incremental loading into an analytical database, and alerts on data volume, latency and quality."
+   },
+   "estudos-ds": {
+    "nome": "Data Science course projects",
+    "contexto": "Public repository",
+    "descricao": "A selection of the 50+ hands-on projects from the Python, Data Science and Data Engineering tracks: sentiment analysis, a film recommendation system and web scraping.",
+    "link_rotulo": "View on GitHub"
+   }
+  },
+  "formacao": {
+   "fam": {
+    "titulo": "BSc in Computer Science",
+    "periodo": "Completed · graduation ceremony Jan 2027"
+   },
+   "alura-fullstack": {
+    "titulo": "Full Stack Programming",
+    "periodo": "2022"
+   },
+   "proa-2": {
+    "titulo": "Tech Training (second programme)",
+    "periodo": "2021 – 2022"
+   },
+   "proa": {
+    "titulo": "Systems Development",
+    "periodo": "2020"
+   },
+   "gcp": {
+    "titulo": "Google Cloud Foundational",
+    "periodo": ""
+   }
+  },
+  "areas": {
+   "geral": {
+    "nome": "Overview",
+    "dica": "Everything, in chronological order",
+    "titulo_cv": "Data, Automation and Systems Development",
+    "resumo": "Data and automation professional with experience in data engineering, systems integration, analytics and software development in corporate environments. I connect operations, engineering and business: I design pipelines and automations with Python, SQL and n8n, build dashboards, develop internal systems as part of a team and serve as the L2 point of contact for incidents and data quality."
+   },
+   "dados": {
+    "nome": "Data engineering and automation",
+    "dica": "Pipelines, integrations, n8n",
+    "titulo_cv": "Data Engineering and Automation",
+    "resumo": "Data and automation engineer focused on operational and financial processes. I build and maintain pipelines, SQL routines and integrations across databases, APIs, Pipefy and n8n, with validation, reconciliation and traceability. Experienced with Redshift, PostgreSQL, MySQL and AWS, and with replacing manual routines with controlled workflows."
+   },
+   "analytics": {
+    "nome": "Analytics and BI",
+    "dica": "Dashboards, SQL, metrics",
+    "titulo_cv": "Analytics and Business Intelligence",
+    "resumo": "Data analyst with a background in HR metrics, budgeting and financial operations. I model datasets, write analytical SQL, build dashboards in Power BI, Tableau and Metabase, and investigate mismatches between sources until I find the root cause. I delivered dashboards that cut analysis time by 25%."
+   },
+   "data-science": {
+    "nome": "Data Science",
+    "dica": "Models, analysis, NLP",
+    "titulo_cv": "Data Science and Machine Learning",
+    "resumo": "Data professional grounded in Python, SQL and statistics, with Data Science and Machine Learning training from Alura and a text classification model applied to triaging operational tickets. I bring hands-on experience preparing and reconciling corporate data, which is where most of the work behind a model happens."
+   },
+   "operacoes": {
+    "nome": "Operations",
+    "dica": "Processes, L2, back office",
+    "titulo_cv": "Operations, Processes and L2 Support",
+    "resumo": "Operations analyst with a technical profile in financial back office. I act as L2 for incidents and data quality, redesign processes in Pipefy and n8n, replace manual routines with workflows that have approval and traceability, and document systems, runbooks and handovers so operations don't depend on a single person."
+   },
+   "devops": {
+    "nome": "DevOps and cloud",
+    "dica": "AWS, Docker, CI/CD",
+    "titulo_cv": "DevOps and Cloud (AWS)",
+    "resumo": "Development and data professional with hands-on AWS, Docker and CI/CD experience. I deployed and ran my own product on AWS (EC2, Docker, Caddy, RDS, S3 and GitHub Actions), support Redshift, RDS, S3 and CloudWatch work in my day job, and set up repositories with CI, a quality gate and access control."
+   },
+   "software": {
+    "nome": "Software development",
+    "dica": "Backend and frontend",
+    "titulo_cv": "Software Development (Backend and Frontend)",
+    "resumo": "Developer with experience in internal systems and web products. On the backend: TypeScript with NestJS and Prisma, and Python with Flask and FastAPI, with RBAC, audit logging, validation and tests. On the frontend: React with Vite, TanStack Query and forms validated with Zod. I work in teams with PRs, code review and CI."
+   }
+  },
+  "cursos_categorias": {
+   "python": "Python",
+   "data-science": "Data Science",
+   "sql": "SQL and databases",
+   "javascript": "JavaScript",
+   "web": "HTML and CSS",
+   "java": "Java",
+   "outros": "Career and productivity"
+  },
+  "servicos": [
+   {
+    "nome": "Data engineering",
+    "texto": "ETL/ELT pipelines, integration between systems and databases, data warehouse loading and reconciliation routines."
+   },
+   {
+    "nome": "Process automation",
+    "texto": "Python scripts, n8n workflows and web bots that take repetitive manual work off your operations team."
+   },
+   {
+    "nome": "BI and dashboards",
+    "texto": "Power BI or Metabase dashboards with metrics defined together with the people who will use them."
+   },
+   {
+    "nome": "APIs and integrations",
+    "texto": "Connecting ERPs, CRMs, Pipefy, spreadsheets, databases and the official WhatsApp API, with webhooks and failure handling."
+   },
+   {
+    "nome": "Web systems and internal tools",
+    "texto": "Admin panels and applications with login, permissions, audit trails and tests."
+   },
+   {
+    "nome": "Databases",
+    "texto": "Modelling, SQL queries, moving spreadsheets into databases, optimisation and data quality routines."
+   },
+   {
+    "nome": "Applied machine learning",
+    "texto": "Text and ticket classification, forecasts and analyses with Python and Scikit-learn, with honest validation of the results."
+   },
+   {
+    "nome": "Cloud and deployment",
+    "texto": "Deployment on AWS with Docker, a reverse proxy, a managed database and automatic deploys through GitHub Actions, with cost in mind."
+   },
+   {
+    "nome": "Websites and landing pages",
+    "texto": "Fast, accessible, custom-built company websites and landing pages, like this one."
+   },
+   {
+    "nome": "Assessment and documentation",
+    "texto": "Process mapping, runbooks and knowledge bases so your operations don't depend on a single person."
+   }
+  ],
+  "servicos_rodape": "Don't see what you need? Get in touch: if it involves data, automation or systems, let's talk.",
+  "estudando": [
+   {
+    "area": "Cybersecurity",
+    "status": "studying now",
+    "texto": "Learning to attack so I know how to defend: penetration testing on my own systems, networking and cryptography.",
+    "itens": [
+     "Pentesting my own systems and applications in a controlled environment",
+     "Networking: protocols, segmentation, scanning and intrusion in a lab",
+     "Network and communications cryptography",
+     "Hardening, secrets management and secure code review"
+    ]
+   },
+   {
+    "area": "AI under the hood",
+    "status": "studying now",
+    "texto": "Not just using AI, but understanding how it's built: architecture, training and the data that feeds it.",
+    "itens": [
+     "Neural network and language model architecture",
+     "How a model is trained, fine-tuned and evaluated",
+     "Data engineering for AI: collecting, cleaning and preparing training datasets",
+     "Agents, RAG and integrating models into real systems"
+    ]
+   }
+  ],
+  "proximos": [
+   {
+    "area": "security",
+    "nome": "Auditing my own systems",
+    "texto": "Apply pentesting and hardening to the projects I've already built, and document what I found and fixed."
+   },
+   {
+    "area": "AI and data",
+    "nome": "A data pipeline to train a model",
+    "texto": "Build dataset collection, cleaning and versioning from scratch and train a small model, explaining the architecture along the way."
+   },
+   {
+    "area": "applied AI",
+    "nome": "Assistant for operational documentation",
+    "texto": "Answers over knowledge bases using RAG, with cited sources and controlled cost."
+   },
+   {
+    "area": "Ventura Analytics",
+    "nome": "Security and AI for clients",
+    "texto": "Bring security reviews and applied AI to the data and automation projects I deliver."
+   }
+  ],
+  "idiomas": {
+   "fala": [
+    {
+     "nome": "Portuguese (Brazil)",
+     "nivel": "Native"
+    },
+    {
+     "nome": "Portuguese (Portugal)",
+     "nivel": "Reading, writing and conversation"
+    },
+    {
+     "nome": "English",
+     "nivel": "Intermediate, comfortable in meetings and calls"
+    }
+   ],
+   "escrita": [
+    {
+     "nome": "Spanish",
+     "nivel": "Basic"
+    },
+    {
+     "nome": "French",
+     "nivel": "Basic"
+    },
+    {
+     "nome": "Italian",
+     "nivel": "Basic"
+    },
+    {
+     "nome": "Japanese",
+     "nivel": "Basic"
+    }
+   ],
+   "nota": "For the languages in the second list, I work in writing with translation support: email, documents and messages. Calls and meetings are in Portuguese or English only."
+  }
+ }
+}

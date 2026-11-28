@@ -1,0 +1,51 @@
+/* Currículo para leitura e PDF. Coluna única, títulos padrão e texto real:
+   é o que sistemas de recrutamento (ATS) leem melhor. */
+:root { --ink: #12223a; --ink-2: #435369; --line: #c8d0da; --signal: #0b7a69; --paper: #eef1f4; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 15px; line-height: 1.5; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #1d5fd1; outline-offset: 2px; }
+
+.toolbar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; justify-content: space-between; padding: .75rem 1rem; background: var(--ink); color: #fff; }
+.tb-link { color: #fff; font-size: 14px; }
+.tb-field { display: flex; align-items: center; gap: .5rem; font-size: 14px; }
+.tb-field select { font: inherit; padding: .4rem .5rem; border-radius: 4px; border: 1px solid #fff; max-width: 60vw; }
+.tb-btn { background: #fff; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 14px; padding: .5rem .9rem; border-radius: 4px; }
+.tb-btn:hover { background: #d6ede8; }
+
+.page { background: #fff; max-width: 210mm; margin: 1.5rem auto; padding: 16mm 15mm; box-shadow: 0 1px 0 var(--line), 0 10px 30px -18px rgba(18,34,58,.4); }
+@media (max-width: 700px) { .page { margin: 0; padding: 1.25rem 1rem; box-shadow: none; } body { font-size: 15px; } }
+
+h1 { font-size: 24px; margin: 0; letter-spacing: -0.01em; }
+.cv-title { margin: .2rem 0 .4rem; font-size: 15px; font-weight: 700; color: var(--signal); }
+.contact { margin: 0; font-size: 13px; color: var(--ink-2); }
+.contact span + span::before { content: " | "; color: var(--line); }
+h2 { font-size: 13px; margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid var(--ink); letter-spacing: .02em; text-transform: uppercase; }
+p { margin: 0; }
+.summary { margin-top: 2px; }
+.skills { margin: 0; padding: 0; list-style: none; }
+.skills li { margin: 2px 0; }
+.job { margin: 8px 0 10px; break-inside: avoid; }
+.job-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.job-title { font-weight: 700; }
+.job-meta { color: var(--ink-2); font-size: 13px; }
+.job ul { margin: 3px 0 0; padding-left: 18px; }
+.job li { margin: 2px 0; }
+.proj { margin: 5px 0; break-inside: avoid; }
+.proj-name { font-weight: 700; }
+.small { font-size: 13px; color: var(--ink-2); }
+.footer-note { margin-top: 14px; font-size: 11px; color: var(--ink-2); }
+
+@media print {
+  @page { size: A4; margin: 13mm 14mm; }
+  body { background: #fff; font-size: 10pt; line-height: 1.38; }
+  .toolbar { display: none; }
+  .page { margin: 0; padding: 0; max-width: none; box-shadow: none; }
+  h1 { font-size: 18pt; }
+  .cv-title { font-size: 11pt; }
+  .contact, .job-meta, .small { font-size: 9pt; }
+  h2 { font-size: 10pt; margin: 10px 0 4px; break-after: avoid; }
+  .job { margin: 5px 0 7px; }
+  a { text-decoration: none; }
+}

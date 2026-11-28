@@ -1,1506 +1,372 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ventura Analytics — soluções em Engenharia de Dados, Machine Learning, Automação e BI. CNPJ 62.476.111/0001-26. Resultados reais, stack moderna, empresa regularizada.">
-    <title>Ventura Analytics | Data Science & Automação</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 26'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='30' y2='26' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M1 2L15 25L29 2H24L15 19L6 2H1Z' fill='url(%23g)'/%3E%3Cline x1='8.5' y1='15' x2='21.5' y2='15' stroke='url(%23g)' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
-    <meta property="og:title" content="Ventura Analytics | Data Science & Automação">
-    <meta property="og:description" content="Soluções end-to-end em Engenharia de Dados, Machine Learning, Automação e BI. Projetos que saem do papel, com stack moderna.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://wendel-ventura.github.io/Wendel-Ventura-site/">
-    <meta property="og:image" content="https://wendel-ventura.github.io/Wendel-Ventura-site/pictures/pbi.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wendel Ventura · Ventura Analytics</title>
+  <meta name="description" content="Wendel Ventura: engenharia de dados, automação, analytics e desenvolvimento de sistemas. Currículos por área, case do painel Adiante e projetos.">
+  <meta property="og:title" content="Wendel Ventura · Ventura Analytics">
+  <meta property="og:description" content="Dados, automação e sistemas para quem opera o negócio. Currículos por área de atuação.">
+  <meta name="theme-color" content="#0a1424">
+  <link rel="icon" type="image/svg+xml" href="assets/img/marca.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261128r">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip" href="#conteudo" data-i18n="index.004">Pular para o conteúdo</a>
+  <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
 
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <defs>
-            <linearGradient id="iconGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#22d3ee"/>
-                <stop offset="100%" stop-color="#818cf8"/>
-            </linearGradient>
-        </defs>
-    </svg>
+  <header class="topbar" id="topbar">
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Ventura Analytics, início" data-i18n-attr="aria-label|index.115">
+        <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 2L15 25L29 2H24L15 19L6 2H1Z" fill="currentColor"/><line x1="8.5" y1="15" x2="21.5" y2="15" stroke="#4be3b0" stroke-width="2.5" stroke-linecap="round"/></svg>
+        Ventura Analytics
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span>Menu</button>
+      <nav class="nav" id="nav" aria-label="Seções" data-i18n-attr="aria-label|index.116">
+        <a href="#curriculos" data-i18n="index.005">Currículos</a>
+        <a href="#case" data-i18n="index.006">Case Adiante</a>
+        <a href="#projetos" data-i18n="index.007">Projetos</a>
+        <a href="#trajetoria" data-i18n="index.008">Trajetória</a>
+        <a href="#servicos" data-i18n="index.009">Serviços</a>
+        <a href="cursos.html" data-i18n="index.010">Certificados</a>
+        <button class="kbd-hint" id="palette-open" type="button" aria-label="Abrir busca rápida (Ctrl+K)" data-i18n-attr="aria-label|index.117">Ctrl K</button>
+        <a class="nav-cta" href="#contato" data-i18n="index.011">Contato</a>
+      </nav>
+    </div>
+  </header>
 
-    <div class="scroll-progress" id="scroll-progress"></div>
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-follower" id="cursor-follower"></div>
-    <button class="back-top" id="back-top" aria-label="Voltar ao topo">↑</button>
+  <nav class="rail" id="rail" aria-label="Etapas da página" data-i18n-attr="aria-label|index.118">
+    <ol>
+      <li class="rail-fill-li" aria-hidden="true"><span class="rail-fill"></span></li>
+      <li><a href="#inicio"><span data-i18n="index.012">Início</span></a></li>
+      <li><a href="#curriculos"><span data-i18n="index.013">Currículos</span></a></li>
+      <li><a href="#projetos"><span data-i18n="index.014">Projetos</span></a></li>
+      <li><a href="#trajetoria"><span data-i18n="index.015">Trajetória</span></a></li>
+      <li><a href="#rumo"><span data-i18n="index.016">Estudos</span></a></li>
+      <li><a href="#servicos"><span data-i18n="index.017">Serviços</span></a></li>
+      <li><a href="#sobre"><span data-i18n="index.018">Sobre</span></a></li>
+      <li><a href="#contato"><span data-i18n="index.019">Contato</span></a></li>
+    </ol>
+  </nav>
 
-    <section id="hero">
-        <canvas id="hero-canvas" aria-hidden="true"></canvas>
-        <header class="header" id="header">
-            <nav class="container">
-                <a href="#hero" class="logo">
-                    <svg class="logo-mark" width="30" height="26" viewBox="0 0 30 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <linearGradient id="vaGrad" x1="0" y1="0" x2="30" y2="26" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#22d3ee"/>
-                                <stop offset="100%" stop-color="#818cf8"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M1 2L15 25L29 2H24L15 19L6 2H1Z" fill="url(#vaGrad)"/>
-                        <line x1="8.5" y1="15" x2="21.5" y2="15" stroke="url(#vaGrad)" stroke-width="2.5" stroke-linecap="round"/>
-                    </svg>
-                    <span>Ventura Analytics</span>
-                </a>
-                <div class="menu-mobile-icon" id="menu-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-                <ul id="nav-links">
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#projetos">Cases</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="cursos.html">Certificações</a></li>
-                    <li><a href="#orcamento">Orçamento</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-                <button class="cmdk-chip" id="cmdk-chip" aria-label="Abrir busca rápida" title="Busca rápida (Ctrl+K)">
-                    <span class="cmdk-key">Ctrl</span><span class="cmdk-key">K</span>
-                </button>
-            </nav>
-        </header>
-
-        <div class="hero-conteudo-wrapper hero-full">
-            <div class="hero-texto">
-                <span class="hero-tag">Aceitando novos projetos</span>
-                <p class="hero-eyebrow"><span id="typewriter">Engenharia de Dados</span><span class="typewriter-cursor"></span></p>
-                <h1>Dados que<br>transformam negócios</h1>
-                <p>
-                    A <strong>Ventura Analytics</strong> entrega soluções end-to-end em dados, automação e ML —
-                    desde arquitetura de pipelines ETL até modelos em produção e dashboards executivos.
-                    Projetos que saem do papel, com <strong>stack moderna</strong> e comunicação direta
-                    com o especialista responsável.
-                </p>
-                <div class="hero-skills">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">AWS</span>
-                    <span class="skill-tag">Machine Learning</span>
-                    <span class="skill-tag">Power BI</span>
-                    <span class="skill-tag">n8n</span>
-                    <span class="skill-tag">FastAPI</span>
-                    <span class="skill-tag">ETL / ELT</span>
-                </div>
-                <div class="hero-ctas">
-                    <a href="#orcamento" class="botao">
-                        Solicitar Orçamento
-                        <span class="botao-arrow">→</span>
-                    </a>
-                    <a href="#servicos" class="botao botao-outline">
-                        Ver Serviços
-                    </a>
-                </div>
-                <div class="hero-metrics">
-                    <div class="hero-metric-item">
-                        <span class="hm-val" data-count="50" data-suffix="+">50+</span>
-                        <span class="hm-label">Projetos</span>
-                    </div>
-                    <div class="hm-divider"></div>
-                    <div class="hero-metric-item">
-                        <span class="hm-val" data-count="3" data-suffix="+">3+</span>
-                        <span class="hm-label">Anos</span>
-                    </div>
-                    <div class="hm-divider"></div>
-                    <div class="hero-metric-item">
-                        <span class="hm-val" data-count="960" data-suffix="h+">960h+</span>
-                        <span class="hm-label">Especialização</span>
-                    </div>
-                    <div class="hm-divider"></div>
-                    <div class="hero-metric-item">
-                        <span class="hm-val hm-val-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/><path d="M10 21v-3h4v3"/></svg></span>
-                        <span class="hm-label">CNPJ Ativo</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-terminal-col">
-                <div class="hero-terminal" aria-hidden="true">
-                    <div class="terminal-bar">
-                        <span class="t-dot t-red"></span>
-                        <span class="t-dot t-yellow"></span>
-                        <span class="t-dot t-green"></span>
-                        <span class="terminal-title">ventura@analytics — pipeline.py</span>
-                    </div>
-                    <div class="terminal-body" id="terminal-body"></div>
-                </div>
-            </div>
+  <main id="conteudo">
+    <!-- ── Hero: conciliação ao vivo ─────────────────────────── -->
+    <section class="hero" id="inicio" aria-labelledby="hero-name">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="wrap">
+        <span class="hero-tag"><i aria-hidden="true"></i><span data-i18n="hero.tag">Analista de operações no Grupo GCB</span></span>
+        <h1 class="hero-name" id="hero-name" aria-label="Wendel Ventura" data-i18n-attr="aria-label|index.119"><span class="line" aria-hidden="true">Wendel</span><span class="line" aria-hidden="true">Ventura</span></h1>
+        <p class="hero-role" data-i18n="index.020">Engenharia de dados, automação e sistemas para quem opera o negócio.</p>
+        <p class="hero-text" data-i18n="index.021">Todo dia eu concilio bases, investigo logs na AWS, escrevo SQL e transformo rotina manual em fluxo com validação e registro. Pela Ventura Analytics, faço o mesmo para outras empresas.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#curriculos" data-magnet><span data-i18n="index.022">Escolher uma área</span>
+            <svg class="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14m0 0l-6-6m6 6l6-6"/></svg></a>
+          <a class="btn btn-ghost" href="#case" data-magnet><span data-i18n="index.023">Ver o case Adiante</span>
+            <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg></a>
         </div>
+        <p class="hero-legend">
+          <span class="k-match"><span data-i18n="index.024">conciliados</span> <b id="cnt-match">0</b></span>
+          <span class="k-div"><span data-i18n="index.025">divergências</span> <b id="cnt-div">0</b></span>
+          <span class="hero-hint" data-i18n="index.026">simulação · clique no fundo para enviar registros</span>
+        </p>
+      </div>
+      <a class="scroll-cue" href="#curriculos" aria-label="Ir para os currículos" data-i18n-attr="aria-label|index.120"><span data-i18n="hero.rolar">rolar</span><i aria-hidden="true"></i></a>
     </section>
 
-    <!-- Info Cards -->
-    <section id="info-cards" class="container">
-        <div class="info-card reveal">
-            <h3 data-count="3" data-suffix="+">3+</h3>
-            <h4>Anos em Produção</h4>
-            <div class="info-tags">
-                <span>Python</span>
-                <span>SQL</span>
-                <span>AWS</span>
-                <span>ETL</span>
-            </div>
+    <!-- ── Currículos por área ──────────────────────────────── -->
+    <section class="section" id="curriculos" aria-labelledby="cv-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.027">curriculo --area</span>
+            <h2 class="section-title" id="cv-title" data-decode data-i18n="index.028">Um currículo para cada área</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.029">Os fatos são os mesmos em todas as versões. Muda o que aparece primeiro, o que fica de fora e quais certificados contam. Clique numa competência para ver onde ela aparece.</p>
         </div>
-        <div class="info-card reveal" style="transition-delay: 0.1s">
-            <h3 data-count="50" data-suffix="+">50+</h3>
-            <h4>Projetos Entregues</h4>
-            <div class="info-tags">
-                <span>Automações</span>
-                <span>Dashboards</span>
-                <span>Modelos ML</span>
-            </div>
+
+        <div class="desk">
+          <div class="switch">
+            <p class="switch-q" id="switch-q" data-i18n="index.030">Para qual área você quer conhecer minha experiência?</p>
+            <ul class="switch-list" id="switch-list" role="list" aria-labelledby="switch-q"></ul>
+            <div class="switch-preview" id="switch-preview" aria-hidden="true"></div>
+          </div>
+
+          <div class="sheet-wrap">
+            <p class="sheet-log" id="sheet-log" aria-hidden="true"></p>
+            <article class="sheet" id="sheet" aria-live="polite">
+              <p style="padding:2rem" data-i18n="index.031">Carregando…</p>
+            </article>
+            <noscript><p class="noscript">Ative o JavaScript para escolher a área, ou <a href="curriculo.pdf" data-i18n="index.032">baixe o currículo em PDF</a>.</p></noscript>
+          </div>
         </div>
-        <div class="info-card reveal" style="transition-delay: 0.2s">
-            <h3 data-count="960" data-suffix="+">960+</h3>
-            <h4>Horas de Especialização</h4>
-            <div class="info-tags">
-                <span>Eng. de Dados</span>
-                <span>Data Science</span>
-                <span>Machine Learning</span>
-            </div>
-        </div>
-        <div class="info-card destaque reveal" style="transition-delay: 0.3s">
-            <h3 class="info-icon-svg"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/><path d="M10 21v-3h4v3"/></svg></h3>
-            <h4>Empresa Regularizada</h4>
-            <p>CNPJ ativo, Simples Nacional — emissão de nota fiscal para pessoas jurídicas.</p>
-            <a href="#contato" class="info-link">Fale conosco →</a>
-        </div>
+      </div>
     </section>
 
-    <!-- Serviços -->
-    <section id="servicos" class="container servicos-section">
-        <h2 class="section-title reveal">O que entregamos</h2>
-        <p class="section-subtitle reveal">Soluções end-to-end: da coleta ao insight, da automação ao modelo em produção.</p>
-        <div class="servicos-grid reveal">
-            <div class="servico-card">
-                <div class="servico-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
-                <h3>Data Engineering</h3>
-                <p>Pipelines ETL/ELT, data warehouses, ingestão em tempo real e integração de múltiplos sistemas corporativos.</p>
-                <div class="servico-tags">
-                    <span>Python</span><span>AWS Redshift</span><span>SQL</span><span>APIs</span>
-                </div>
-                <span class="servico-preco">a partir de R$ 2.500</span>
-            </div>
-            <div class="servico-card">
-                <div class="servico-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
-                <h3>Machine Learning</h3>
-                <p>Modelos de classificação, NLP, credit scoring e MLOps — do experimento ao endpoint REST em produção.</p>
-                <div class="servico-tags">
-                    <span>Scikit-learn</span><span>XGBoost</span><span>FastAPI</span><span>Docker</span>
-                </div>
-                <span class="servico-preco">a partir de R$ 3.500</span>
-            </div>
-            <div class="servico-card">
-                <div class="servico-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
-                <h3>Automação de Processos</h3>
-                <p>Scripts Python, workflows n8n, bots operacionais e integrações REST/GraphQL que eliminam trabalho manual.</p>
-                <div class="servico-tags">
-                    <span>Python</span><span>n8n</span><span>REST</span><span>Webhooks</span>
-                </div>
-                <span class="servico-preco">a partir de R$ 1.500</span>
-            </div>
-            <div class="servico-card">
-                <div class="servico-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M8 17v-5M13 17V8M18 17v-9"/></svg></div>
-                <h3>BI & Analytics</h3>
-                <p>Dashboards Power BI, KPIs executivos, relatórios automatizados e análises estratégicas com dados limpos.</p>
-                <div class="servico-tags">
-                    <span>Power BI</span><span>DAX</span><span>SQL</span><span>Metabase</span>
-                </div>
-                <span class="servico-preco">a partir de R$ 900/dashboard</span>
-            </div>
+    <!-- ── Projetos ─────────────────────────────────────────── -->
+    <section class="section" id="projetos" aria-labelledby="proj-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.033">ls projetos/</span>
+            <h2 class="section-title" id="proj-title" data-decode data-i18n="index.034">Projetos e entregas</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.035">Trabalho profissional, freelance pela Ventura Analytics, produtos próprios e projetos de curso, cada um marcado pelo que é.</p>
         </div>
+        <div class="filter-bar" id="proj-filter" role="group" aria-label="Filtrar projetos por tipo" data-i18n-attr="aria-label|index.121"></div>
+        <ol class="ledger" id="proj-list" role="list"></ol>
+      </div>
     </section>
 
-    <!-- Pipeline Animado -->
-    <section id="pipeline" class="container pipeline-section">
-        <h2 class="section-title reveal">Como os dados fluem</h2>
-        <p class="section-subtitle reveal">A arquitetura que entregamos — animada do jeito que ela roda em produção.</p>
-        <div class="pipeline-wrap reveal">
-            <svg viewBox="0 0 920 360" xmlns="http://www.w3.org/2000/svg" class="pipeline-svg" role="img" aria-label="Diagrama animado: fontes de dados passam por ETL, chegam ao data warehouse e alimentam ML e BI">
-                <!-- conexões -->
-                <path id="pl-s1" class="pl-link" d="M170 82 C 220 82, 220 160, 270 168"/>
-                <path id="pl-s2" class="pl-link" d="M170 182 L 270 182"/>
-                <path id="pl-s3" class="pl-link" d="M170 282 C 220 282, 220 204, 270 196"/>
-                <path id="pl-s4" class="pl-link" d="M400 182 L 490 182"/>
-                <path id="pl-s5" class="pl-link" d="M630 168 C 680 160, 670 92, 720 92"/>
-                <path id="pl-s6" class="pl-link" d="M630 196 C 680 204, 670 262, 720 262"/>
-
-                <!-- pacotes de dados viajando -->
-                <circle class="pl-dot" r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath href="#pl-s1"/></animateMotion></circle>
-                <circle class="pl-dot" r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.9s"><mpath href="#pl-s2"/></animateMotion></circle>
-                <circle class="pl-dot" r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="1.7s"><mpath href="#pl-s3"/></animateMotion></circle>
-                <circle class="pl-dot pl-dot-cyan" r="4"><animateMotion dur="2s" repeatCount="indefinite" begin="0.4s"><mpath href="#pl-s4"/></animateMotion></circle>
-                <circle class="pl-dot pl-dot-cyan" r="4"><animateMotion dur="2s" repeatCount="indefinite" begin="1.4s"><mpath href="#pl-s4"/></animateMotion></circle>
-                <circle class="pl-dot pl-dot-green" r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.7s"><mpath href="#pl-s5"/></animateMotion></circle>
-                <circle class="pl-dot pl-dot-green" r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.9s"><mpath href="#pl-s6"/></animateMotion></circle>
-
-                <!-- fontes -->
-                <g class="pl-node">
-                    <rect x="40" y="60" width="130" height="44" rx="10"/>
-                    <text x="105" y="87" class="pl-label">APIs / SaaS</text>
-                </g>
-                <g class="pl-node">
-                    <rect x="40" y="160" width="130" height="44" rx="10"/>
-                    <text x="105" y="187" class="pl-label">Bancos de Dados</text>
-                </g>
-                <g class="pl-node">
-                    <rect x="40" y="260" width="130" height="44" rx="10"/>
-                    <text x="105" y="287" class="pl-label">Planilhas / Arquivos</text>
-                </g>
-
-                <!-- ETL -->
-                <g class="pl-node pl-node-main">
-                    <rect x="270" y="140" width="130" height="84" rx="12"/>
-                    <text x="335" y="176" class="pl-title">ETL / ELT</text>
-                    <text x="335" y="198" class="pl-sub">Python · Airflow</text>
-                </g>
-
-                <!-- Warehouse -->
-                <g class="pl-node pl-node-main">
-                    <rect x="490" y="140" width="140" height="84" rx="12"/>
-                    <text x="560" y="176" class="pl-title">Warehouse</text>
-                    <text x="560" y="198" class="pl-sub">Redshift · RDS</text>
-                </g>
-
-                <!-- Saídas -->
-                <g class="pl-node pl-node-out">
-                    <rect x="720" y="60" width="160" height="64" rx="12"/>
-                    <text x="800" y="88" class="pl-title">Machine Learning</text>
-                    <text x="800" y="108" class="pl-sub">FastAPI · XGBoost</text>
-                </g>
-                <g class="pl-node pl-node-out">
-                    <rect x="720" y="230" width="160" height="64" rx="12"/>
-                    <text x="800" y="258" class="pl-title">BI &amp; Dashboards</text>
-                    <text x="800" y="278" class="pl-sub">Power BI · Metabase</text>
-                </g>
-            </svg>
+    <!-- ── Trajetória ───────────────────────────────────────── -->
+    <section class="section" id="trajetoria" aria-labelledby="tl-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.036">git log --carreira</span>
+            <h2 class="section-title" id="tl-title" data-decode data-i18n="index.037">Trajetória</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.038">Do orçamento e dos dados de RH à engenharia de operações em um grupo de crédito e investimentos.</p>
         </div>
+        <div class="timeline-wrap" style="position:relative">
+          <ol class="timeline" id="timeline" role="list"></ol>
+        </div>
+      </div>
     </section>
 
-    <!-- Cases / Projetos -->
-    <section id="projetos" class="container">
-        <h2 class="section-title reveal">Cases & Projetos</h2>
-        <p class="section-subtitle reveal">Soluções reais entregues — automação, pipelines de dados, ML em produção, BI e sistemas.</p>
-        <div class="projetos-grid">
-            <a href="https://www.dffinance.com.br/" target="_blank" rel="noopener" class="projeto-card projeto-live reveal">
-                <span class="live-badge"><span class="live-dot"></span>NO AR</span>
-                <div class="projeto-banner banner-emerald">
-                    <span class="projeto-banner-icon">💰</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>DF Finance — SaaS de Gestão Financeira</h4>
-                    <p>
-                        Produto próprio em produção: SaaS freemium de finanças pessoais com lançamentos de
-                        granularidade máxima (20+ campos), multi-usuário, PWA instalável, auditoria e anexos.
-                        Rodando 100% na AWS — EC2 com Docker + Caddy, PostgreSQL no RDS, anexos no S3 e
-                        deploy contínuo via GitHub Actions.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Flask</span><span>PostgreSQL</span><span>AWS EC2</span><span>RDS</span><span>S3</span><span>Docker</span><span>CI/CD</span>
-                    </div>
-                    <span class="projeto-link">Acessar dffinance.com.br →</span>
-                </div>
-            </a>
-
-            <div class="projeto-card reveal">
-                <img src="pictures/projeto1.png" loading="lazy" alt="App de Gestão de Matrículas">
-                <div class="projeto-body">
-                    <h4>App de Gestão de Matrículas</h4>
-                    <p>
-                        Aplicativo em Python para automatizar o processo de matrícula em creche. Gerava formulários, criava
-                        apresentações PowerPoint com dados dos alunos para assinatura de contratos, com banco SQLite3 integrado.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>SQLite3</span><span>python-pptx</span>
-                    </div>
-                    <a href="https://github.com/Wendel-Ventura" target="_blank" class="projeto-link">Ver no GitHub →</a>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.1s">
-                <img src="pictures/pbi.png" loading="lazy" alt="Workspace Power BI">
-                <div class="projeto-body">
-                    <h4>Workspace Power BI — Time de Indicadores</h4>
-                    <p>
-                        Workspace completa para o time de indicadores, integrando mais de 20 painéis no Power BI com dados
-                        estruturados, visualizações intuitivas e foco em usabilidade para tomada de decisões estratégicas.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Power BI</span><span>DAX</span><span>SQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.2s">
-                <div class="projeto-body sem-img">
-                    <h4>Banco de Dados & Integrações para RH</h4>
-                    <p>
-                        Criação de banco de dados completo para equipes de RH, desde schemas até integração com APIs para
-                        automação de importações. Carregamento de arquivos Excel com Python, Pandas e NumPy.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>SQL</span><span>Pandas</span><span>APIs</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.1s">
-                <div class="projeto-banner banner-violet">
-                    <span class="projeto-banner-icon">🥗</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>NutriFlow — Plataforma SaaS de Nutrição</h4>
-                    <p>
-                        Plataforma SaaS completa conectando pacientes, nutricionistas e clínicas. Autenticação multi-perfil,
-                        check-ins de refeições, gráficos de evolução, chat em tempo real e painel admin com analytics de uso.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>FastAPI</span><span>React Native</span><span>Next.js</span><span>SQLite</span><span>JWT</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.2s">
-                <div class="projeto-banner banner-blue">
-                    <span class="projeto-banner-icon">⚡</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>Adiante Recebíveis — Suite de Automações</h4>
-                    <p>
-                        Ecossistema de automações para backoffice de fintech: relatório mensal de comissões para 20+ parceiros
-                        (MySQL Aurora + Redshift), reconciliação de pagamentos PIX/Boleto cruzando 4 fontes (Starkbank, Grafeno,
-                        Itaú, banco de dados), notificações de protesto automáticas via Outlook, integração com Pipefy GraphQL
-                        para mover centenas de cards em lote e wizard GUI de liberação de crédito.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>AWS Redshift</span><span>MySQL Aurora</span><span>Pipefy GraphQL</span><span>Tkinter</span><span>Outlook COM</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.3s">
-                <div class="projeto-banner banner-amber">
-                    <span class="projeto-banner-icon">🛠️</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>GCB Investimentos — Painel Admin Self-Service</h4>
-                    <p>
-                        Painel Streamlit de operações administrativas substituindo acesso direto ao banco: anonimização de clientes,
-                        cancelamento de investimentos, desbloqueio de contas, atualização de cadastro e reset de BaaS. Inclui
-                        scripts de criação de cupons em lote, cancelamento bulk de underwritings e upload de documentos (lâmina)
-                        para o portal do investidor.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>Streamlit</span><span>REST APIs</span><span>Jupyter</span><span>AWS S3</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal">
-                <div class="projeto-banner banner-violet">
-                    <span class="projeto-banner-icon">🎯</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>Classificador Automático de Tickets com NLP</h4>
-                    <p>
-                        Modelo de ML para triagem automática de chamados operacionais. Pipeline completo de texto:
-                        limpeza, vetorização TF-IDF e avaliação de classificadores (Logistic Regression, Random Forest, XGBoost).
-                        Retorno com previsão de categoria e score de confiança para roteamento inteligente de demandas.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>Scikit-learn</span><span>TF-IDF</span><span>XGBoost</span><span>NLP</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.1s">
-                <div class="projeto-banner banner-blue">
-                    <span class="projeto-banner-icon">🔄</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>Pipeline de Ingestão & Transformação Real-Time</h4>
-                    <p>
-                        Pipeline orientado a eventos para ingestão de dados financeiros em tempo real via webhooks e APIs.
-                        Transformação e validação com Python, carga incremental no Redshift e monitoramento com CloudWatch.
-                        Alertas automáticos para anomalias de volume, latência e qualidade dos dados.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>Python</span><span>AWS Redshift</span><span>CloudWatch</span><span>n8n</span><span>Webhooks</span><span>SQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projeto-card reveal" style="transition-delay: 0.2s">
-                <div class="projeto-banner banner-amber">
-                    <span class="projeto-banner-icon">💳</span>
-                </div>
-                <div class="projeto-body">
-                    <h4>API de Credit Scoring com ML em Produção</h4>
-                    <p>
-                        Microserviço REST com FastAPI expondo modelo XGBoost de scoring de crédito.
-                        Feature engineering sobre histórico transacional, serialização com joblib,
-                        validação de payload com Pydantic e resposta com score numérico + faixa de risco.
-                        Containerizado com Docker para deploy em produção.
-                    </p>
-                    <div class="projeto-tags">
-                        <span>FastAPI</span><span>Python</span><span>XGBoost</span><span>Pydantic</span><span>Docker</span>
-                    </div>
-                </div>
-            </div>
-
+    <!-- ── Para onde estou indo ────────────────────────────── -->
+    <section class="section" id="rumo" aria-labelledby="rumo-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.039">git checkout -b proximo</span>
+            <h2 class="section-title" id="rumo-title" data-decode data-i18n="index.040">Para onde estou indo</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.041">O que estou estudando agora e os projetos que vêm depois. Fica separado da experiência de propósito: é aprendizado em curso, não entrega.</p>
         </div>
+        <div class="rumo-grid" id="rumo-grid"></div>
+        <div class="rumo-next" data-reveal>
+          <h3 data-i18n="index.042">Próximos projetos</h3>
+          <ol class="nx-list" id="rumo-next" role="list"></ol>
+        </div>
+      </div>
     </section>
 
-    <!-- Sobre / Quem somos -->
-    <section id="sobre" class="container sobre-section">
-        <h2 class="section-title reveal">Quem somos</h2>
-        <p class="section-subtitle reveal">A empresa por trás das soluções — e o especialista que as executa.</p>
-        <div class="sobre-grid reveal">
-            <div class="sobre-foto-col">
-                <div class="sobre-foto-wrap">
-                    <img src="pictures/file-_2_.png" loading="lazy" alt="Wendel Ventura — Fundador da Ventura Analytics">
-                </div>
-                <div class="sobre-nome">
-                    <h3>Wendel Ventura</h3>
-                    <p>Fundador &amp; Lead Engineer</p>
-                </div>
-                <div class="sobre-sociais">
-                    <a href="https://www.linkedin.com/in/wendelventura" target="_blank" class="sobre-social-btn linkedin-btn">
-                        <img src="pictures/linkedin.png" width="16" height="16" alt="">LinkedIn
-                    </a>
-                    <a href="https://github.com/Wendel-Ventura" target="_blank" class="sobre-social-btn github-btn">
-                        GitHub
-                    </a>
-                </div>
-                <a href="curriculo.pdf" download class="sobre-cv-btn">↓ Baixar CV</a>
-            </div>
-            <div class="sobre-bio-col">
-                <p class="sobre-bio">
-                    A <strong>Ventura Analytics</strong> nasceu da combinação de experiência em empresas líderes —
-                    Grupo Casas Bahia, Tok&amp;Stok, Allied Brasil e Grupo GCB — com a missão de levar soluções
-                    de dados de qualidade enterprise para empresas de qualquer porte.
-                </p>
-                <p class="sobre-bio">
-                    Fundada em agosto de 2025, a empresa entrega projetos completos em Engenharia de Dados,
-                    Machine Learning, Automação e BI. Cada entrega é conduzida diretamente pelo especialista —
-                    sem intermediários, sem surpresas.
-                </p>
-                <div class="diferenciais-grid">
-                    <div class="diferencial-item">
-                        <span class="dif-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
-                        <div>
-                            <strong>Entregas em produção</strong>
-                            <p>Não fazemos POCs que ficam na gaveta. O código vai para o ar.</p>
-                        </div>
-                    </div>
-                    <div class="diferencial-item">
-                        <span class="dif-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linejoin="round"><path d="M17.5 18a4.5 4.5 0 0 0 .42-8.98 6 6 0 0 0-11.7 1.7A4 4 0 0 0 7 18h10.5z"/></svg></span>
-                        <div>
-                            <strong>Stack moderna</strong>
-                            <p>Python, AWS, APIs atuais — sem gambiarras legadas.</p>
-                        </div>
-                    </div>
-                    <div class="diferencial-item">
-                        <span class="dif-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/><path d="M10 21v-3h4v3"/></svg></span>
-                        <div>
-                            <strong>Empresa regularizada</strong>
-                            <p>CNPJ ativo, Simples Nacional, emissão de nota fiscal.</p>
-                        </div>
-                    </div>
-                    <div class="diferencial-item">
-                        <span class="dif-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.4-4.1-1L3 20l1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
-                        <div>
-                            <strong>Contato direto</strong>
-                            <p>Você fala direto com quem vai fazer o projeto.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ── Serviços ─────────────────────────────────────────── -->
+    <section class="section" id="servicos" aria-labelledby="srv-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.043">ventura-analytics --servicos</span>
+            <h2 class="section-title" id="srv-title" data-decode data-i18n="index.044">O que eu faço para empresas</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.045">Pela Ventura Analytics, atendo empresas que precisam organizar dados, automatizar rotinas ou ter uma ferramenta própria. Você fala direto com quem faz.</p>
         </div>
+        <ul class="services" id="services" role="list"></ul>
+        <div class="service-cta" data-reveal>
+          <p id="services-foot"></p>
+          <a class="btn" id="services-wa" href="#contato" data-magnet data-i18n="index.046">Pedir orçamento no WhatsApp</a>
+        </div>
+        <p class="company" id="company"></p>
+      </div>
     </section>
 
-    <!-- Stack Técnico -->
-    <section id="stack" class="container skills-section">
-        <h2 class="section-title reveal">Nossa Stack</h2>
-        <p class="section-subtitle reveal">Tecnologias e ferramentas utilizadas em produção nos projetos da Ventura Analytics.</p>
-        <div class="skills-grid reveal">
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span> Data Engineering</h3>
-                <div class="skill-badges">
-                    <span>ETL / ELT</span><span>Data Pipelines</span><span>Data Warehouse</span>
-                    <span>Data Lake</span><span>Data Modeling</span><span>SQL</span>
-                    <span>Data Quality</span><span>APIs</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linejoin="round"><path d="M17.5 18a4.5 4.5 0 0 0 .42-8.98 6 6 0 0 0-11.7 1.7A4 4 0 0 0 7 18h10.5z"/></svg></span> Cloud & DevOps</h3>
-                <div class="skill-badges">
-                    <span>AWS Redshift</span><span>AWS RDS</span><span>AWS S3</span>
-                    <span>CloudWatch</span><span>GCP</span><span>Git / GitHub</span>
-                    <span>Docker</span><span>Logs & Métricas</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span> Data Science & MLOps</h3>
-                <div class="skill-badges">
-                    <span>Python</span><span>Pandas</span><span>NumPy</span>
-                    <span>Scikit-learn</span><span>XGBoost</span><span>TF-IDF</span>
-                    <span>Clustering</span><span>Feature Engineering</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span> Automação & APIs</h3>
-                <div class="skill-badges">
-                    <span>n8n</span><span>REST APIs</span><span>GraphQL</span>
-                    <span>Webhooks</span><span>Pipefy</span><span>Scripts Python</span>
-                    <span>FastAPI</span><span>Bots Operacionais</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M8 17v-5M13 17V8M18 17v-9"/></svg></span> BI & Analytics</h3>
-                <div class="skill-badges">
-                    <span>Power BI</span><span>Metabase</span><span>Tableau</span>
-                    <span>DAX</span><span>KPIs Executivos</span><span>Dashboards Operacionais</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3 class="skill-cat-title"><span class="skill-cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5M12 19h8"/></svg></span> Linguagens</h3>
-                <div class="skill-badges">
-                    <span>Python</span><span>SQL</span><span>JavaScript</span>
-                    <span>C#</span><span>R</span>
-                </div>
-            </div>
+    <!-- ── Sobre ────────────────────────────────────────────── -->
+    <section class="section" id="sobre" aria-labelledby="about-title">
+      <div class="wrap about">
+        <figure class="photo" data-reveal>
+          <img src="pictures/img_my.jpg" alt="Wendel Ventura falando ao microfone ao lado de uma projeção" width="420" height="420" loading="lazy" data-i18n-attr="alt|index.122">
+        </figure>
+        <div class="about-text" data-reveal style="--d:1">
+          <span class="kicker" data-i18n="index.047">whoami</span>
+          <h2 class="section-title" id="about-title" data-decode style="margin-bottom:1.5rem" data-i18n="index.048">Sobre</h2>
+          <p data-i18n="index.049">Comecei como jovem aprendiz na gestão orçamentária do Grupo Casas Bahia e fui para dados de RH, indicadores na Tok&amp;Stok e people analytics na Allied Brasil. Desde 2025 estou no Grupo GCB, onde operação, dados e engenharia se encontram.</p>
+          <p data-i18n="index.050">O que me move é tirar uma rotina da planilha e do acesso direto ao banco e colocá-la num fluxo com validação, permissão e registro. Em agosto de 2025 abri a Ventura Analytics para fazer esse trabalho também com outras empresas.</p>
+          <ul class="edu" id="edu" role="list"></ul>
+          <div class="langs" id="langs"></div>
+          <p style="margin-top:1.5rem"><a class="btn btn-ghost" href="cursos.html" id="certs-link" data-i18n="index.051">Ver os certificados</a></p>
         </div>
+      </div>
     </section>
 
-    <!-- Trajetória Profissional -->
-    <section id="historico" class="secao">
-        <h2 class="section-title reveal">Trajetória Profissional</h2>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle">
-                <img src="pictures/pj.jpeg" alt="Grupo GCB">
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Grupo GCB</h3>
-                    <span class="exp-periodo">Set 2025 — Atual</span>
-                </div>
-                <p class="exp-cargo">Analista de Operações — Dados, Automação & Integrações (PJ)</p>
-                <span>
-                    Pipelines Python/n8n para processos operacionais críticos, integração de sistemas via APIs REST/GraphQL e webhooks,
-                    dashboards operacionais no Metabase e investigação N2 com análise de logs e qualidade de dados.
-                    Automação de conciliações, relatórios e atualizações de status entre bancos, Pipefy e sistemas externos.
-                    Suporte a demandas AWS (Redshift, RDS, S3, CloudWatch).
-                </span>
-            </div>
-        </div>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle logo-va">
-                <svg width="28" height="24" viewBox="0 0 30 26" fill="none">
-                    <defs>
-                        <linearGradient id="vaGrad2" x1="0" y1="0" x2="30" y2="26" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#22d3ee"/>
-                            <stop offset="100%" stop-color="#818cf8"/>
-                        </linearGradient>
-                    </defs>
-                    <path d="M1 2L15 25L29 2H24L15 19L6 2H1Z" fill="url(#vaGrad2)"/>
-                    <line x1="8.5" y1="15" x2="21.5" y2="15" stroke="url(#vaGrad2)" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Ventura Analytics</h3>
-                    <span class="exp-periodo">Ago 2025 — Atual</span>
-                </div>
-                <p class="exp-cargo">Fundador — Data, ML & Automation Consulting</p>
-                <span>
-                    Soluções completas de dados e automação: diagnóstico, arquitetura, pipelines, dashboards e implantação.
-                    Desenvolvimento de scripts, integrações e produtos analíticos com Python, SQL, APIs e BI.
-                    Aplicação de Machine Learning para classificação de demandas, otimização de processos e geração de insights.
-                </span>
-            </div>
-        </div>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle">
-                <img src="pictures/allied.png" alt="Allied Brasil">
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Allied Brasil</h3>
-                    <span class="exp-periodo">Jul 2024 — Set 2025</span>
-                </div>
-                <p class="exp-cargo">Analista de Dados — People Analytics</p>
-                <span>
-                    Responsável pelas rotinas de Data Warehouse de RH, automações em Python e integração de múltiplas fontes corporativas.
-                    Dashboards estratégicos em Power BI para liderança e RH. Modelagem e padronização com SQL/Python.
-                    Automações que economizaram <strong style="-webkit-text-fill-color:initial;color:#a5b4fc">10+ horas semanais</strong> e
-                    dashboards que reduziram <strong style="-webkit-text-fill-color:initial;color:#a5b4fc">25% o tempo de análise</strong>.
-                </span>
-            </div>
-        </div>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle">
-                <img src="pictures/tokstok.jpeg" alt="Tok&Stok">
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Tok&amp;Stok</h3>
-                    <span class="exp-periodo">Nov 2023 — Jun 2024</span>
-                </div>
-                <p class="exp-cargo">Analista de Indicadores</p>
-                <span>
-                    Modelagem de bases de indicadores e rotinas de dados em Data Lake, Excel e Power BI.
-                    Automação de análises com Python, SQL, R e C# para reduzir tarefas manuais.
-                    Construção de dashboards e análises de headcount/orçamento para apoio à tomada de decisão.
-                </span>
-            </div>
-        </div>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle">
-                <img src="pictures/grupo cb.jpeg" alt="Grupo Casas Bahia">
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Grupo Casas Bahia</h3>
-                    <span class="exp-periodo">Dez 2022 — Out 2023</span>
-                </div>
-                <p class="exp-cargo">Assistente de RH — Dados, BI & SQL</p>
-                <span>
-                    Suporte a bases SQL, ETL, controle de acesso e tabelas de segurança.
-                    Criação e evolução de painéis em Power BI/Tableau — headcount, horas extras e indicadores de RH.
-                    Atuação com dados sensíveis, alta volumetria de arquivos e atendimento a áreas-cliente.
-                </span>
-            </div>
-        </div>
-
-        <div class="experiencia-card reveal">
-            <div class="logo-circle">
-                <img src="pictures/grupo cb.jpeg" alt="Grupo Casas Bahia">
-            </div>
-            <div class="experiencia-conteudo">
-                <div class="exp-header">
-                    <h3>Grupo Casas Bahia</h3>
-                    <span class="exp-periodo">2020 — 2021</span>
-                </div>
-                <p class="exp-cargo">Jovem Aprendiz</p>
-                <span>
-                    Atuação junto à equipe de Gestão Orçamentária com planejamentos estratégicos para otimizar o desempenho financeiro.
-                    Responsável pelo fechamento mensal de contas e análise de resultados.
-                </span>
-            </div>
-        </div>
+    <!-- ── Contato ──────────────────────────────────────────── -->
+    <section class="section contact" id="contato" aria-labelledby="contact-title">
+      <div class="wrap">
+        <span class="kicker" data-i18n="index.052">ping wendel</span>
+        <h2 class="contact-big" id="contact-title"><span data-i18n="index.053">Vamos</span><span data-i18n="index.054">conversar?</span></h2>
+        <p class="section-lead" style="margin-top:1.5rem" data-i18n="index.055">Para projetos, vagas ou uma conversa sobre dados e automação.</p>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
     </section>
+  </main>
 
-    <!-- Formação -->
-    <section id="formacao" class="container formacao-section">
-        <h2 class="section-title reveal">Formação & Certificações</h2>
-        <p class="section-subtitle reveal">Base acadêmica sólida e desenvolvimento técnico contínuo.</p>
-        <div class="formacao-grid reveal">
-            <div class="formacao-card">
-                <div class="formacao-icon">🎓</div>
-                <div class="formacao-body">
-                    <span class="formacao-tipo">Graduação</span>
-                    <h4>Bacharelado em Ciência da Computação</h4>
-                    <p>FAM — Faculdade das Américas</p>
-                    <span class="formacao-ano">Em andamento</span>
-                </div>
-            </div>
-            <div class="formacao-card">
-                <div class="formacao-icon">🏅</div>
-                <div class="formacao-body">
-                    <span class="formacao-tipo">Certificação Técnica</span>
-                    <h4>Python Fundamentals for IT</h4>
-                    <p>Huawei ICT Academy</p>
-                    <span class="formacao-ano">2023</span>
-                </div>
-            </div>
-            <div class="formacao-card">
-                <div class="formacao-icon">⚡</div>
-                <div class="formacao-body">
-                    <span class="formacao-tipo">Trilhas Técnicas</span>
-                    <h4>Cientista de Dados · Engenheiro de Dados · ML</h4>
-                    <p>Alura — 960+ horas concluídas</p>
-                    <span class="formacao-ano">2022 – 2024</span>
-                </div>
-            </div>
-            <div class="formacao-card">
-                <div class="formacao-icon">🌐</div>
-                <div class="formacao-body">
-                    <span class="formacao-tipo">Capacitação</span>
-                    <h4>Google Cloud Foundations · Capacitação Tech</h4>
-                    <p>Google · Instituto PROA</p>
-                    <span class="formacao-ano">2021 – 2022</span>
-                </div>
-            </div>
+  <footer class="footer">
+    <div class="wrap">
+      <span id="footer-company">Ventura Analytics</span>
+      <span id="footer-updated" data-i18n="index.056">feito à mão em HTML, CSS e JavaScript</span>
+    </div>
+  </footer>
+
+
+  <!-- ── Case Adiante: janela própria, aberta por "Ler case" ── -->
+  <dialog class="case-modal" id="case-modal" aria-labelledby="case-title">
+    <div class="intro" id="case-intro" aria-hidden="true">
+      <div class="desk-scene">
+        <div class="pc" id="pc">
+          <div class="pc-screen" id="pc-screen">
+            <div class="ed-top"><i></i><i></i><i></i><span>aprovar-acordo.html</span><span class="ed-branch">feat/renegociacao</span></div>
+            <pre class="ed-code"><code id="ed-code"></code></pre>
+            <div class="ed-term" id="ed-term"></div>
+          </div>
+          <div class="pc-neck"></div>
+          <div class="pc-base"></div>
         </div>
-    </section>
-
-    <!-- Orçamento -->
-    <section id="orcamento" class="container orcamento-section">
-        <h2 class="section-title reveal">Monte seu Orçamento</h2>
-        <p class="section-subtitle reveal">Selecione o tipo de projeto e configure os detalhes — o valor é calculado em tempo real.</p>
-
-        <div class="orcamento-wrapper reveal">
-
-            <div class="orc-bloco">
-                <h3 class="orc-label">Tipo de Serviço</h3>
-                <div class="orc-cards" id="tipo-cards">
-                    <div class="orc-card" data-value="sistema">
-                        <span class="orc-icon">🖥️</span>
-                        <strong>Sistema / App</strong>
-                        <small>Python, Web, APIs</small>
-                    </div>
-                    <div class="orc-card" data-value="analitico">
-                        <span class="orc-icon">📊</span>
-                        <strong>Análise & Power BI</strong>
-                        <small>Dashboards, relatórios</small>
-                    </div>
-                    <div class="orc-card" data-value="automacao">
-                        <span class="orc-icon">⚙️</span>
-                        <strong>Automação</strong>
-                        <small>Scripts, processos</small>
-                    </div>
-                    <div class="orc-card" data-value="banco">
-                        <span class="orc-icon">🗄️</span>
-                        <strong>Banco de Dados</strong>
-                        <small>Schema, integração</small>
-                    </div>
-                </div>
-            </div>
-
-            <div id="orc-dinamico"></div>
-
-            <div class="orc-bloco" id="bloco-prazo" style="display:none">
-                <hr class="orc-divider" style="margin-top:0">
-                <h3 class="orc-label">Prazo de Entrega</h3>
-                <div class="orc-radio-group">
-                    <label class="orc-radio">
-                        <input type="radio" name="prazo" value="urgente">
-                        <span>🔴 Urgente<em>até 1 semana &nbsp;+50%</em></span>
-                    </label>
-                    <label class="orc-radio">
-                        <input type="radio" name="prazo" value="normal" checked>
-                        <span>🟡 Normal<em>2 – 3 semanas</em></span>
-                    </label>
-                    <label class="orc-radio">
-                        <input type="radio" name="prazo" value="flexivel">
-                        <span>🟢 Flexível<em>1 mês ou mais &nbsp;−10%</em></span>
-                    </label>
-                </div>
-            </div>
-
-            <div id="orc-resultado" style="display:none">
-                <hr class="orc-divider">
-                <div class="orc-preco-wrap">
-                    <span class="orc-preco-label">Estimativa de Investimento</span>
-                    <span class="orc-preco" id="orc-preco">R$ 0</span>
-                    <span class="orc-preco-nota">* Valor estimado. Orçamento final confirmado após análise do projeto.</span>
-                </div>
-                <div class="orc-form">
-                    <input type="text"  id="orc-nome"  placeholder="Seu nome completo"  class="orc-input">
-                    <input type="email" id="orc-email" placeholder="Seu melhor e-mail"   class="orc-input">
-                    <textarea id="orc-obs" placeholder="Detalhes adicionais sobre o projeto (opcional)" class="orc-input orc-textarea" rows="3"></textarea>
-                    <button class="botao orc-btn" id="orc-enviar">
-                        <img src="pictures/whats.png" width="18" height="18" alt="" style="filter:brightness(10)">
-                        Enviar pelo WhatsApp
-                        <span class="botao-arrow">→</span>
-                    </button>
-                </div>
-            </div>
-
+        <div class="kb" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span class="kb-enter" id="kb-enter">enter</span>
         </div>
-    </section>
+      </div>
+      <button type="button" class="intro-skip" id="intro-skip" data-i18n="index.057">Pular animação</button>
+    </div>
 
-    <!-- Contato -->
-    <section id="contato" class="card contato-section reveal">
-        <h2>Vamos trabalhar juntos?</h2>
-        <p class="section-subtitle">A Ventura Analytics está pronta para o seu próximo projeto de dados.</p>
-        <div class="contato-empresa-info">
-            <span>Ventura Analytics · Wendel Ventura de Almeida LTDA</span>
-            <span>CNPJ 62.476.111/0001-26 · Simples Nacional · Emitimos Nota Fiscal</span>
+    <div class="case-view" id="case-view">
+      <header class="case-bar">
+        <span class="case-bar-path" data-i18n-html="index.001">~/projetos/<b>adiante</b>/case.md</span>
+        <button type="button" class="btn btn-ghost" id="case-close"><span data-i18n="index.058">Fechar</span> <kbd>Esc</kbd></button>
+      </header>
+      <div class="wrap case-wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker" data-i18n="index.059">case --adiante</span>
+            <h2 class="section-title" id="case-title" data-i18n="index.060">Painel administrativo Adiante</h2>
+          </div>
+          <p class="section-lead" data-i18n="index.061">Trabalho em equipe no Grupo GCB. Conto o problema, o que o painel faz, o que entreguei e o que ainda está aberto. Nomes de parceiros, dados e endereços internos ficam de fora.</p>
         </div>
-        <div class="contato-links">
-            <a href="https://wa.me/5511961731575?text=Ola%20tudo%20bem?%20Gostaria%20de%20fazer%20um%20orcamento%20de%20projeto%20com%20a%20Ventura%20Analytics." target="_blank" class="botao-whatsapp">
-                <img src="pictures/whats.png" width="22" height="22" alt="WhatsApp">
-                WhatsApp
-            </a>
-            <a href="https://www.linkedin.com/in/wendelventura" target="_blank" class="botao-linkedin">
-                <img src="pictures/linkedin.png" width="22" height="22" alt="LinkedIn">
-                LinkedIn
-            </a>
+
+        <div class="case-intro">
+          <div>
+            <p class="case-lede" data-i18n="index.062">A Adiante antecipa recebíveis e concede crédito para empresas. Aprovar notas, ajustar cobranças, consultar clientes e conduzir renegociações dependia de acesso direto ao banco, scripts locais e vários sistemas separados.</p>
+            <p data-i18n="index.063">Faltava um lugar único onde cada pessoa visse só o que pode fazer e onde toda ação ficasse registrada. Em operação financeira, um clique duplicado ou uma permissão aberta demais vira prejuízo. A resposta foi um painel web interno com auto-serviços, consultas, ficha do cliente, crédito e cobrança, atrás de login corporativo, controle de acesso e auditoria.</p>
+          </div>
+          <dl class="facts">
+            <div><dt data-i18n="index.064">período</dt><dd>Jun 2026<small data-i18n="index.065">até hoje</small></dd></div>
+            <div><dt data-i18n="index.066">auto-serviços ligados</dt><dd><span data-count="20">20</span><small data-i18n="index.067">ações operacionais</small></dd></div>
+            <div><dt data-i18n="index.068">arquivos de teste</dt><dd><span data-count="129">129</span><small data-i18n="index.069">93 no back, 36 no front</small></dd></div>
+            <div><dt data-i18n="index.070">decisões registradas</dt><dd><span data-count="29">29</span><small data-i18n="index.071">ADRs no repositório</small></dd></div>
+          </dl>
         </div>
-    </section>
 
-    <footer>
-        <div class="footer-grid container">
-            <div class="footer-brand">
-                <a href="#hero" class="logo footer-logo">
-                    <svg class="logo-mark" width="26" height="22" viewBox="0 0 30 26" fill="none">
-                        <defs>
-                            <linearGradient id="vaGrad3" x1="0" y1="0" x2="30" y2="26" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#22d3ee"/>
-                                <stop offset="100%" stop-color="#818cf8"/>
-                            </linearGradient>
-                        </defs>
-                        <path d="M1 2L15 25L29 2H24L15 19L6 2H1Z" fill="url(#vaGrad3)"/>
-                        <line x1="8.5" y1="15" x2="21.5" y2="15" stroke="url(#vaGrad3)" stroke-width="2.5" stroke-linecap="round"/>
-                    </svg>
-                    <span>Ventura Analytics</span>
-                </a>
-                <p>Soluções em Data Science, Machine Learning, Automação e Analytics para empresas que precisam de resultados reais.</p>
+        <div class="sim">
+          <div class="sim-stage">
+            <div class="sim-bar">
+              <span class="sim-title" data-i18n="index.072">simulador · aprovar um acordo de renegociação</span>
+              <div class="sim-actions">
+                <button class="btn" type="button" id="sim-run" data-i18n="index.073">Aprovar acordo</button>
+                <button class="btn btn-ghost" type="button" id="sim-double" data-i18n="index.074">Clicar duas vezes</button>
+                <button class="btn btn-ghost" type="button" id="sim-deny" data-i18n="index.075">Sem permissão</button>
+              </div>
             </div>
-            <div class="footer-info">
-                <p><strong>Ventura Analytics</strong></p>
-                <p>Wendel Ventura de Almeida LTDA</p>
-                <p>CNPJ: 62.476.111/0001-26</p>
-                <p>Simples Nacional · Micro Empresa</p>
-                <p>Fundada em agosto de 2025</p>
+            <div class="sim-scroll">
+              <svg id="sim-svg" viewBox="0 0 640 300" role="img" aria-labelledby="sim-svg-t sim-svg-d">
+                <title id="sim-svg-t" data-i18n="index.076">Caminho de uma requisição no painel</title>
+                <desc id="sim-svg-d" data-i18n="index.077">O navegador envia a ação para a API NestJS, que passa por autenticação, checagem de papel e grupo, trava atômica e auditoria antes de chamar o core de recebíveis. Leituras analíticas vão ao Redshift e o estado fica no PostgreSQL.</desc>
+              </svg>
             </div>
-            <div class="footer-links">
-                <a href="#servicos">Serviços</a>
-                <a href="#projetos">Cases</a>
-                <a href="#sobre">Sobre</a>
-                <a href="#orcamento">Orçamento</a>
-                <a href="cursos.html">Certificações</a>
-                <a href="#contato">Contato</a>
-            </div>
+            <p class="sim-tip" id="sim-tip" data-i18n="index.078">Passe o mouse ou o foco em cada etapa para ver o que ela faz. Os botões rodam três cenários do painel.</p>
+            <p class="only-mobile" style="font-size:.75rem;color:var(--ink-3)" data-i18n="index.079">Deslize o diagrama para o lado para ver tudo.</p>
+          </div>
+          <div class="sim-log">
+            <header><span data-i18n="index.080">auditoria</span><span id="sim-count" data-i18n="index.081">0 eventos</span></header>
+            <ol id="sim-log" aria-live="polite"><li class="empty" data-i18n="index.082">Nenhum evento ainda. Rode um cenário.</li></ol>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Ventura Analytics · Wendel Ventura de Almeida LTDA. Todos os direitos reservados.</p>
-            <div class="status-badge" id="status-badge" title="Monitoramento dos sistemas Ventura Analytics em produção">
-                <span class="status-dot"></span>
-                <span id="status-text">todos os sistemas no ar</span>
-            </div>
+
+        <div class="case-grid">
+          <div class="case-block">
+            <h3 data-i18n="index.083">Entregas de frontend e backend</h3>
+            <h4 data-i18n="index.084">frontend</h4>
+            <ul class="ticks">
+              <li data-i18n="index.085">Cobrança e renegociação: busca do devedor, proposta de acordo por PIX ou boleto, fila de aprovações e histórico.</li>
+              <li data-i18n="index.086">Cupons com busca paginada e desativação em massa.</li>
+              <li data-i18n="index.087">Dashboard com indicadores e séries diárias sobre um kit de gráficos reutilizável.</li>
+              <li data-i18n="index.088">Administração de usuários, papéis, grupos de acesso e auditoria.</li>
+              <li data-i18n="index.089">Download de documentos em lote, compactados no próprio navegador.</li>
+              <li data-i18n="index.090">Formulários validados com Zod antes de chegar à API.</li>
+            </ul>
+            <h4 data-i18n="index.091">backend</h4>
+            <ul class="ticks">
+              <li data-i18n="index.092">Renegociação com trava atômica (pendente para processando) contra aprovação em duplicidade.</li>
+              <li data-i18n="index.093">Grupos de acesso que somam permissões do papel, do grupo e diretas, com negação por padrão.</li>
+              <li data-i18n="index.094">Hierarquia de papéis: quem administra só gerencia quem está abaixo.</li>
+              <li data-i18n="index.095">Auditoria de sucesso, erro, negação e alerta, inclusive tentativas negadas e falhas de login, sem registrar senhas.</li>
+              <li data-i18n="index.096">Views no Redshift alimentando o dashboard sem tocar no banco transacional.</li>
+              <li data-i18n="index.097">Integração com workflows do n8n usando SQL parametrizado.</li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <h3 data-i18n="index.098">O que está pronto</h3>
+            <ul class="status-list">
+              <li><span class="status-tag is-done" data-i18n="index.099">implementado</span><span data-i18n="index.100">SSO corporativo, papéis e hierarquia, grupos de acesso, auditoria, auto-serviços, consultas com exportação, ficha do cliente, dashboard, cobrança e renegociação, cupons, crédito em lote por planilha, parcerias e configurações.</span></li>
+              <li><span class="status-tag is-partial" data-i18n="index.101">parcial</span><span data-i18n="index.102">Análise de grandes limites: código pronto, depende da credencial do bureau de crédito.</span></li>
+              <li><span class="status-tag is-planned" data-i18n="index.103">planejado</span><span data-i18n="index.104">Módulo de relatórios, previsto no plano original e ainda não iniciado.</span></li>
+            </ul>
+
+            <h3 style="margin-top:2.5rem" data-i18n="index.105">Decisões técnicas</h3>
+            <ul class="decisions" id="decisions">
+              <li class="decision"><button type="button" aria-expanded="true">Transação em um banco, análise em outro<i aria-hidden="true"></i></button><div class="decision-body"><div><p data-i18n="index.106">PostgreSQL guarda o estado do painel e a auditoria. O Redshift é só lido, para que consultas pesadas não disputem com a operação.</p></div></div></li>
+              <li class="decision"><button type="button" aria-expanded="false">Permissões que só somam<i aria-hidden="true"></i></button><div class="decision-body"><div><p data-i18n="index.107">A sincronização de permissões é aditiva: um deploy nunca apaga o acesso que alguém concedeu pela tela.</p></div></div></li>
+              <li class="decision"><button type="button" aria-expanded="false">Travar antes de escrever dinheiro<i aria-hidden="true"></i></button><div class="decision-body"><div><p data-i18n="index.108">Toda escrita financeira muda o status de forma atômica antes de chamar o core. Dois cliques ou duas abas não geram dois acordos. O simulador acima mostra isso.</p></div></div></li>
+              <li class="decision"><button type="button" aria-expanded="false">Nada de produção por padrão<i aria-hidden="true"></i></button><div class="decision-body"><div><p data-i18n="index.109">Sem endereço de produção nem senha pública como valor padrão, admin inicial obrigatório por ambiente e build do frontend que reprova se os dados simulados estiverem ligados.</p></div></div></li>
+              <li class="decision"><button type="button" aria-expanded="false">Servidor sem estado<i aria-hidden="true"></i></button><div class="decision-body"><div><p data-i18n="index.110">A API foi preparada para rodar em AWS Lambda por imagem de container, o que exigiu tornar síncronos fluxos que dependiam de estado em memória.</p></div></div></li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <h3 data-i18n="index.111">Tecnologias</h3>
+            <ul class="stack-cloud">
+              <li>TypeScript</li><li>NestJS 11</li><li>Prisma 6</li><li>PostgreSQL</li><li>Amazon Redshift</li><li>React 18</li><li>Vite</li><li>TanStack Query</li><li>react-hook-form</li><li>Zod</li><li>Tailwind CSS</li><li>Recharts</li><li>Vitest</li><li>Testing Library</li><li>AWS Lambda</li><li>Amazon S3</li><li>Amazon Cognito</li><li>CloudWatch</li><li>Docker</li><li>GitHub Actions</li><li>n8n</li>
+            </ul>
+          </div>
+
+          <div class="case-role">
+            <h3 data-i18n="index.112">Minha contribuição</h3>
+            <p data-i18n-html="index.002">O projeto nasceu como um repositório único, com frontend e backend juntos. <strong>Comecei essa base em junho de 2026</strong>: autenticação, papéis e hierarquia, usuários, auditoria, auto-serviços e consultas. Na etapa de infraestrutura, dividimos o código em dois repositórios para publicar cada parte separadamente.</p>
+            <p data-i18n-html="index.003">Depois da divisão, fui o principal autor de <strong>cobrança e renegociação, cupons, dashboard e views no Redshift, grupos de acesso, múltiplos papéis por usuário, download em lote e aprovação de notas fiscais</strong>. Outros desenvolvedores conduziram o SSO corporativo, a migração para Lambda, o pipeline de deploy e os módulos de crédito e parcerias. Tudo passa por pull request, revisão e CI.</p>
+          </div>
         </div>
-    </footer>
-
-    <script src="tech.js"></script>
-    <script>
-        // Sticky header
-        const header = document.getElementById('header');
-        window.addEventListener('scroll', () => {
-            header.classList.toggle('scrolled', window.scrollY > 60);
-        });
-
-        // Menu mobile
-        const menuIcon = document.getElementById('menu-icon');
-        const navContainer = document.querySelector('.header .container');
-        menuIcon.addEventListener('click', () => navContainer.classList.toggle('active'));
-        document.querySelectorAll('#nav-links a').forEach(link => {
-            link.addEventListener('click', () => navContainer.classList.remove('active'));
-        });
-
-        // Custom cursor
-        const cursor = document.getElementById('cursor');
-        const follower = document.getElementById('cursor-follower');
-        let mx = 0, my = 0, fx = 0, fy = 0;
-
-        document.addEventListener('mousemove', e => {
-            mx = e.clientX; my = e.clientY;
-            cursor.style.left = mx + 'px';
-            cursor.style.top  = my + 'px';
-        });
-
-        (function animFollower() {
-            fx += (mx - fx) * 0.14;
-            fy += (my - fy) * 0.14;
-            follower.style.left = fx + 'px';
-            follower.style.top  = fy + 'px';
-            requestAnimationFrame(animFollower);
-        })();
-
-        document.querySelectorAll('a, button, .info-card, .projeto-card, .skill-tag, .servico-card').forEach(el => {
-            el.addEventListener('mouseenter', () => {
-                follower.style.transform = 'translate(-50%, -50%) scale(1.6)';
-                follower.style.borderColor = 'rgba(99, 102, 241, 0.7)';
-            });
-            el.addEventListener('mouseleave', () => {
-                follower.style.transform = 'translate(-50%, -50%) scale(1)';
-                follower.style.borderColor = 'rgba(99, 102, 241, 0.45)';
-            });
-        });
-
-        // ── Back to Top ──────────────────────────────────────────
-        const backTop = document.getElementById('back-top');
-        window.addEventListener('scroll', () => {
-            backTop.classList.toggle('visible', window.scrollY > 500);
-        }, { passive: true });
-        backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-        // ── Active Nav ───────────────────────────────────────────
-        const navSections = ['servicos', 'projetos', 'sobre', 'stack', 'historico', 'formacao', 'orcamento', 'contato'];
-        const navMap = {};
-        navSections.forEach(id => {
-            const link = document.querySelector(`#nav-links a[href="#${id}"]`);
-            if (link) navMap[id] = link;
-        });
-
-        window.addEventListener('scroll', () => {
-            let active = '';
-            navSections.forEach(id => {
-                const el = document.getElementById(id);
-                if (el && window.scrollY >= el.offsetTop - 140) active = id;
-            });
-            Object.entries(navMap).forEach(([id, link]) => {
-                link.classList.toggle('nav-active', id === active);
-            });
-        }, { passive: true });
-
-        // ── Typewriter ───────────────────────────────────────────
-        (function() {
-            const roles = [
-                'Engenharia de Dados',
-                'Machine Learning',
-                'Automação de Processos',
-                'Analytics & BI',
-                'Integrações de Sistemas'
-            ];
-            const el = document.getElementById('typewriter');
-            let idx = 0, char = 0, deleting = false;
-
-            function tick() {
-                const word = roles[idx];
-                el.textContent = deleting ? word.slice(0, --char) : word.slice(0, ++char);
-
-                if (!deleting && char === word.length) {
-                    deleting = true;
-                    setTimeout(tick, 2000);
-                    return;
-                }
-                if (deleting && char === 0) {
-                    deleting = false;
-                    idx = (idx + 1) % roles.length;
-                }
-                setTimeout(tick, deleting ? 55 : 85);
-            }
-            tick();
-        })();
-
-        // ── Scroll Progress ──────────────────────────────────────
-        const scrollProgress = document.getElementById('scroll-progress');
-        window.addEventListener('scroll', () => {
-            const max = document.documentElement.scrollHeight - window.innerHeight;
-            scrollProgress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
-        }, { passive: true });
-
-        // ── Rede de Partículas (hero) ────────────────────────────
-        (function() {
-            const canvas = document.getElementById('hero-canvas');
-            if (!canvas || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            const ctx = canvas.getContext('2d');
-            const hero = document.getElementById('hero');
-            let W, H, nodes = [], pmx = -9999, pmy = -9999, running = true;
-
-            function resize() {
-                W = canvas.width = hero.offsetWidth;
-                H = canvas.height = hero.offsetHeight;
-                const qty = Math.min(90, Math.floor(W * H / 22000));
-                nodes = Array.from({ length: qty }, () => ({
-                    x: Math.random() * W,
-                    y: Math.random() * H,
-                    vx: (Math.random() - 0.5) * 0.35,
-                    vy: (Math.random() - 0.5) * 0.35,
-                    r: Math.random() * 1.6 + 0.7
-                }));
-            }
-            resize();
-            window.addEventListener('resize', resize);
-
-            hero.addEventListener('mousemove', e => {
-                const rect = hero.getBoundingClientRect();
-                pmx = e.clientX - rect.left;
-                pmy = e.clientY - rect.top;
-            });
-            hero.addEventListener('mouseleave', () => { pmx = pmy = -9999; });
-
-            new IntersectionObserver(entries => {
-                running = entries[0].isIntersecting;
-                if (running) requestAnimationFrame(draw);
-            }).observe(hero);
-
-            const LINK = 130;
-            function draw() {
-                if (!running) return;
-                ctx.clearRect(0, 0, W, H);
-
-                for (const n of nodes) {
-                    n.x += n.vx; n.y += n.vy;
-                    if (n.x < 0 || n.x > W) n.vx *= -1;
-                    if (n.y < 0 || n.y > H) n.vy *= -1;
-
-                    const dx = pmx - n.x, dy = pmy - n.y;
-                    const dist = Math.hypot(dx, dy);
-                    if (dist < 140 && dist > 0.1) {
-                        n.x -= (dx / dist) * 0.6;
-                        n.y -= (dy / dist) * 0.6;
-                    }
-                }
-
-                for (let i = 0; i < nodes.length; i++) {
-                    for (let j = i + 1; j < nodes.length; j++) {
-                        const a = nodes[i], b = nodes[j];
-                        const d = Math.hypot(a.x - b.x, a.y - b.y);
-                        if (d < LINK) {
-                            ctx.strokeStyle = `rgba(99, 102, 241, ${0.16 * (1 - d / LINK)})`;
-                            ctx.lineWidth = 1;
-                            ctx.beginPath();
-                            ctx.moveTo(a.x, a.y);
-                            ctx.lineTo(b.x, b.y);
-                            ctx.stroke();
-                        }
-                    }
-                }
-
-                for (const n of nodes) {
-                    ctx.fillStyle = 'rgba(129, 140, 248, 0.5)';
-                    ctx.beginPath();
-                    ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-                requestAnimationFrame(draw);
-            }
-            requestAnimationFrame(draw);
-        })();
-
-        // ── Terminal do Hero (interativo) ────────────────────────
-        (function() {
-            const body = document.getElementById('terminal-body');
-            if (!body) return;
-            const demo = [
-                { t: '$ python ventura/pipeline.py --env prod', c: 'tl-cmd' },
-                { t: '→ extract    ✓ 12.4k registros · 3 fontes', c: 'tl-ok' },
-                { t: '→ transform  ✓ schema validado · 0 nulos', c: 'tl-ok' },
-                { t: '→ load       ✓ Redshift · 2.1s', c: 'tl-ok' },
-                { t: 'INFO  modelo XGBoost carregado · AUC 0.91', c: 'tl-info' },
-                { t: 'INFO  Ventura Analytics online ▸ digite "help" e dê Enter', c: 'tl-info' }
-            ];
-
-            const comandos = {
-                help: [
-                    ['comandos disponíveis:', 'tl-info'],
-                    ['  whoami    quem está por trás disso', 'tl-cmd'],
-                    ['  stack     tecnologias em produção', 'tl-cmd'],
-                    ['  cases     projetos entregues', 'tl-cmd'],
-                    ['  contact   fala direto comigo', 'tl-cmd'],
-                    ['  clear     limpa o terminal', 'tl-cmd']
-                ],
-                whoami: [
-                    ['Wendel Ventura — Fundador & Lead Engineer', 'tl-ok'],
-                    ['Engenharia de Dados · ML · Automação · BI', 'tl-cmd'],
-                    ['ex: Grupo Casas Bahia, Tok&Stok, Allied, Grupo GCB', 'tl-cmd']
-                ],
-                stack: [
-                    ['python · sql · aws (redshift, rds, s3) · fastapi', 'tl-ok'],
-                    ['scikit-learn · xgboost · airflow · n8n · power bi', 'tl-ok']
-                ],
-                cases: [
-                    ['✓ DF Finance — SaaS no ar → dffinance.com.br', 'tl-ok'],
-                    ['✓ suite de automações p/ fintech (PIX, comissões)', 'tl-ok'],
-                    ['✓ API de credit scoring com ML em produção', 'tl-ok'],
-                    ['✓ 20+ painéis Power BI p/ time de indicadores', 'tl-ok'],
-                    ['rolando até #projetos…', 'tl-info']
-                ],
-                contact: [
-                    ['abrindo WhatsApp…', 'tl-info']
-                ],
-                sudo: [
-                    ['permissão negada: aqui só o cliente manda 😄', 'tl-info']
-                ]
-            };
-
-            function addLine(text, cls) {
-                const div = document.createElement('div');
-                div.className = 'terminal-line ' + (cls || 'tl-cmd');
-                div.textContent = text;
-                body.insertBefore(div, promptLine || null);
-            }
-
-            let promptLine = null, input = null;
-
-            function buildPrompt() {
-                promptLine = document.createElement('div');
-                promptLine.className = 'terminal-line tl-cmd terminal-prompt';
-                promptLine.innerHTML = '<span class="tp-sign">$&nbsp;</span>';
-                input = document.createElement('input');
-                input.className = 'terminal-input';
-                input.type = 'text';
-                input.autocomplete = 'off';
-                input.spellcheck = false;
-                input.setAttribute('aria-label', 'Terminal interativo');
-                promptLine.appendChild(input);
-                body.appendChild(promptLine);
-
-                body.closest('.hero-terminal').addEventListener('click', () => input.focus());
-                input.addEventListener('keydown', e => {
-                    if (e.key !== 'Enter') return;
-                    const cmd = input.value.trim().toLowerCase();
-                    input.value = '';
-                    if (!cmd) return;
-                    addLine('$ ' + cmd, 'tl-cmd');
-                    if (cmd === 'clear') {
-                        body.querySelectorAll('.terminal-line:not(.terminal-prompt)').forEach(l => l.remove());
-                        return;
-                    }
-                    const resp = comandos[cmd];
-                    if (resp) {
-                        resp.forEach(([t, c]) => addLine(t, c));
-                        if (cmd === 'cases') setTimeout(() => document.getElementById('projetos').scrollIntoView({ behavior: 'smooth' }), 900);
-                        if (cmd === 'contact') setTimeout(() => window.open('https://wa.me/5511961731575?text=Ola!%20Vim%20pelo%20terminal%20do%20site%20:)', '_blank'), 600);
-                    } else {
-                        addLine(`comando não encontrado: ${cmd} — tente "help"`, 'tl-err');
-                    }
-                    body.scrollTop = body.scrollHeight;
-                });
-            }
-
-            let li = 0, ci = 0, current = null;
-            function type() {
-                if (li >= demo.length) { buildPrompt(); return; }
-                if (!current) {
-                    current = document.createElement('div');
-                    current.className = 'terminal-line ' + demo[li].c;
-                    body.appendChild(current);
-                }
-                const full = demo[li].t;
-                ci++;
-                current.textContent = full.slice(0, ci);
-                if (ci >= full.length) {
-                    li++; ci = 0; current = null;
-                    setTimeout(type, demo[li - 1].c === 'tl-cmd' ? 350 : 160);
-                } else {
-                    setTimeout(type, demo[li].c === 'tl-cmd' ? 36 : 10);
-                }
-            }
-            new IntersectionObserver((entries, obs) => {
-                if (entries[0].isIntersecting) { type(); obs.disconnect(); }
-            }).observe(body);
-        })();
-
-        // ── Count-up dos números ─────────────────────────────────
-        (function() {
-            const els = document.querySelectorAll('[data-count]');
-            const io = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (!entry.isIntersecting) return;
-                    obs.unobserve(entry.target);
-                    const el = entry.target;
-                    const target = parseInt(el.dataset.count, 10);
-                    const suffix = el.dataset.suffix || '';
-                    const dur = 1400;
-                    const t0 = performance.now();
-                    (function step(now) {
-                        const p = Math.min((now - t0) / dur, 1);
-                        const eased = 1 - Math.pow(1 - p, 3);
-                        el.textContent = Math.round(target * eased) + suffix;
-                        if (p < 1) requestAnimationFrame(step);
-                    })(t0);
-                });
-            }, { threshold: 0.4 });
-            els.forEach(el => io.observe(el));
-        })();
-
-        // ── Spotlight nos cards ──────────────────────────────────
-        document.querySelectorAll('.servico-card, .projeto-card, .info-card, .skill-category').forEach(card => {
-            card.classList.add('spotlight');
-            card.addEventListener('mousemove', e => {
-                const rect = card.getBoundingClientRect();
-                card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-                card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-            });
-        });
-
-        // ── Orçador ──────────────────────────────────────────────
-        const orcState = {
-            tipo: null, tamanho: 'pequeno', tecnologia: 'python',
-            extras: [], dashboards: 1, prazo: 'normal'
-        };
-
-        const orcBase   = { sistema: 2500, analitico: 900, automacao: 1500, banco: 2000 };
-        const orcTam    = { pequeno: 0, medio: 2500, grande: 7000 };
-        const orcTec    = { python: 0, web: 400, java: 800, outro: 400 };
-        const orcExtras = {
-            cloud: 1200, analytics_addon: 800, api: 700,
-            dbConnect: 600, etl: 700, autoUpdate: 450,
-            report: 500, dbApi: 700, integration: 900, cloudDb: 1100
-        };
-        const orcPrazo  = { urgente: 0.5, normal: 0, flexivel: -0.1 };
-
-        const extraLabel = {
-            cloud: 'Infraestrutura Cloud (AWS, GCP…)',
-            analytics_addon: 'Dashboard / Analytics integrado',
-            api: 'Integração com API externa',
-            dbConnect: 'Conexão ao vivo com Banco de Dados',
-            etl: 'Limpeza e transformação dos dados (ETL)',
-            autoUpdate: 'Atualização automática agendada',
-            report: 'Relatório automático por e-mail',
-            dbApi: 'API de acesso REST',
-            integration: 'Integração com sistema existente',
-            cloudDb: 'Hospedagem Cloud (RDS, Firebase…)'
-        };
-
-        function calcPreco() {
-            if (!orcState.tipo) return 0;
-            let total;
-
-            if (orcState.tipo === 'analitico') {
-                const n = orcState.dashboards;
-                const pp = n <= 1 ? 900 : n <= 3 ? 750 : n <= 5 ? 650 : 550;
-                total = n * pp;
-            } else {
-                total = orcBase[orcState.tipo];
-                total += orcTam[orcState.tamanho]   || 0;
-                total += orcTec[orcState.tecnologia] || 0;
-            }
-
-            orcState.extras.forEach(e => total += (orcExtras[e] || 0));
-            total = Math.round(total * (1 + (orcPrazo[orcState.prazo] || 0)));
-            return total;
-        }
-
-        function fmtBRL(n) {
-            return 'R$ ' + n.toLocaleString('pt-BR');
-        }
-
-        let animTarget = 0, animCurrent = 0;
-        function animPrice(target) {
-            animTarget = target;
-            (function step() {
-                const d = animTarget - animCurrent;
-                animCurrent = Math.abs(d) < 8 ? animTarget : animCurrent + d * 0.13;
-                document.getElementById('orc-preco').textContent = fmtBRL(Math.round(animCurrent));
-                if (animCurrent !== animTarget) requestAnimationFrame(step);
-            })();
-        }
-
-        function updatePreco() { animPrice(calcPreco()); }
-
-        function showEl(id, show) {
-            const el = document.getElementById(id);
-            if (el) el.style.display = show ? '' : 'none';
-        }
-
-        function renderDinamico() {
-            const d = document.getElementById('orc-dinamico');
-            const t = orcState.tipo;
-            if (!t) { d.innerHTML = ''; return; }
-
-            const templates = {
-                sistema: `
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Tecnologia principal</h3>
-                        <select class="orc-select" id="orc-tec">
-                            <option value="python">Python</option>
-                            <option value="web">Web / JavaScript</option>
-                            <option value="java">Java</option>
-                            <option value="outro">Outra tecnologia</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Tamanho do projeto</h3>
-                        <select class="orc-select" id="orc-tam">
-                            <option value="pequeno">Pequeno — funcionalidade única</option>
-                            <option value="medio">Médio — múltiplas telas / módulos</option>
-                            <option value="grande">Grande — sistema completo</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco" style="grid-column:1/-1">
-                        <h3 class="orc-label">Recursos adicionais</h3>
-                        <div class="orc-checkbox-group">
-                            <label class="orc-check"><input type="checkbox" data-extra="cloud"> Infraestrutura Cloud (AWS, GCP, Azure…) <span class="orc-check-price">+R$ 1.200</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="analytics_addon"> Dashboard / Analytics integrado <span class="orc-check-price">+R$ 800</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="api"> Integração com API externa <span class="orc-check-price">+R$ 700</span></label>
-                        </div>
-                    </div>`,
-
-                analitico: `
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Quantidade de dashboards</h3>
-                        <select class="orc-select" id="orc-dash">
-                            <option value="1">1 dashboard</option>
-                            <option value="2">2 dashboards</option>
-                            <option value="3">3 dashboards</option>
-                            <option value="5">5 dashboards</option>
-                            <option value="8">8 ou mais dashboards</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Fonte dos dados</h3>
-                        <select class="orc-select" id="orc-fonte">
-                            <option value="excel">Excel / CSV (você me envia)</option>
-                            <option value="db">Banco de Dados SQL</option>
-                            <option value="api">API / Fonte online</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco" style="grid-column:1/-1">
-                        <h3 class="orc-label">Recursos adicionais</h3>
-                        <div class="orc-checkbox-group">
-                            <label class="orc-check"><input type="checkbox" data-extra="etl"> Limpeza e transformação dos dados (ETL) <span class="orc-check-price">+R$ 700</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="dbConnect"> Conexão ao vivo com banco de dados <span class="orc-check-price">+R$ 600</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="autoUpdate"> Atualização automática agendada <span class="orc-check-price">+R$ 450</span></label>
-                        </div>
-                    </div>`,
-
-                automacao: `
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Complexidade</h3>
-                        <select class="orc-select" id="orc-tam">
-                            <option value="pequeno">Simples — uma tarefa automatizada</option>
-                            <option value="medio">Média — fluxo com múltiplas etapas</option>
-                            <option value="grande">Complexa — sistema completo de automação</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Recursos adicionais</h3>
-                        <div class="orc-checkbox-group">
-                            <label class="orc-check"><input type="checkbox" data-extra="api"> Integração com API externa <span class="orc-check-price">+R$ 700</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="cloud"> Execução em cloud (agendamento) <span class="orc-check-price">+R$ 1.200</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="report"> Relatório automático por e-mail <span class="orc-check-price">+R$ 500</span></label>
-                        </div>
-                    </div>`,
-
-                banco: `
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Porte do banco</h3>
-                        <select class="orc-select" id="orc-tam">
-                            <option value="pequeno">Pequeno — até 10 tabelas</option>
-                            <option value="medio">Médio — estrutura completa</option>
-                            <option value="grande">Enterprise — multi-schema, alta escala</option>
-                        </select>
-                    </div>
-                    <div class="orc-opcao-bloco">
-                        <h3 class="orc-label">Recursos adicionais</h3>
-                        <div class="orc-checkbox-group">
-                            <label class="orc-check"><input type="checkbox" data-extra="dbApi"> API de acesso (endpoints REST) <span class="orc-check-price">+R$ 700</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="integration"> Integração com sistema existente <span class="orc-check-price">+R$ 900</span></label>
-                            <label class="orc-check"><input type="checkbox" data-extra="cloudDb"> Hospedagem cloud (RDS, Firebase…) <span class="orc-check-price">+R$ 1.100</span></label>
-                        </div>
-                    </div>`
-            };
-
-            d.innerHTML = `<div class="orc-bloco"><hr class="orc-divider" style="margin-top:0"><div class="orc-opcoes-grid">${templates[t]}</div></div>`;
-
-            const selTec = document.getElementById('orc-tec');
-            if (selTec) {
-                selTec.value = orcState.tecnologia || 'python';
-                orcState.tecnologia = selTec.value;
-                selTec.addEventListener('change', e => { orcState.tecnologia = e.target.value; updatePreco(); });
-            }
-
-            const selTam = document.getElementById('orc-tam');
-            if (selTam) {
-                selTam.value = orcState.tamanho || 'pequeno';
-                orcState.tamanho = selTam.value;
-                selTam.addEventListener('change', e => { orcState.tamanho = e.target.value; updatePreco(); });
-            }
-
-            const selDash = document.getElementById('orc-dash');
-            if (selDash) {
-                selDash.value = String(orcState.dashboards || 1);
-                orcState.dashboards = parseInt(selDash.value);
-                selDash.addEventListener('change', e => { orcState.dashboards = parseInt(e.target.value); updatePreco(); });
-            }
-
-            document.querySelectorAll('[data-extra]').forEach(cb => {
-                cb.checked = orcState.extras.includes(cb.dataset.extra);
-                cb.addEventListener('change', () => {
-                    orcState.extras = Array.from(document.querySelectorAll('[data-extra]:checked')).map(c => c.dataset.extra);
-                    updatePreco();
-                });
-            });
-
-            showEl('bloco-prazo', true);
-            showEl('orc-resultado', true);
-            updatePreco();
-        }
-
-        document.querySelectorAll('#tipo-cards .orc-card').forEach(card => {
-            card.addEventListener('click', () => {
-                document.querySelectorAll('#tipo-cards .orc-card').forEach(c => c.classList.remove('ativo'));
-                card.classList.add('ativo');
-                orcState.tipo      = card.dataset.value;
-                orcState.tamanho   = 'pequeno';
-                orcState.tecnologia = 'python';
-                orcState.extras    = [];
-                orcState.dashboards = 1;
-                renderDinamico();
-            });
-        });
-
-        document.querySelectorAll('[name="prazo"]').forEach(r => {
-            r.addEventListener('change', e => { orcState.prazo = e.target.value; updatePreco(); });
-        });
-
-        document.getElementById('orc-enviar').addEventListener('click', () => {
-            const nome  = document.getElementById('orc-nome').value.trim();
-            const email = document.getElementById('orc-email').value.trim();
-            const obs   = document.getElementById('orc-obs').value.trim();
-
-            if (!nome || !email) {
-                alert('Por favor, preencha seu nome e e-mail antes de enviar.');
-                return;
-            }
-
-            const tipoLabel  = { sistema: 'Sistema / Aplicação', analitico: 'Análise & Power BI', automacao: 'Automação de Processos', banco: 'Banco de Dados & Integração' };
-            const tamLabel   = { pequeno: 'Pequeno', medio: 'Médio', grande: 'Grande / Enterprise' };
-            const tecLabel   = { python: 'Python', web: 'Web / JavaScript', java: 'Java', outro: 'Outra' };
-            const prazoLabel = { urgente: 'Urgente (até 1 semana) +50%', normal: 'Normal (2–3 semanas)', flexivel: 'Flexível (1 mês ou mais) −10%' };
-
-            const preco  = calcPreco();
-            const extras = orcState.extras.length
-                ? orcState.extras.map(e => '  • ' + (extraLabel[e] || e)).join('\n')
-                : '  Nenhum';
-
-            const infoExtra = orcState.tipo === 'analitico'
-                ? `Dashboards: ${orcState.dashboards}`
-                : `Tamanho: ${tamLabel[orcState.tamanho] || '—'}\nTecnologia: ${tecLabel[orcState.tecnologia] || '—'}`;
-
-            const body = [
-                '👋 Olá Wendel! Vim pelo site da *Ventura Analytics* e gostaria de solicitar um orçamento.',
-                '',
-                '👤 *DADOS DE CONTATO*',
-                `Nome: ${nome}`,
-                `E-mail: ${email}`,
-                '',
-                '🛠️ *CONFIGURAÇÃO DO PROJETO*',
-                `Tipo: *${tipoLabel[orcState.tipo] || '—'}*`,
-                infoExtra,
-                `Prazo: ${prazoLabel[orcState.prazo]}`,
-                '',
-                '➕ *Recursos adicionais:*',
-                extras,
-                '',
-                '💰 *ESTIMATIVA DE VALOR*',
-                `*${fmtBRL(preco)}*`,
-                '_(sujeito a confirmação após análise)_',
-                '',
-                obs ? ('📝 *OBSERVAÇÕES*\n' + obs) : ''
-            ].join('\n').trim();
-
-            window.open('https://wa.me/5511961731575?text=' + encodeURIComponent(body), '_blank');
-        });
-
-        // Scroll reveal
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(e => {
-                if (e.isIntersecting) {
-                    e.target.classList.add('visible');
-                    observer.unobserve(e.target);
-                }
-            });
-        }, { threshold: 0.12 });
-
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    </script>
-
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="palette" id="palette" aria-label="Busca rápida" data-i18n-attr="aria-label|index.123">
+    <div class="palette-in"><span aria-hidden="true">&gt;</span><input type="search" id="palette-input" placeholder="Ir para seção, área ou PDF" aria-label="Buscar" autocomplete="off" data-i18n-attr="aria-label|index.124;placeholder|index.125"></div>
+    <ul id="palette-list" role="listbox" aria-label="Resultados" data-i18n-attr="aria-label|index.126"></ul>
+  </dialog>
+
+  <dialog class="cert-modal" id="cert-modal" aria-labelledby="cert-modal-title">
+    <div class="cert-modal-head">
+      <h2 id="cert-modal-title"></h2>
+      <button type="button" class="btn btn-ghost" data-close data-i18n="index.113">Fechar</button>
+    </div>
+    <img id="cert-modal-img" alt="">
+    <div class="cert-modal-foot">
+      <span class="meta" id="cert-modal-meta"></span>
+      <a class="btn" id="cert-modal-pdf" target="_blank" rel="noopener" data-i18n="index.114">Abrir PDF</a>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/i18n.js?v=20261128r"></script>
+  <script src="assets/js/dados.js?v=20261128r"></script>
+  <script src="assets/js/fx.js?v=20261128r"></script>
+  <script src="assets/js/caso.js?v=20261128r"></script>
+  <script src="assets/js/simulador.js?v=20261128r"></script>
+  <script src="assets/js/site.js?v=20261128r"></script>
 </body>
 </html>
