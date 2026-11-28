@@ -106,8 +106,8 @@
   "index.046": "Request a quote on WhatsApp",
   "index.047": "whoami",
   "index.048": "About",
-  "index.049": "I started as an apprentice in budget management at Grupo Casas Bahia, then moved into HR data, metrics at Tok&Stok and people analytics at Allied Brasil. Since 2025 I've been at Grupo GCB, where operations, data and engineering meet.",
-  "index.050": "What drives me is taking a routine out of spreadsheets and direct database access and putting it into a workflow with validation, permissions and logging. In August 2025 I founded Ventura Analytics to do this work with other companies too.",
+  "index.049": "I'm Wendel Ventura, a technology professional and the founder of Ventura Analytics. I like understanding how things work and discovering what I can build with that knowledge. I learn by doing: studying, experimenting, asking questions, and turning ideas into projects.",
+  "index.050": "My curiosity goes beyond the tools I use at work. Artificial intelligence and robotics are subjects I want to explore in greater depth, especially the connection between software and the physical world. Understanding how a system can learn, make decisions, and interact with its environment is part of what motivates me to keep learning.",
   "index.051": "See the certificates",
   "index.052": "ping wendel",
   "index.053": "Shall we",
@@ -254,7 +254,7 @@
   "sim.trava.s": "atomic",
   "sim.trava.t": "Lock",
   "sobre.certs": "See all {n} certificates ({h} h)",
-  "srv.apartir": "starting at",
+  "srv.apartir": "starting at {preco}",
   "srv.pordash": "per dashboard",
   "tipo.estudo": "Course project",
   "tipo.freelance": "Freelance",
@@ -271,7 +271,9 @@
   "w.topicos": "highlights",
   "wa.msg": "Hi, Wendel. I'd like to talk about a project with Ventura Analytics.",
   "hero.tag": "Operations Analyst at Grupo GCB",
-  "hero.rolar": "scroll"
+  "hero.rolar": "scroll",
+  "index.127": "At work, I bring that curiosity to the problems people face every day. Before building a solution, I want to understand their daily routines, what makes their work difficult, and what would make a difference. I believe technology should make work easier, reduce repetitive tasks, and give people more room to think and create. Ventura Analytics is the way I found to bring this approach to other businesses.",
+  "nav.menu": "Menu"
  },
  "conteudo": {
   "pessoa": {
@@ -832,7 +834,7 @@
   "formacao": {
    "fam": {
     "titulo": "Bachelor's in Computer Science",
-    "periodo": "Completed · graduation ceremony Jan 2027"
+    "periodo": "Completed"
    },
    "alura-fullstack": {
     "titulo": "Full Stack Programming",

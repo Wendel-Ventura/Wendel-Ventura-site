@@ -108,8 +108,8 @@
   "index.046": "Pedir orçamento no WhatsApp",
   "index.047": "whoami",
   "index.048": "Sobre",
-  "index.049": "Comecei como jovem aprendiz na gestão orçamentária do Grupo Casas Bahia e fui para dados de RH, indicadores na Tok&Stok e people analytics na Allied Brasil. Desde 2025 estou no Grupo GCB, onde operação, dados e engenharia se encontram.",
-  "index.050": "O que me move é tirar uma rotina da planilha e do acesso direto ao banco e colocá-la num fluxo com validação, permissão e registro. Em agosto de 2025 abri a Ventura Analytics para fazer esse trabalho também com outras empresas.",
+  "index.049": "Sou Wendel Ventura, profissional de tecnologia e fundador da Ventura Analytics. Gosto de entender como as coisas funcionam e descobrir o que posso construir com esse conhecimento. Aprendo na prática: estudando, experimentando, fazendo perguntas e transformando ideias em projetos.",
+  "index.050": "Minha curiosidade vai além das ferramentas que uso no trabalho. Inteligência artificial e robótica são assuntos nos quais quero me aprofundar, especialmente na conexão entre software e o mundo físico. Entender como um sistema pode aprender, tomar decisões e interagir com o ambiente faz parte do que me motiva a continuar aprendendo.",
   "index.051": "Ver os certificados",
   "index.052": "ping wendel",
   "index.053": "Vamos",
@@ -186,6 +186,7 @@
   "index.124": "Buscar",
   "index.125": "Ir para seção, área ou PDF",
   "index.126": "Resultados",
+  "index.127": "No trabalho, levo essa curiosidade para os problemas que as pessoas enfrentam todos os dias. Antes de construir uma solução, quero entender a rotina, o que dificulta o trabalho e o que faria diferença. Acredito que a tecnologia deve facilitar o trabalho, reduzir tarefas repetitivas e dar às pessoas mais espaço para pensar e criar. A Ventura Analytics é a forma que encontrei de levar esse jeito de trabalhar a outras empresas.",
   "intro.enter": "pressione enter",
   "intro.pronto": "pronto",
   "lang.escolher": "Escolher idioma",
@@ -195,6 +196,7 @@
   "meta.title.cursos": "Certificados · Wendel Ventura",
   "meta.title.cv": "Currículo · Wendel Ventura",
   "meta.title.index": "Wendel Ventura · Ventura Analytics",
+  "nav.menu": "Menu",
   "pal.case": "Case Adiante",
   "pal.certs": "Certificados",
   "pal.contato": "Contato",
@@ -256,7 +258,7 @@
   "sim.trava.s": "atômica",
   "sim.trava.t": "Trava",
   "sobre.certs": "Ver os {n} certificados ({h} h)",
-  "srv.apartir": "a partir de",
+  "srv.apartir": "a partir de {preco}",
   "srv.pordash": "por dashboard",
   "tipo.estudo": "Projeto de curso",
   "tipo.freelance": "Freelance",
@@ -829,7 +831,7 @@
   "formacao": {
    "fam": {
     "titulo": "Bacharelado em Ciência da Computação",
-    "periodo": "Concluído · colação em jan 2027"
+    "periodo": "Concluído"
    },
    "alura-fullstack": {
     "titulo": "Programação Full Stack",

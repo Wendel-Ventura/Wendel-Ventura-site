@@ -108,8 +108,8 @@
   "index.046": "Demander un devis sur WhatsApp",
   "index.047": "whoami",
   "index.048": "À propos",
-  "index.049": "J'ai commencé comme apprenti au contrôle budgétaire du Grupo Casas Bahia, puis je suis passé aux données RH, aux indicateurs chez Tok&Stok et au people analytics chez Allied Brasil. Depuis 2025, je suis au Grupo GCB, là où opérations, données et ingénierie se rejoignent.",
-  "index.050": "Ce qui me motive, c'est de sortir une tâche du tableur et de l'accès direct à la base pour l'intégrer à un flux avec validation, droits d'accès et traçabilité. En août 2025, j'ai créé Ventura Analytics pour faire ce travail avec d'autres entreprises aussi.",
+  "index.049": "Je suis Wendel Ventura, professionnel de la technologie et fondateur de Ventura Analytics. J'aime comprendre comment les choses fonctionnent et découvrir ce que je peux construire grâce à ces connaissances. J'apprends par la pratique : en étudiant, en expérimentant, en posant des questions et en transformant des idées en projets.",
+  "index.050": "Ma curiosité va au-delà des outils que j'utilise au travail. L'intelligence artificielle et la robotique sont des sujets que je souhaite approfondir, en particulier le lien entre le logiciel et le monde physique. Comprendre comment un système peut apprendre, prendre des décisions et interagir avec son environnement fait partie de ce qui me motive à continuer d'apprendre.",
   "index.051": "Voir les certificats",
   "index.052": "ping wendel",
   "index.053": "Parlons",
@@ -256,7 +256,7 @@
   "sim.trava.s": "atomique",
   "sim.trava.t": "Verrou",
   "sobre.certs": "Voir les {n} certificats ({h} h)",
-  "srv.apartir": "à partir de",
+  "srv.apartir": "à partir de {preco}",
   "srv.pordash": "par tableau de bord",
   "tipo.estudo": "Projet de formation",
   "tipo.freelance": "Freelance",
@@ -271,7 +271,9 @@
   "w.projetos": "projets",
   "w.topico": "point",
   "w.topicos": "points",
-  "wa.msg": "Bonjour Wendel, j'aimerais discuter d'un projet avec Ventura Analytics."
+  "wa.msg": "Bonjour Wendel, j'aimerais discuter d'un projet avec Ventura Analytics.",
+  "index.127": "Au travail, j'applique cette curiosité aux problèmes que les gens rencontrent au quotidien. Avant de construire une solution, je veux comprendre leurs habitudes de travail, ce qui complique leurs tâches et ce qui ferait la différence. Je crois que la technologie doit faciliter le travail, réduire les tâches répétitives et donner aux gens plus de place à la réflexion et à la création. Ventura Analytics est le moyen que j'ai trouvé pour proposer cette façon de travailler à d'autres entreprises.",
+  "nav.menu": "Menu"
  },
  "conteudo": {
   "pessoa": {
@@ -830,7 +832,7 @@
   "formacao": {
    "fam": {
     "titulo": "Bachelor en informatique (Ciência da Computação)",
-    "periodo": "Terminé · remise du diplôme en janv. 2027"
+    "periodo": "Terminé"
    },
    "alura-fullstack": {
     "titulo": "Programmation Full Stack",

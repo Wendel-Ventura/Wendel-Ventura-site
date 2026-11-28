@@ -54,6 +54,10 @@
   function carregar() {
     if (pronto) return pronto;
     estado.idioma = escolher();
+    // Links com ?lang também definem a preferência para navegar entre as páginas.
+    if (porCodigo(new URLSearchParams(location.search).get('lang'))) {
+      try { localStorage.setItem('idioma', estado.idioma); } catch (e) { /* sem armazenamento */ }
+    }
     estado.moeda = moedaPara(estado.idioma);
     document.documentElement.lang = estado.idioma;
     if (estado.idioma === FONTE) { pronto = Promise.resolve(estado); return pronto; }
