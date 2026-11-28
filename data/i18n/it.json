@@ -106,8 +106,8 @@
   "index.046": "Chiedi un preventivo su WhatsApp",
   "index.047": "whoami",
   "index.048": "Chi sono",
-  "index.049": "Ho iniziato come apprendista nella gestione del budget del Grupo Casas Bahia, poi sono passato ai dati HR, agli indicatori in Tok&Stok e al people analytics in Allied Brasil. Dal 2025 lavoro nel Grupo GCB, dove operazioni, dati e ingegneria si incontrano.",
-  "index.050": "Quello che mi motiva è togliere un'attività dal foglio di calcolo e dall'accesso diretto al database per portarla in un flusso con validazione, permessi e tracciamento. Ad agosto 2025 ho fondato Ventura Analytics per fare questo lavoro anche con altre aziende.",
+  "index.049": "Sono Wendel Ventura, professionista della tecnologia e fondatore di Ventura Analytics. Mi piace capire come funzionano le cose e scoprire cosa posso costruire con queste conoscenze. Imparo con la pratica: studiando, sperimentando, facendo domande e trasformando idee in progetti.",
+  "index.050": "La mia curiosità va oltre gli strumenti che uso al lavoro. L'intelligenza artificiale e la robotica sono argomenti che voglio approfondire, soprattutto il legame tra il software e il mondo fisico. Capire come un sistema possa imparare, prendere decisioni e interagire con l'ambiente è parte di ciò che mi motiva a continuare a imparare.",
   "index.051": "Vedi i certificati",
   "index.052": "ping wendel",
   "index.053": "Parliamo",
@@ -254,7 +254,7 @@
   "sim.trava.s": "atomico",
   "sim.trava.t": "Blocco",
   "sobre.certs": "Vedi i {n} certificati ({h} h)",
-  "srv.apartir": "a partire da",
+  "srv.apartir": "a partire da {preco}",
   "srv.pordash": "per dashboard",
   "tipo.estudo": "Progetto di corso",
   "tipo.freelance": "Freelance",
@@ -271,7 +271,9 @@
   "w.topicos": "punti",
   "wa.msg": "Ciao Wendel, vorrei parlarti di un progetto con Ventura Analytics.",
   "hero.tag": "Analista delle operazioni presso Grupo GCB",
-  "hero.rolar": "scorri"
+  "hero.rolar": "scorri",
+  "index.127": "Al lavoro, porto questa curiosità nei problemi che le persone affrontano ogni giorno. Prima di costruire una soluzione, voglio capire la routine, cosa rende difficile il lavoro e cosa farebbe la differenza. Credo che la tecnologia debba facilitare il lavoro, ridurre le attività ripetitive e dare alle persone più spazio per pensare e creare. Ventura Analytics è il modo che ho trovato per portare questo approccio al lavoro anche ad altre aziende.",
+  "nav.menu": "Menu"
  },
  "conteudo": {
   "pessoa": {
@@ -830,7 +832,7 @@
   "formacao": {
    "fam": {
     "titulo": "Laurea in Informatica",
-    "periodo": "Completata · proclamazione a gen 2027"
+    "periodo": "Completata"
    },
    "alura-fullstack": {
     "titulo": "Programmazione Full Stack",

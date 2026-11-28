@@ -75,7 +75,7 @@
     const box = document.getElementById('switch-preview');
     const linha = (k, n) => el('div', { class: 'row' }, [el('span', { text: k }), el('span', { text: String(n) })]);
     box.replaceChildren(
-      el('div', null, [t('cv.prev.area', 'área') + ' ', el('b', { text: v.area.id })]),
+      el('div', null, [t('cv.prev.area', 'área') + ' ', el('b', { text: v.area.nome })]),
       linha(t('cv.prev.topicos', 'tópicos de experiência'), c.topicos),
       linha(t('cv.prev.projetos', 'projetos que comprovam'), c.projetos),
       linha(t('cv.prev.certs', 'certificados'), c.cursos + ' · ' + c.horas + ' h'),
@@ -397,7 +397,7 @@
 
     const srv = document.getElementById('services');
     srv.replaceChildren(...perfil.servicos.map((s, i) => el('li', { class: 'service' }, [
-      glifo(i), el('h3', { text: s.nome }), el('p', { text: s.texto }), el('p', { class: 'service-price', text: t('srv.apartir', 'a partir de') + ' ' + I18N.preco(s.preco_brl, perfil.cambio) + (s.unidade === 'dashboard' ? ' ' + t('srv.pordash', 'por dashboard') : '') })
+      glifo(i), el('h3', { text: s.nome }), el('p', { text: s.texto }), el('p', { class: 'service-price', text: t('srv.apartir', 'a partir de {preco}', { preco: I18N.preco(s.preco_brl, perfil.cambio) }) + (s.unidade === 'dashboard' ? ' ' + t('srv.pordash', 'por dashboard') : '') })
     ])));
     srv.setAttribute('data-reveal', '');
     FX.observar(srv);
@@ -406,7 +406,8 @@
     const waBtn = document.getElementById('services-wa');
     waBtn.href = wa; waBtn.target = '_blank'; waBtn.rel = 'noopener';
     const emp = perfil.empresa;
-    document.getElementById('company').textContent = emp.razao_social + ' · CNPJ ' + emp.cnpj + ' · ' + emp.regime + ' · ' + t('emp.fundada', 'fundada em') + ' ' + emp.fundada.toLowerCase();
+    const fundada = I18N.idioma.startsWith('en-') ? emp.fundada : emp.fundada.toLowerCase();
+    document.getElementById('company').textContent = emp.razao_social + ' · CNPJ ' + emp.cnpj + ' · ' + emp.regime + ' · ' + t('emp.fundada', 'fundada em') + ' ' + fundada;
 
     document.getElementById('edu').replaceChildren(...perfil.formacao.map((f) => el('li', null, [
       el('span', { class: 'what', text: f.titulo }), el('span', { class: 'where', text: f.instituicao }), el('span', { class: 'when', text: f.periodo })
