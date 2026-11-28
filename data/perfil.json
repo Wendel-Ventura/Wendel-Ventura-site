@@ -1,0 +1,2079 @@
+{
+  "_leia": "Base única do site e dos currículos. Edite aqui; o site (index.html, cv.html, cursos.html) e os PDFs (tools/gerar_curriculos.py) leem deste arquivo. Fatos (cargos, datas, formação, resultados) ficam em 'experiencias', 'formacao', 'projetos' e 'cursos'. Cada área em 'areas' só escolhe, ordena e destaca esses fatos. Os empregos aparecem sempre em ordem cronológica inversa; cada área escolhe quais tópicos de cada emprego entram (campo 'areas' de cada tópico), as competências, os projetos e os cursos.",
+  "atualizado_em": "2026-11-28",
+  "pessoa": {
+    "nome": "Wendel Ventura de Almeida",
+    "nome_curto": "Wendel Ventura",
+    "titulo": "Dados, automação e sistemas para operações",
+    "local": "São Paulo, SP",
+    "email": "wendelsantastico1@gmail.com",
+    "telefone": "+55 11 96173-1575",
+    "whatsapp": "https://wa.me/5511961731575",
+    "linkedin": "https://www.linkedin.com/in/wendelventura",
+    "github": "https://github.com/Wendel-Ventura",
+    "idiomas": "Português (nativo, Brasil e Portugal); inglês intermediário, com reuniões; espanhol, francês, italiano e japonês básicos, apenas por escrito e com apoio de tradução."
+  },
+  "empresa": {
+    "nome": "Ventura Analytics",
+    "razao_social": "Wendel Ventura de Almeida LTDA",
+    "cnpj": "62.476.111/0001-26",
+    "regime": "Simples Nacional, emite nota fiscal",
+    "fundada": "Agosto de 2025"
+  },
+  "competencias": {
+    "dados": {
+      "nome": "Engenharia de dados",
+      "itens": [
+        "ETL/ELT",
+        "SQL analítico (Redshift, PostgreSQL, MySQL)",
+        "Data Warehouse e Data Lake",
+        "Modelagem de dados",
+        "Qualidade e conciliação de dados"
+      ]
+    },
+    "automacao": {
+      "nome": "Automação e integrações",
+      "itens": [
+        "Python",
+        "n8n",
+        "Pipefy (GraphQL)",
+        "APIs REST e webhooks",
+        "Idempotência e trilha de auditoria em fluxos"
+      ]
+    },
+    "bi": {
+      "nome": "BI e analytics",
+      "itens": [
+        "Metabase",
+        "Power BI e DAX",
+        "Tableau",
+        "Indicadores operacionais e de RH",
+        "Excel"
+      ]
+    },
+    "ds": {
+      "nome": "Data Science",
+      "itens": [
+        "Pandas e NumPy",
+        "Scikit-learn",
+        "TF-IDF e regressão logística",
+        "Validação cruzada",
+        "Random Forest, XGBoost e clustering (estudo)"
+      ]
+    },
+    "backend": {
+      "nome": "Backend",
+      "itens": [
+        "TypeScript e NestJS",
+        "Prisma e PostgreSQL",
+        "Python com Flask e FastAPI",
+        "Autenticação JWT e RBAC",
+        "Testes com Vitest e pytest"
+      ]
+    },
+    "frontend": {
+      "nome": "Frontend",
+      "itens": [
+        "React e Vite",
+        "TanStack Query",
+        "react-hook-form e Zod",
+        "Tailwind CSS",
+        "HTML, CSS e JavaScript"
+      ]
+    },
+    "cloud": {
+      "nome": "Cloud e DevOps",
+      "itens": [
+        "AWS: EC2, RDS, S3, Redshift, Lambda, CloudWatch",
+        "Docker",
+        "Caddy (proxy reverso)",
+        "GitHub Actions (CI/CD)",
+        "Git e GitHub"
+      ]
+    },
+    "ops": {
+      "nome": "Operações",
+      "itens": [
+        "Suporte N2 e investigação de incidentes",
+        "Análise de logs",
+        "Runbooks e handover de plantão",
+        "Redesenho de processos",
+        "Documentação operacional"
+      ]
+    },
+    "linguagens": {
+      "nome": "Linguagens",
+      "itens": [
+        "Python",
+        "SQL",
+        "TypeScript",
+        "JavaScript",
+        "C#",
+        "R"
+      ]
+    }
+  },
+  "experiencias": [
+    {
+      "id": "gcb",
+      "empresa": "Grupo GCB",
+      "cargo": "Analista de Operações | Dados, Automação e Integrações (PJ)",
+      "local": "São Paulo, SP",
+      "inicio": "Set 2025",
+      "fim": "Atual",
+      "bullets": [
+        {
+          "id": "gcb-pipelines",
+          "areas": [
+            "geral",
+            "dados",
+            "operacoes",
+            "analytics"
+          ],
+          "texto": "Desenvolvimento e sustentação de pipelines, rotinas SQL e automações em Python e n8n para processos operacionais críticos."
+        },
+        {
+          "id": "gcb-painel",
+          "areas": [
+            "geral",
+            "software",
+            "devops"
+          ],
+          "texto": "Desenvolvimento em equipe do painel administrativo de back-office da Adiante (NestJS, Prisma, PostgreSQL, React e TypeScript), com módulos de cobrança e renegociação, cupons, dashboard sobre o Redshift, grupos de acesso e download de documentos em lote."
+        },
+        {
+          "id": "gcb-integracoes",
+          "areas": [
+            "geral",
+            "dados",
+            "software",
+            "devops"
+          ],
+          "texto": "Integração de sistemas internos e externos via APIs REST/GraphQL, webhooks e fluxos orientados a eventos."
+        },
+        {
+          "id": "gcb-conciliacao",
+          "areas": [
+            "geral",
+            "dados",
+            "operacoes",
+            "analytics"
+          ],
+          "texto": "Automação de validações, conciliações, relatórios e atualização de status entre bancos, Pipefy e sistemas externos."
+        },
+        {
+          "id": "gcb-sql-analise",
+          "areas": [
+            "analytics",
+            "dados",
+            "data-science"
+          ],
+          "texto": "Autoria das consultas SQL no Redshift usadas em cobrança, conciliação entre unidades de negócio e diagnóstico de divergências entre bases, com abertura de chamados de qualidade de dados para a engenharia."
+        },
+        {
+          "id": "gcb-metabase",
+          "areas": [
+            "geral",
+            "analytics",
+            "operacoes"
+          ],
+          "texto": "Criação de dashboards e análises operacionais no Metabase para monitoramento de indicadores e suporte à decisão."
+        },
+        {
+          "id": "gcb-n2",
+          "areas": [
+            "geral",
+            "operacoes",
+            "devops",
+            "software"
+          ],
+          "texto": "Investigação N2 com análise de logs, validação de dados, gargalos sistêmicos e alinhamento com Produto e Engenharia."
+        },
+        {
+          "id": "gcb-ferramentas",
+          "areas": [
+            "software",
+            "operacoes",
+            "dados"
+          ],
+          "texto": "Ferramentas internas em Python (Streamlit e Tkinter) para operações administrativas e de crédito que antes dependiam de acesso direto ao banco."
+        },
+        {
+          "id": "gcb-classificador",
+          "areas": [
+            "data-science"
+          ],
+          "texto": "Modelo de classificação de chamados operacionais com TF-IDF e regressão logística, validação cruzada estratificada e regra de triagem por confiança."
+        },
+        {
+          "id": "gcb-aws",
+          "areas": [
+            "geral",
+            "devops",
+            "dados",
+            "operacoes"
+          ],
+          "texto": "Atuação diária na AWS para dados, integrações e monitoramento: investigação de logs no CloudWatch, consultas em Redshift e RDS e apoio com S3."
+        },
+        {
+          "id": "gcb-fluxos",
+          "areas": [
+            "dados",
+            "operacoes",
+            "devops"
+          ],
+          "texto": "Fluxos no n8n e Pipefy com aprovação, idempotência, deduplicação e checagens antes e depois da execução, com o resultado devolvido no próprio card."
+        },
+        {
+          "id": "gcb-revamp",
+          "areas": [
+            "geral",
+            "operacoes",
+            "dados"
+          ],
+          "texto": "Revamp de fluxo operacional no Pipefy e n8n, reduzindo complexidade, consolidando processos e melhorando a rastreabilidade."
+        },
+        {
+          "id": "gcb-jupyter",
+          "areas": [
+            "geral",
+            "operacoes",
+            "dados",
+            "software"
+          ],
+          "texto": "Substituição de processos manuais e notebooks Jupyter por aplicações e fluxos controlados para geração de relatórios, e-mails e validações."
+        },
+        {
+          "id": "gcb-docs",
+          "areas": [
+            "operacoes"
+          ],
+          "texto": "Documentação operacional dos sistemas, runbooks de incidentes e material de handover do plantão N2."
+        },
+        {
+          "id": "gcb-governanca",
+          "areas": [
+            "devops"
+          ],
+          "texto": "Estruturação de repositório de operações com CI no GitHub Actions, templates de issue e PR, quality gate e testes para consultas SQL somente leitura."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "Sistemas",
+          "itens": [
+            "Painel administrativo Adiante (em equipe): comecei a base do projeto e fui o principal autor de cobrança e renegociação, cupons, dashboard, grupos de acesso e download em lote.",
+            "Ferramentas internas em Streamlit e Tkinter para operações administrativas e liberação de crédito, substituindo acesso direto ao banco."
+          ]
+        },
+        {
+          "grupo": "Automação e integrações",
+          "itens": [
+            "Auto-serviços no n8n e Pipefy com aprovação, idempotência, checagem antes e depois da execução e retorno no card.",
+            "Fluxo que abre um card por pendência de distribuição, com deduplicação e alertas de risco.",
+            "Relatório mensal de fechamento para parceiros a partir de MySQL e Redshift, enviado automaticamente.",
+            "Conciliação de recebimentos PIX e boleto contra três fontes bancárias.",
+            "Geração de avisos de inadimplência e protesto e movimentação de cards em lote no Pipefy."
+          ]
+        },
+        {
+          "grupo": "Dados e SQL",
+          "itens": [
+            "Consultas no Redshift para listas de cobrança com regras de elegibilidade e funil de auditoria.",
+            "Reconciliação de consultas de safra que divergiam, separando cada diferença até a causa.",
+            "Alerta para títulos liquidados em uma unidade de negócio e não na outra.",
+            "Chamados de qualidade de dados para a engenharia quando uma coluna não significava o que parecia.",
+            "Classificador de chamados com TF-IDF e regressão logística, com triagem humana quando a confiança é baixa."
+          ]
+        },
+        {
+          "grupo": "Operação e AWS",
+          "itens": [
+            "Investigação diária de incidentes: logs no CloudWatch, dados no RDS e no Redshift e rastreio de falhas em integrações.",
+            "Investigação de bug em renegociação com runbook de remediação.",
+            "Engenharia reversa de um app legado de suporte, com mapa de riscos e plano de migração."
+          ]
+        },
+        {
+          "grupo": "Documentação e governança",
+          "itens": [
+            "Base de conhecimento dos sistemas, fluxos e processos, construída com assistência de IA, com validador automático de links.",
+            "Runbooks operacionais, playbooks de investigação e material de handover do plantão N2.",
+            "Repositório de operações com CI, templates de issue e PR, quality gate e agentes de IA configurados só para leitura."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ventura",
+      "empresa": "Ventura Analytics",
+      "cargo": "Fundador | Data, ML & Automation Consulting",
+      "local": "São Paulo, SP",
+      "inicio": "Ago 2025",
+      "fim": "Atual",
+      "bullets": [
+        {
+          "id": "va-solucoes",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "operacoes"
+          ],
+          "texto": "Estruturação de soluções completas de dados e automação: diagnóstico, arquitetura, pipelines, dashboards e implantação."
+        },
+        {
+          "id": "va-scripts",
+          "areas": [
+            "geral",
+            "dados",
+            "software",
+            "analytics"
+          ],
+          "texto": "Desenvolvimento de scripts, integrações e produtos analíticos com Python, SQL, APIs e BI."
+        },
+        {
+          "id": "va-ml",
+          "areas": [
+            "geral",
+            "data-science"
+          ],
+          "texto": "Aplicação de Machine Learning e automação para otimização de processos, classificação de demandas e geração de insights."
+        },
+        {
+          "id": "va-dffinance",
+          "areas": [
+            "geral",
+            "devops",
+            "software"
+          ],
+          "texto": "Produto próprio DF Finance: SaaS de finanças pessoais em Flask que publiquei e operei na AWS (EC2, Docker, Caddy, RDS PostgreSQL, S3 e deploy via GitHub Actions); hoje desativado, com o código preservado."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "O que faço",
+          "itens": [
+            "Diagnóstico de processos e dados, arquitetura, pipelines, dashboards, automações e sistemas sob medida, com contato direto com quem faz."
+          ]
+        },
+        {
+          "grupo": "Projetos",
+          "itens": [
+            "Gerenciador de campanhas no WhatsApp (freelance): integração direta com a API oficial da Meta, entregue como executável único para Windows.",
+            "DF Finance: SaaS de finanças pessoais em Flask que publiquei e operei na AWS com Docker, Caddy, RDS, S3 e GitHub Actions; desativado em 2026.",
+            "LAWEN: e-commerce em Flask com internacionalização, reserva de estoque e testes automatizados.",
+            "NutriFlow: plataforma web para pacientes e nutricionistas em FastAPI e Next.js, em desenvolvimento.",
+            "Jarvis: assistente de voz para Alexa em Node.js e TypeScript que só chama um modelo de linguagem quando precisa.",
+            "App de matrículas para uma creche, em Python com SQLite e geração de apresentações.",
+            "Este site, feito à mão em HTML, CSS e JavaScript, com currículos gerados a partir de uma base única."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allied",
+      "empresa": "Allied Brasil",
+      "cargo": "Analista de Dados | People Analytics",
+      "local": "São Paulo, SP",
+      "inicio": "Jul 2024",
+      "fim": "Set 2025",
+      "bullets": [
+        {
+          "id": "al-dw",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "data-science"
+          ],
+          "texto": "Responsável por rotinas de Data Warehouse de RH, automações em Python e integração de múltiplas fontes corporativas."
+        },
+        {
+          "id": "al-camadas",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "data-science"
+          ],
+          "texto": "Organização do Data Warehouse de RH em camadas bronze, silver e gold, do dado bruto ao indicador pronto para o Power BI."
+        },
+        {
+          "id": "al-pbi",
+          "areas": [
+            "geral",
+            "analytics"
+          ],
+          "texto": "Desenvolvimento de dashboards estratégicos em Power BI para liderança e áreas de RH."
+        },
+        {
+          "id": "al-modelagem",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "data-science"
+          ],
+          "texto": "Modelagem, tratamento e padronização de dados com SQL e Python, melhorando qualidade e disponibilidade das informações."
+        },
+        {
+          "id": "al-resultado",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "operacoes"
+          ],
+          "texto": "Entrega de automações que economizaram 10+ horas semanais e dashboards que reduziram em 25% o tempo de análise."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "No dia a dia",
+          "itens": [
+            "Power BI como ferramenta principal: modelagem, DAX e dashboards para liderança e RH.",
+            "ETL de várias fontes corporativas para o Data Warehouse de RH, com tratamento e padronização em SQL e Python.",
+            "Arquitetura em camadas bronze, silver e gold, separando dado bruto, dado tratado e indicador pronto.",
+            "Análise de indicadores de pessoas e automações que tiraram trabalho manual da rotina."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokstok",
+      "empresa": "Tok&Stok",
+      "cargo": "Analista de Indicadores",
+      "local": "São Paulo, SP",
+      "inicio": "Nov 2023",
+      "fim": "Jun 2024",
+      "bullets": [
+        {
+          "id": "ts-bases",
+          "areas": [
+            "geral",
+            "analytics",
+            "dados"
+          ],
+          "texto": "Modelagem de bases de indicadores e rotinas de dados em Data Lake, Excel, Google Drive e Power BI."
+        },
+        {
+          "id": "ts-auto",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "operacoes",
+            "data-science"
+          ],
+          "texto": "Automação de análises com Python, SQL, R e C# para reduzir tarefas manuais e aumentar a eficiência operacional."
+        },
+        {
+          "id": "ts-dash",
+          "areas": [
+            "geral",
+            "analytics"
+          ],
+          "texto": "Construção de dashboards e análises de headcount e orçamento para apoio à tomada de decisão."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "No dia a dia",
+          "itens": [
+            "Bases de indicadores em Data Lake, Excel, Google Drive e Power BI.",
+            "Análises de headcount e orçamento para apoiar decisões.",
+            "Automação de análises com Python, SQL, R e C#."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casasbahia",
+      "empresa": "Grupo Casas Bahia",
+      "cargo": "Assistente de RH | Dados, BI & SQL",
+      "local": "São Caetano do Sul, SP",
+      "inicio": "Dez 2022",
+      "fim": "Out 2023",
+      "bullets": [
+        {
+          "id": "cb-sql",
+          "areas": [
+            "geral",
+            "dados",
+            "analytics",
+            "devops"
+          ],
+          "texto": "Suporte a bases SQL, ETL, controle de acesso e tabelas de segurança."
+        },
+        {
+          "id": "cb-paineis",
+          "areas": [
+            "geral",
+            "analytics"
+          ],
+          "texto": "Criação e evolução de painéis em Power BI e Tableau, relatórios de headcount, horas extras, absenteísmo e outros indicadores de RH."
+        },
+        {
+          "id": "cb-sensiveis",
+          "areas": [
+            "geral",
+            "operacoes",
+            "analytics"
+          ],
+          "texto": "Atuação com dados sensíveis, alta volumetria de arquivos e atendimento a áreas-cliente."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "No dia a dia",
+          "itens": [
+            "Análise de dados de RH: headcount, horas extras, absenteísmo e outros indicadores.",
+            "Painéis em Power BI e Tableau para as áreas-cliente.",
+            "Bases SQL, ETL, controle de acesso e tabelas de segurança, lidando com dados sensíveis e alto volume de arquivos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casasbahia-aprendiz",
+      "empresa": "Grupo Casas Bahia",
+      "cargo": "Jovem Aprendiz | Gestão Orçamentária",
+      "local": "São Caetano do Sul, SP",
+      "inicio": "2020",
+      "fim": "2021",
+      "bullets": [
+        {
+          "id": "cba-orcamento",
+          "areas": [
+            "geral",
+            "analytics",
+            "operacoes"
+          ],
+          "texto": "Apoio à equipe de Gestão Orçamentária no planejamento e no fechamento mensal de contas, com análise de realizado versus orçado e acompanhamento de indicadores, como absenteísmo."
+        }
+      ],
+      "detalhes": [
+        {
+          "grupo": "No dia a dia",
+          "itens": [
+            "Orçamento na prática: comparação entre realizado e orçado e fechamento mensal de contas.",
+            "Acompanhamento de métricas de RH e indicadores gerais, como absenteísmo."
+          ]
+        }
+      ]
+    }
+  ],
+  "projetos": [
+    {
+      "id": "adiante",
+      "nome": "Painel administrativo Adiante",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB · trabalho em equipe",
+      "descricao": "Painel de back-office que reúne auto-serviços operacionais, consultas, ficha do cliente, crédito e cobrança, com controle de acesso por papéis e auditoria. NestJS e Prisma no backend, React no frontend, PostgreSQL e Redshift.",
+      "stack": [
+        "NestJS",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Redshift",
+        "React",
+        "AWS Lambda"
+      ],
+      "link": "#case",
+      "link_rotulo": "Ler case",
+      "areas": [
+        "geral",
+        "software",
+        "devops",
+        "dados",
+        "operacoes"
+      ],
+      "case": true
+    },
+    {
+      "id": "suite-gcb",
+      "nome": "Suíte de automações de back-office",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB",
+      "descricao": "Relatório mensal de fechamento para parceiros a partir de MySQL e Redshift, conciliação de recebimentos PIX e boleto contra três fontes bancárias, geração de avisos de protesto, movimentação de cards em lote no Pipefy e painel Streamlit para operações administrativas.",
+      "stack": [
+        "Python",
+        "Redshift",
+        "MySQL",
+        "Pipefy GraphQL",
+        "Streamlit",
+        "Tkinter"
+      ],
+      "areas": [
+        "geral",
+        "dados",
+        "operacoes",
+        "software",
+        "analytics"
+      ]
+    },
+    {
+      "id": "fluxos-n8n",
+      "nome": "Auto-serviços e filas no n8n e Pipefy",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB",
+      "descricao": "Fluxos que trocam rotinas manuais por cards com validação, aprovação, idempotência e checagens antes e depois da execução, com retorno do resultado no próprio card e deduplicação de pendências.",
+      "stack": [
+        "n8n",
+        "Pipefy",
+        "Webhooks",
+        "APIs REST",
+        "Redshift"
+      ],
+      "areas": [
+        "dados",
+        "operacoes",
+        "devops"
+      ]
+    },
+    {
+      "id": "qualidade-dados",
+      "nome": "Conciliação e qualidade de dados de cobrança",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB",
+      "descricao": "Listas de cobrança com regras de elegibilidade e funil de auditoria, reconciliação de duas consultas de safra que divergiam e alerta para títulos liquidados em uma unidade de negócio e não na outra.",
+      "stack": [
+        "SQL",
+        "Redshift",
+        "Metabase"
+      ],
+      "areas": [
+        "analytics",
+        "dados",
+        "operacoes",
+        "data-science"
+      ]
+    },
+    {
+      "id": "classificador",
+      "nome": "Classificador de chamados operacionais",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB",
+      "descricao": "Pipeline de texto com limpeza, TF-IDF e regressão logística. Valida com k-fold estratificado e só classifica sozinho quando a confiança e a margem passam do limite; o resto vai para triagem humana.",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "TF-IDF"
+      ],
+      "areas": [
+        "geral",
+        "data-science",
+        "operacoes"
+      ]
+    },
+    {
+      "id": "base-conhecimento",
+      "nome": "Base de conhecimento operacional com IA",
+      "tipo": "profissional",
+      "contexto": "Grupo GCB",
+      "descricao": "Vault Obsidian com sistemas, fluxos, runbooks e o hub de atendimento, mantido com assistência do Claude Code, validador automático de links e agentes configurados para acesso somente leitura.",
+      "stack": [
+        "Obsidian",
+        "Python",
+        "Claude Code",
+        "GitHub Actions"
+      ],
+      "areas": [
+        "operacoes",
+        "devops"
+      ]
+    },
+    {
+      "id": "dffinance",
+      "nome": "DF Finance",
+      "tipo": "pessoal",
+      "contexto": "Produto próprio, desativado em 2026",
+      "descricao": "SaaS de finanças pessoais com lançamentos detalhados, multiusuário, PWA, auditoria e anexos. Esteve publicado na AWS com EC2, Docker, Caddy, RDS, S3 e deploy contínuo pelo GitHub Actions; foi desativado em 2026 e o código segue preservado.",
+      "stack": [
+        "Flask",
+        "PostgreSQL",
+        "AWS EC2",
+        "RDS",
+        "S3",
+        "Docker",
+        "GitHub Actions"
+      ],
+      "areas": [
+        "geral",
+        "software",
+        "devops"
+      ]
+    },
+    {
+      "id": "wacm",
+      "nome": "Gerenciador de campanhas no WhatsApp",
+      "tipo": "freelance",
+      "contexto": "Ventura Analytics",
+      "descricao": "Aplicação local que integra direto com a API oficial do WhatsApp (Meta Cloud API) para campanhas, entregue como executável único para Windows, com proteção contra CSRF e DNS rebinding.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "PyInstaller"
+      ],
+      "areas": [
+        "software",
+        "devops"
+      ]
+    },
+    {
+      "id": "nutriflow",
+      "nome": "NutriFlow",
+      "tipo": "pessoal",
+      "contexto": "Em desenvolvimento",
+      "descricao": "Plataforma web que conecta pacientes e nutricionistas, com check-ins, evolução e chat. Ainda em desenvolvimento local, sem usuários em produção.",
+      "stack": [
+        "FastAPI",
+        "Next.js",
+        "React",
+        "SQLite"
+      ],
+      "areas": [
+        "software"
+      ]
+    },
+    {
+      "id": "lawen",
+      "nome": "LAWEN",
+      "tipo": "pessoal",
+      "contexto": "E-commerce",
+      "descricao": "E-commerce em Flask com internacionalização, reserva de estoque, armazenamento privado de arquivos e suíte de testes automatizados.",
+      "stack": [
+        "Flask",
+        "PostgreSQL",
+        "pytest",
+        "Docker"
+      ],
+      "areas": [
+        "software"
+      ]
+    },
+    {
+      "id": "jarvis",
+      "nome": "Jarvis",
+      "tipo": "pessoal",
+      "contexto": "Assistente de voz",
+      "descricao": "Assistente por voz para Alexa que resolve o que pode com ferramentas locais e só chama um modelo de linguagem quando precisa, para manter o custo baixo.",
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "Alexa Skills Kit",
+        "OpenAI API"
+      ],
+      "areas": [
+        "software",
+        "data-science"
+      ]
+    },
+    {
+      "id": "creche",
+      "nome": "App de gestão de matrículas",
+      "tipo": "pessoal",
+      "contexto": "Feito para uma creche",
+      "descricao": "Aplicativo em Python que automatiza a matrícula: gera formulários e apresentações com os dados dos alunos para assinatura de contrato, com banco SQLite.",
+      "stack": [
+        "Python",
+        "SQLite",
+        "python-pptx"
+      ],
+      "areas": [
+        "software",
+        "operacoes"
+      ]
+    },
+    {
+      "id": "credit-scoring",
+      "nome": "API de score de crédito",
+      "tipo": "estudo",
+      "contexto": "Projeto de curso",
+      "descricao": "Microserviço que expõe um modelo XGBoost de score de crédito: engenharia de atributos sobre histórico transacional, validação do payload com Pydantic, resposta com score e faixa de risco e empacotamento em Docker.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "XGBoost",
+        "Pydantic",
+        "Docker"
+      ],
+      "areas": [
+        "data-science",
+        "software"
+      ]
+    },
+    {
+      "id": "pipeline-eventos",
+      "nome": "Pipeline de ingestão orientado a eventos",
+      "tipo": "estudo",
+      "contexto": "Projeto de curso",
+      "descricao": "Ingestão por webhooks e APIs, validação e transformação em Python, carga incremental em banco analítico e alertas de volume, atraso e qualidade dos dados.",
+      "stack": [
+        "Python",
+        "Webhooks",
+        "SQL",
+        "n8n"
+      ],
+      "areas": [
+        "dados",
+        "devops"
+      ]
+    },
+    {
+      "id": "estudos-ds",
+      "nome": "Projetos de curso em Data Science",
+      "tipo": "estudo",
+      "contexto": "Repositório público",
+      "descricao": "Parte dos mais de 50 projetos práticos feitos nas trilhas de Python, Data Science e Engenharia de Dados: análise de sentimentos, sistema de recomendação de filmes e web scraping.",
+      "stack": [
+        "Python",
+        "Jupyter",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "link": "https://github.com/Wendel-Ventura/Meus-projetos-pessoais",
+      "link_rotulo": "Ver no GitHub",
+      "areas": [
+        "data-science"
+      ]
+    }
+  ],
+  "formacao": [
+    {
+      "id": "fam",
+      "titulo": "Bacharelado em Ciência da Computação",
+      "instituicao": "FAM — Faculdade das Américas",
+      "periodo": "Concluído · colação em jan 2027"
+    },
+    {
+      "id": "alura-fullstack",
+      "titulo": "Programação Full Stack",
+      "instituicao": "Alura",
+      "periodo": "2022"
+    },
+    {
+      "id": "proa-2",
+      "titulo": "Capacitação Tech (segundo programa)",
+      "instituicao": "Instituto PROA",
+      "periodo": "2021 – 2022"
+    },
+    {
+      "id": "proa",
+      "titulo": "Desenvolvimento de Sistemas",
+      "instituicao": "Instituto PROA",
+      "periodo": "2020"
+    },
+    {
+      "id": "gcp",
+      "titulo": "Google Cloud Foundational",
+      "instituicao": "Google",
+      "periodo": ""
+    }
+  ],
+  "cursos_categorias": {
+    "python": "Python",
+    "data-science": "Data Science",
+    "sql": "SQL e bancos",
+    "javascript": "JavaScript",
+    "web": "HTML e CSS",
+    "java": "Java",
+    "outros": "Carreira e produtividade"
+  },
+  "areas": [
+    {
+      "id": "geral",
+      "nome": "Visão geral",
+      "dica": "Tudo, em ordem cronológica",
+      "titulo_cv": "Dados, Automação e Desenvolvimento de Sistemas",
+      "resumo": "Profissional de dados e automação com experiência em engenharia de dados, integração de sistemas, analytics e desenvolvimento de software em ambientes corporativos. Conecto operação, engenharia e negócio: desenho pipelines e automações com Python, SQL e n8n, estruturo dashboards, desenvolvo sistemas internos em equipe e atuo como ponto focal N2 em incidentes e qualidade de dados.",
+      "competencias": [
+        "dados",
+        "automacao",
+        "bi",
+        "backend",
+        "frontend",
+        "cloud",
+        "ops",
+        "ds",
+        "linguagens"
+      ],
+      "projetos": [
+        "adiante",
+        "suite-gcb",
+        "classificador",
+        "dffinance"
+      ],
+      "cursos": {
+        "categorias": [
+          "python",
+          "data-science",
+          "sql"
+        ],
+        "incluir": []
+      }
+    },
+    {
+      "id": "dados",
+      "nome": "Engenharia de dados e automação",
+      "dica": "Pipelines, integrações, n8n",
+      "titulo_cv": "Engenharia de Dados e Automação",
+      "resumo": "Engenheiro de dados e automação com foco em processos operacionais e financeiros. Construo e mantenho pipelines, rotinas SQL e integrações entre bancos, APIs, Pipefy e n8n, com validação, conciliação e rastreabilidade. Experiência com Redshift, PostgreSQL, MySQL e AWS, e com substituir rotinas manuais por fluxos controlados.",
+      "competencias": [
+        "dados",
+        "automacao",
+        "cloud",
+        "bi",
+        "linguagens"
+      ],
+      "projetos": [
+        "suite-gcb",
+        "fluxos-n8n",
+        "qualidade-dados",
+        "adiante",
+        "pipeline-eventos"
+      ],
+      "cursos": {
+        "categorias": [
+          "sql",
+          "python"
+        ],
+        "incluir": [
+          "apache-airflow",
+          "pipeline-python-poo",
+          "pipeline-mongo-mysql",
+          "git-github"
+        ]
+      }
+    },
+    {
+      "id": "analytics",
+      "nome": "Analytics e BI",
+      "dica": "Dashboards, SQL, indicadores",
+      "titulo_cv": "Analytics e Business Intelligence",
+      "resumo": "Analista de dados com trajetória em indicadores de RH, orçamento e operações financeiras. Modelo bases, escrevo SQL analítico, construo dashboards em Power BI, Tableau e Metabase e investigo divergências entre fontes até chegar à causa. Entreguei dashboards que reduziram em 25% o tempo de análise.",
+      "competencias": [
+        "bi",
+        "dados",
+        "automacao",
+        "ds",
+        "linguagens"
+      ],
+      "projetos": [
+        "qualidade-dados",
+        "suite-gcb",
+        "classificador"
+      ],
+      "cursos": {
+        "categorias": [
+          "sql",
+          "data-science"
+        ],
+        "incluir": [
+          "python-ds1",
+          "python-ds2"
+        ]
+      }
+    },
+    {
+      "id": "data-science",
+      "nome": "Data Science",
+      "dica": "Modelos, análise, NLP",
+      "titulo_cv": "Data Science e Machine Learning",
+      "resumo": "Profissional de dados com base em Python, SQL e estatística, formação em Data Science e Machine Learning pela Alura e um modelo de classificação de texto aplicado à triagem de chamados operacionais. Trago experiência prática em preparar e conciliar dados corporativos, que é onde a maior parte do trabalho de um modelo acontece.",
+      "competencias": [
+        "ds",
+        "dados",
+        "bi",
+        "linguagens"
+      ],
+      "projetos": [
+        "classificador",
+        "qualidade-dados",
+        "credit-scoring",
+        "estudos-ds"
+      ],
+      "cursos": {
+        "categorias": [
+          "data-science",
+          "python"
+        ],
+        "incluir": [
+          "sql-joins",
+          "modelagem-sql"
+        ]
+      }
+    },
+    {
+      "id": "operacoes",
+      "nome": "Operações",
+      "dica": "Processos, N2, back-office",
+      "titulo_cv": "Operações, Processos e Suporte N2",
+      "resumo": "Analista de operações com perfil técnico em back-office financeiro. Atuo como N2 em incidentes e qualidade de dados, redesenho processos no Pipefy e n8n, substituo rotinas manuais por fluxos com aprovação e rastreabilidade e documento sistemas, runbooks e handovers para que a operação não dependa de uma pessoa.",
+      "competencias": [
+        "ops",
+        "automacao",
+        "bi",
+        "dados",
+        "linguagens"
+      ],
+      "projetos": [
+        "fluxos-n8n",
+        "suite-gcb",
+        "base-conhecimento",
+        "qualidade-dados"
+      ],
+      "cursos": {
+        "categorias": [
+          "outros"
+        ],
+        "incluir": [
+          "sql-joins",
+          "python-requests",
+          "git-github"
+        ]
+      }
+    },
+    {
+      "id": "devops",
+      "nome": "DevOps e cloud",
+      "dica": "AWS, Docker, CI/CD",
+      "titulo_cv": "DevOps e Cloud (AWS)",
+      "resumo": "Profissional de desenvolvimento e dados com prática em AWS, Docker e CI/CD. Publiquei e operei um produto próprio na AWS (EC2, Docker, Caddy, RDS, S3 e GitHub Actions), apoio demandas de Redshift, RDS, S3 e CloudWatch no trabalho e estruturo repositórios com CI, quality gate e controle de acesso.",
+      "competencias": [
+        "cloud",
+        "backend",
+        "automacao",
+        "ops",
+        "linguagens"
+      ],
+      "projetos": [
+        "dffinance",
+        "adiante",
+        "wacm",
+        "base-conhecimento"
+      ],
+      "cursos": {
+        "categorias": [],
+        "incluir": [
+          "git-github",
+          "apache-airflow",
+          "sql-joins",
+          "modelagem-sql",
+          "python-avancado"
+        ]
+      }
+    },
+    {
+      "id": "software",
+      "nome": "Desenvolvimento de software",
+      "dica": "Backend e frontend",
+      "titulo_cv": "Desenvolvimento de Software (Backend e Frontend)",
+      "resumo": "Desenvolvedor com experiência em sistemas internos e produtos web. No backend, TypeScript com NestJS e Prisma, e Python com Flask e FastAPI, com RBAC, auditoria, validação e testes. No frontend, React com Vite, TanStack Query e formulários validados com Zod. Trabalho em equipe com PR, revisão e CI.",
+      "competencias": [
+        "backend",
+        "frontend",
+        "cloud",
+        "dados",
+        "linguagens"
+      ],
+      "projetos": [
+        "adiante",
+        "dffinance",
+        "wacm",
+        "lawen",
+        "nutriflow"
+      ],
+      "cursos": {
+        "categorias": [
+          "javascript",
+          "web",
+          "java"
+        ],
+        "incluir": [
+          "git-github",
+          "python-avancado"
+        ]
+      }
+    }
+  ],
+  "servicos": [
+    {
+      "nome": "Engenharia de dados",
+      "texto": "Pipelines ETL/ELT, integração entre sistemas e bancos, carga em data warehouse e rotinas de conciliação.",
+      "preco_brl": 6000,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Automação de processos",
+      "texto": "Scripts em Python, fluxos no n8n e robôs web que tiram trabalho manual e repetitivo da operação.",
+      "preco_brl": 2500,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "BI e dashboards",
+      "texto": "Painéis em Power BI ou Metabase com indicadores definidos junto com quem vai usar.",
+      "preco_brl": 1800,
+      "unidade": "dashboard"
+    },
+    {
+      "nome": "APIs e integrações",
+      "texto": "Conexão entre ERPs, CRMs, Pipefy, planilhas, bancos e a API oficial do WhatsApp, com webhooks e tratamento de falhas.",
+      "preco_brl": 3000,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Sistemas web e ferramentas internas",
+      "texto": "Painéis administrativos e aplicações com login, permissões, trilha de auditoria e testes.",
+      "preco_brl": 8000,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Banco de dados",
+      "texto": "Modelagem, consultas SQL, migração de planilhas para banco, otimização e rotinas de qualidade de dados.",
+      "preco_brl": 2500,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Machine Learning aplicado",
+      "texto": "Classificação de textos e chamados, previsões e análises com Python e Scikit-learn, com validação honesta do resultado.",
+      "preco_brl": 5000,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Cloud e deploy",
+      "texto": "Publicação na AWS com Docker, proxy reverso, banco gerenciado e deploy automático pelo GitHub Actions, pensando no custo.",
+      "preco_brl": 2000,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Sites e páginas",
+      "texto": "Sites institucionais e landing pages rápidas, acessíveis e feitas sob medida, como este.",
+      "preco_brl": 2500,
+      "unidade": "projeto"
+    },
+    {
+      "nome": "Diagnóstico e documentação",
+      "texto": "Mapeamento de processos, runbooks e base de conhecimento para a operação não depender de uma pessoa só.",
+      "preco_brl": 1500,
+      "unidade": "projeto"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "python-basico",
+      "titulo": "Python Básico (Python - Basic Module)",
+      "categoria": "python",
+      "emissor": "Huawei Talent Online (Fatec / Centro Paula Souza)",
+      "img": "certificados_img/python basico_pagina_1.jpg",
+      "pdf": "certificados_pdf/python basico.pdf",
+      "ano": "2025",
+      "programa": null,
+      "data": "2025-08-06",
+      "horas": 32
+    },
+    {
+      "id": "python-intermediario",
+      "titulo": "Python Intermediário (Python - Intermediary Module)",
+      "categoria": "python",
+      "emissor": "Huawei Talent Online (Fatec / Centro Paula Souza)",
+      "img": "certificados_img/python intermediario_pagina_1.jpg",
+      "pdf": "certificados_pdf/python intermediario.pdf",
+      "ano": "2025",
+      "programa": null,
+      "data": "2025-08-06",
+      "horas": 32
+    },
+    {
+      "id": "python-avancado",
+      "titulo": "Python Avançado (Python - Advanced Module)",
+      "categoria": "python",
+      "emissor": "Huawei Talent Online (Fatec / Centro Paula Souza)",
+      "img": "certificados_img/Python avançado_pagina_1.jpg",
+      "pdf": "certificados_pdf/Python avançado.pdf",
+      "ano": "2025",
+      "programa": null,
+      "data": "2025-08-06",
+      "horas": 32
+    },
+    {
+      "id": "python-ds1",
+      "titulo": "Python para Data Science: Primeiros Passos",
+      "categoria": "python",
+      "emissor": "Alura",
+      "img": "certificados_img/Python para Data Science primeiros passos_pagina_1.jpg",
+      "pdf": "certificados_pdf/Python para Data Science primeiros passos.pdf",
+      "programa": null,
+      "data": "2025-07-22",
+      "ano": "2025",
+      "horas": 10
+    },
+    {
+      "id": "python-ds2",
+      "titulo": "Python para Data Science: Funções, Estruturas e Exceções",
+      "categoria": "python",
+      "emissor": "Alura",
+      "img": "certificados_img/Python para Data Science trabalhando com funções, estruturas de dados e exceções_pagina_1.jpg",
+      "pdf": "certificados_pdf/Python para Data Science trabalhando com funções, estruturas de dados e exceções.pdf",
+      "programa": null,
+      "data": "2025-07-23",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "python-requests",
+      "titulo": "Python e APIs: Conhecendo a Biblioteca Requests",
+      "categoria": "python",
+      "emissor": "Alura",
+      "img": "certificados_img/Python e APIs conhecendo a biblioteca Requests_pagina_1.jpg",
+      "pdf": "certificados_pdf/Python e APIs conhecendo a biblioteca Requests.pdf",
+      "programa": null,
+      "data": "2025-04-01",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "ds-explorando",
+      "titulo": "Data Science: Explorando e Analisando Dados",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Data Science explorando e analisando dados_pagina_1.jpg",
+      "pdf": "certificados_pdf/Data Science explorando e analisando dados.pdf",
+      "programa": null,
+      "data": "2025-05-17",
+      "ano": "2025",
+      "horas": 10
+    },
+    {
+      "id": "ds-hipotese",
+      "titulo": "Data Science: Testando Hipóteses",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Data Science testando hipótese_pagina_1.jpg",
+      "pdf": "certificados_pdf/Data Science testando hipótese.pdf",
+      "programa": null,
+      "data": "2025-07-21",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "ds-regressao",
+      "titulo": "Data Science: Testando Relações com Regressão Linear",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Data Science testando relações com Regressão Linear_pagina_1.jpg",
+      "pdf": "certificados_pdf/Data Science testando relações com Regressão Linear.pdf",
+      "programa": null,
+      "data": "2025-07-22",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "ds-series-temporais",
+      "titulo": "Data Science: Analisando e Prevendo Séries Temporais",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Data Science analisando e prevendo séries temporais_pagina_1.jpg",
+      "pdf": "certificados_pdf/Data Science analisando e prevendo séries temporais.pdf",
+      "programa": null,
+      "data": "2025-07-22",
+      "ano": "2025",
+      "horas": 10
+    },
+    {
+      "id": "ml-classificacao",
+      "titulo": "Machine Learning: Classificação com SKLearn",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Machine Learning classificação com SKLearn_pagina_1.jpg",
+      "pdf": "certificados_pdf/Machine Learning classificação com SKLearn.pdf",
+      "programa": null,
+      "data": "2025-07-24",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "clusterizacao",
+      "titulo": "Clusterização: Lidando com Dados sem Rótulo",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Clusterizacao lidando com dados sem rotulo_pagina_1.jpg",
+      "pdf": "certificados_pdf/Clusterizacao lidando com dados sem rotulo.pdf",
+      "programa": null,
+      "data": "2025-07-26",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "data-viz",
+      "titulo": "Data Visualization: Criando Gráficos com Bibliotecas Python",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Data Visualization criando gráficos com bibliotecas Python_pagina_1.jpg",
+      "pdf": "certificados_pdf/Data Visualization criando gráficos com bibliotecas Python.pdf",
+      "programa": null,
+      "data": "2025-07-15",
+      "ano": "2025",
+      "horas": 10
+    },
+    {
+      "id": "apache-airflow",
+      "titulo": "Apache Airflow: Orquestrando seu Primeiro Pipeline de Dados",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Apache Airflow orquestrando seu primeiro pipeline de dados_pagina_1.jpg",
+      "pdf": "certificados_pdf/Apache Airflow orquestrando seu primeiro pipeline de dados.pdf",
+      "programa": null,
+      "data": "2025-04-27",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "pipeline-python-poo",
+      "titulo": "Pipeline de Dados: Python + Orientação a Objeto",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Pipeline de dados combinando Python e orientação a objeto_pagina_1.jpg",
+      "pdf": "certificados_pdf/Pipeline de dados combinando Python e orientação a objeto.pdf",
+      "programa": null,
+      "data": "2025-03-24",
+      "ano": "2025",
+      "horas": 12
+    },
+    {
+      "id": "pipeline-mongo-mysql",
+      "titulo": "Pipeline de Dados: Python + MongoDB + MySQL",
+      "categoria": "data-science",
+      "emissor": "Alura",
+      "img": "certificados_img/Pipeline de dados integrando Python com MongoDB e MySQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/Pipeline de dados integrando Python com MongoDB e MySQL.pdf",
+      "programa": null,
+      "data": "2025-04-23",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "modelagem-sql",
+      "titulo": "Modelagem de Banco de Dados Relacional: Entendendo SQL",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/Modelagem de banco de dados relacional entendendo SQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/Modelagem de banco de dados relacional entendendo SQL.pdf",
+      "programa": null,
+      "data": "2025-04-09",
+      "ano": "2025",
+      "horas": 6
+    },
+    {
+      "id": "sql-mysql",
+      "titulo": "SQL com MySQL: Manipule e Consulte Dados",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/SQL com MySQL manipule e consulte dados_pagina_1.jpg",
+      "pdf": "certificados_pdf/SQL com MySQL manipule e consulte dados.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-26",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "sql-joins",
+      "titulo": "SQL: Joins, Views e Transações",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/Realizando consultas com SQL Joins, Views e transações_pagina_1.jpg",
+      "pdf": "certificados_pdf/Realizando consultas com SQL Joins, Views e transações.pdf",
+      "programa": null,
+      "data": "2025-05-09",
+      "ano": "2025",
+      "horas": 10
+    },
+    {
+      "id": "sqlite-analise",
+      "titulo": "SQLite Online: Análise de Dados com SQL",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/SQLite online análise de dados com SQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/SQLite online análise de dados com SQL.pdf",
+      "programa": null,
+      "data": "2025-05-11",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "sqlite-instrucoes",
+      "titulo": "SQLite Online: Instruções SQL",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/SQLite online conhecendo instruções SQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/SQLite online conhecendo instruções SQL.pdf",
+      "programa": null,
+      "data": "2025-04-30",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "sqlite-consultas",
+      "titulo": "SQLite Online: Executando Consultas SQL",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/SQLite Online executando consultas SQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/SQLite Online executando consultas SQL.pdf",
+      "programa": null,
+      "data": "2025-04-30",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "mongodb",
+      "titulo": "MongoDB: Conhecendo um Banco de Dados NoSQL",
+      "categoria": "sql",
+      "emissor": "Alura",
+      "img": "certificados_img/MongoDB conhecendo um banco de dados NoSQL_pagina_1.jpg",
+      "pdf": "certificados_pdf/MongoDB conhecendo um banco de dados NoSQL.pdf",
+      "programa": null,
+      "data": "2025-04-10",
+      "ano": "2025",
+      "horas": 8
+    },
+    {
+      "id": "java-collections",
+      "titulo": "Java Collections: Dominando Listas, Sets e Mapas",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java Collections Dominando Listas, Sets e Mapas_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java Collections Dominando Listas, Sets e Mapas.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-17",
+      "ano": "2023",
+      "horas": 20
+    },
+    {
+      "id": "java-object-string",
+      "titulo": "Java e java.lang: Programe com a Classe Object e String",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java e java.lang programe com a classe Object e String_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java e java.lang programe com a classe Object e String.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-25",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "java-util",
+      "titulo": "Java e java.util: Coleções, Wrappers e Lambda Expressions",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java e java.util Coleções, Wrappers e Lambda expressions_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java e java.util Coleções, Wrappers e Lambda expressions.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-26",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "java-jdbc",
+      "titulo": "Java e JDBC: Trabalhando com um Banco de Dados",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java e JDBC trabalhando com um banco de dados_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java e JDBC trabalhando com um banco de dados.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-25",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "java-excecoes",
+      "titulo": "Java Exceções: Criar, Lançar e Controlar Exceções",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java Exceções aprenda a criar, lançar e controlar exceções_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java Exceções aprenda a criar, lançar e controlar exceções.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-19",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "java-jre-jdk",
+      "titulo": "Java JRE e JDK: Compile e Execute o seu Programa",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java JRE e JDK compile e execute o seu programa_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java JRE e JDK compile e execute o seu programa.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-12",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "java-oo",
+      "titulo": "Java OO: Entendendo a Orientação a Objetos",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java OO entendendo a Orientação a Objetos_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java OO entendendo a Orientação a Objetos.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-17",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "java-polimorfismo",
+      "titulo": "Java Polimorfismo: Herança e Interfaces",
+      "categoria": "java",
+      "emissor": "Alura",
+      "img": "certificados_img/Java Polimorfismo entenda herança e interfaces_pagina_1.jpg",
+      "pdf": "certificados_pdf/Java Polimorfismo entenda herança e interfaces.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-23",
+      "ano": "2023",
+      "horas": 16
+    },
+    {
+      "id": "js-logica1",
+      "titulo": "JavaScript e HTML: Lógica de Programação com Jogo",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript e HTML desenvolva um jogo e pratique lógica de programação_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript e HTML desenvolva um jogo e pratique lógica de programação.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-04",
+      "ano": "2022",
+      "horas": 16
+    },
+    {
+      "id": "js-logica2",
+      "titulo": "JavaScript e HTML: Lógica com Animações e Jogos",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript e HTML pratique lógica com desenhos, animações e um jogo_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript e HTML pratique lógica com desenhos, animações e um jogo.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-16",
+      "ano": "2022",
+      "horas": 10
+    },
+    {
+      "id": "js-linguagem",
+      "titulo": "JavaScript: Explorando a Linguagem",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript explorando a linguagem_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript explorando a linguagem.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 10
+    },
+    {
+      "id": "js-interfaces",
+      "titulo": "JavaScript: Interfaces e Herança em OO",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript interfaces e Herança em Orientação a Objetos_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript interfaces e Herança em Orientação a Objetos.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 12
+    },
+    {
+      "id": "js-dom",
+      "titulo": "JavaScript na Web: Manipulação do DOM",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript na Web manipule o DOM com JavaScript_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript na Web manipule o DOM com JavaScript.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 6
+    },
+    {
+      "id": "js-formularios",
+      "titulo": "JavaScript na Web: Validação de Formulários e HTML5",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript na Web validação de Formulários e HTML5_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript na Web validação de Formulários e HTML5.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "js-poo",
+      "titulo": "JavaScript: Programando a Orientação a Objetos",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JavaScript programando a Orientação a Objetos_pagina_1.jpg",
+      "pdf": "certificados_pdf/JavaScript programando a Orientação a Objetos.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 10
+    },
+    {
+      "id": "js-storage",
+      "titulo": "JS na Web: Armazenando Dados no Navegador",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JS na Web Armazenando dados no navegador_pagina_1.jpg",
+      "pdf": "certificados_pdf/JS na Web Armazenando dados no navegador.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "js-crud",
+      "titulo": "JS na Web: CRUD com JavaScript Assíncrono",
+      "categoria": "javascript",
+      "emissor": "Alura",
+      "img": "certificados_img/JS na web CRUD com JavaScript assíncrono_pagina_1.jpg",
+      "pdf": "certificados_pdf/JS na web CRUD com JavaScript assíncrono.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-08",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "arquitetura-css",
+      "titulo": "Arquitetura CSS: Descomplicando os Problemas",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/Arquitetura CSS descomplicando os problemas_pagina_1.jpg",
+      "pdf": "certificados_pdf/Arquitetura CSS descomplicando os problemas.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-05",
+      "ano": "2023",
+      "horas": 8
+    },
+    {
+      "id": "css-grid",
+      "titulo": "CSS Grid: Simplificando Layouts",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/CSS Grid simplificando layouts_pagina_1.jpg",
+      "pdf": "certificados_pdf/CSS Grid simplificando layouts.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-11-23",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "flexbox",
+      "titulo": "Flexbox: Posicione Elementos na Tela",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/Flexbox posicione elementos na tela_pagina_1.jpg",
+      "pdf": "certificados_pdf/Flexbox posicione elementos na tela.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-11-23",
+      "ano": "2022",
+      "horas": 9
+    },
+    {
+      "id": "html-css1",
+      "titulo": "HTML5 e CSS3 — Parte 1: Crie uma Página da Web",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/HTML5 e CSS3 parte 1 crie uma página da Web_pagina_1.jpg",
+      "pdf": "certificados_pdf/HTML5 e CSS3 parte 1 crie uma página da Web.pdf",
+      "programa": null,
+      "data": "2022-08-19",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "html-css2",
+      "titulo": "HTML5 e CSS3 — Parte 2: Posicionamento, Listas e Navegação",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/HTML5 e CSS3 parte 2 posicionamento, listas e navegação_pagina_1.jpg",
+      "pdf": "certificados_pdf/HTML5 e CSS3 parte 2 posicionamento, listas e navegação.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-24",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "html-css3",
+      "titulo": "HTML5 e CSS3 — Parte 3: Formulários e Tabelas",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/HTML5 e CSS3 parte 3 trabalhando com formulários e tabelas_pagina_1.jpg",
+      "pdf": "certificados_pdf/HTML5 e CSS3 parte 3 trabalhando com formulários e tabelas.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-25",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "html-css4",
+      "titulo": "HTML5 e CSS3 — Parte 4: Avançando no CSS",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/HTML5 e CSS3 parte 4 avançando no CSS_pagina_1.jpg",
+      "pdf": "certificados_pdf/HTML5 e CSS3 parte 4 avançando no CSS.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-25",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "layouts-responsivos",
+      "titulo": "Layouts Responsivos: Trabalhando com Mobile",
+      "categoria": "web",
+      "emissor": "Alura",
+      "img": "certificados_img/Layouts Responsivos trabalhando com layouts mobile_pagina_1.jpg",
+      "pdf": "certificados_pdf/Layouts Responsivos trabalhando com layouts mobile.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2023-01-03",
+      "ano": "2023",
+      "horas": 7
+    },
+    {
+      "id": "git-github",
+      "titulo": "Git e Github: Controle e Compartilhe seu Código",
+      "categoria": "outros",
+      "emissor": "Alura",
+      "img": "certificados_img/Git e Github controle e compartilhe seu código_pagina_1.jpg",
+      "pdf": "certificados_pdf/Git e Github controle e compartilhe seu código.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-08-31",
+      "ano": "2022",
+      "horas": 6
+    },
+    {
+      "id": "foco",
+      "titulo": "Foco: Trazendo Mais Resultados para o Dia a Dia",
+      "categoria": "outros",
+      "emissor": "Alura",
+      "img": "certificados_img/Foco trazendo mais resultados para o dia a dia_pagina_1.jpg",
+      "pdf": "certificados_pdf/Foco trazendo mais resultados para o dia a dia.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-07-27",
+      "ano": "2022",
+      "horas": 10
+    },
+    {
+      "id": "produtividade",
+      "titulo": "Produtividade — Parte 1: Estratégias para o Dia a Dia",
+      "categoria": "outros",
+      "emissor": "Alura",
+      "img": "certificados_img/Produtividade parte 1 estratégias para o dia a dia_pagina_1.jpg",
+      "pdf": "certificados_pdf/Produtividade parte 1 estratégias para o dia a dia.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-07-25",
+      "ano": "2022",
+      "horas": 6
+    },
+    {
+      "id": "habitos",
+      "titulo": "Hábitos: Da Produtividade às Metas Pessoais",
+      "categoria": "outros",
+      "emissor": "Alura",
+      "img": "certificados_img/Hábitos da produtividade às metas pessoais_pagina_1.jpg",
+      "pdf": "certificados_pdf/Hábitos da produtividade às metas pessoais.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-07-23",
+      "ano": "2022",
+      "horas": 8
+    },
+    {
+      "id": "linkedin",
+      "titulo": "LinkedIn: Como Fazer o seu Perfil Trabalhar para Você",
+      "categoria": "outros",
+      "emissor": "Alura",
+      "img": "certificados_img/LinkedIn Como fazer o seu perfil trabalhar para você_pagina_1.jpg",
+      "pdf": "certificados_pdf/LinkedIn Como fazer o seu perfil trabalhar para você.pdf",
+      "programa": "Oracle Next Education (ONE)",
+      "data": "2022-07-22",
+      "ano": "2022",
+      "horas": 4
+    }
+  ],
+  "servicos_rodape": "Não encontrou o que precisa? Fale comigo: se envolve dados, automação ou sistemas, a gente conversa.",
+  "busca": {
+    "Power BI e DAX": [
+      "power bi",
+      "dax"
+    ],
+    "Metabase": [
+      "metabase"
+    ],
+    "Tableau": [
+      "tableau"
+    ],
+    "Indicadores operacionais e de RH": [
+      "indicador",
+      "headcount",
+      "kpi"
+    ],
+    "Excel": [
+      "excel",
+      "planilha"
+    ],
+    "ETL/ELT": [
+      "etl",
+      "pipeline"
+    ],
+    "SQL analítico (Redshift, PostgreSQL, MySQL)": [
+      "sql",
+      "redshift",
+      "postgres",
+      "mysql"
+    ],
+    "Data Warehouse e Data Lake": [
+      "data warehouse",
+      "data lake",
+      "redshift"
+    ],
+    "Modelagem de dados": [
+      "modelagem"
+    ],
+    "Qualidade e conciliação de dados": [
+      "qualidade",
+      "concilia",
+      "divergên"
+    ],
+    "Python": [
+      "python"
+    ],
+    "n8n": [
+      "n8n"
+    ],
+    "Pipefy (GraphQL)": [
+      "pipefy",
+      "graphql"
+    ],
+    "APIs REST e webhooks": [
+      "api",
+      "webhook"
+    ],
+    "Idempotência e trilha de auditoria em fluxos": [
+      "idempot",
+      "auditoria"
+    ],
+    "Pandas e NumPy": [
+      "pandas",
+      "numpy"
+    ],
+    "Scikit-learn": [
+      "scikit"
+    ],
+    "TF-IDF e regressão logística": [
+      "tf-idf",
+      "regressão logística"
+    ],
+    "Validação cruzada": [
+      "validação cruzada",
+      "k-fold"
+    ],
+    "Random Forest, XGBoost e clustering (estudo)": [
+      "xgboost",
+      "random forest",
+      "cluster"
+    ],
+    "TypeScript e NestJS": [
+      "typescript",
+      "nestjs"
+    ],
+    "Prisma e PostgreSQL": [
+      "prisma",
+      "postgres"
+    ],
+    "Python com Flask e FastAPI": [
+      "flask",
+      "fastapi"
+    ],
+    "Autenticação JWT e RBAC": [
+      "jwt",
+      "papéis",
+      "permiss",
+      "acesso"
+    ],
+    "Testes com Vitest e pytest": [
+      "teste",
+      "vitest",
+      "pytest"
+    ],
+    "React e Vite": [
+      "react",
+      "vite"
+    ],
+    "TanStack Query": [
+      "tanstack"
+    ],
+    "react-hook-form e Zod": [
+      "zod",
+      "formulário"
+    ],
+    "Tailwind CSS": [
+      "tailwind"
+    ],
+    "HTML, CSS e JavaScript": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "AWS: EC2, RDS, S3, Redshift, Lambda, CloudWatch": [
+      "aws",
+      "ec2",
+      "rds",
+      "s3",
+      "lambda",
+      "cloudwatch",
+      "redshift"
+    ],
+    "Docker": [
+      "docker"
+    ],
+    "Caddy (proxy reverso)": [
+      "caddy"
+    ],
+    "GitHub Actions (CI/CD)": [
+      "github actions",
+      "deploy",
+      "ci "
+    ],
+    "Git e GitHub": [
+      "git"
+    ],
+    "Suporte N2 e investigação de incidentes": [
+      "n2",
+      "incidente",
+      "investiga"
+    ],
+    "Análise de logs": [
+      "log"
+    ],
+    "Runbooks e handover de plantão": [
+      "runbook",
+      "handover",
+      "plantão"
+    ],
+    "Redesenho de processos": [
+      "processo",
+      "revamp",
+      "fluxo"
+    ],
+    "Documentação operacional": [
+      "documenta",
+      "base de conhecimento"
+    ],
+    "SQL": [
+      "sql"
+    ],
+    "TypeScript": [
+      "typescript"
+    ],
+    "JavaScript": [
+      "javascript"
+    ],
+    "C#": [
+      "c#"
+    ],
+    "R": [
+      ", r,",
+      " r e "
+    ]
+  },
+  "cursos_total_horas": 558,
+  "estudando": [
+    {
+      "area": "Cibersegurança",
+      "status": "estudando agora",
+      "texto": "Aprender a atacar para saber defender: testes de invasão nos meus próprios sistemas, redes e criptografia.",
+      "itens": [
+        "Pentest em sistemas e aplicações próprios, em ambiente controlado",
+        "Redes: protocolos, segmentação, varredura e invasão em laboratório",
+        "Criptografia de redes e de comunicações",
+        "Hardening, gestão de segredos e revisão de segurança de código"
+      ]
+    },
+    {
+      "area": "Inteligência artificial por dentro",
+      "status": "estudando agora",
+      "texto": "Não só usar IA, mas entender como ela é construída: arquitetura, treinamento e os dados que a alimentam.",
+      "itens": [
+        "Arquitetura de redes neurais e de modelos de linguagem",
+        "Como um modelo é treinado, ajustado e avaliado",
+        "Engenharia de dados para IA: coleta, limpeza e preparação de bases de treino",
+        "Agentes, RAG e integração de modelos em sistemas reais"
+      ]
+    }
+  ],
+  "proximos": [
+    {
+      "area": "segurança",
+      "nome": "Auditoria dos meus próprios sistemas",
+      "texto": "Aplicar pentest e hardening nos projetos que já construí e documentar o que encontrei e corrigi."
+    },
+    {
+      "area": "IA e dados",
+      "nome": "Pipeline de dados para treinar um modelo",
+      "texto": "Montar do zero a coleta, a limpeza e o versionamento de uma base e treinar um modelo pequeno, explicando a arquitetura."
+    },
+    {
+      "area": "IA aplicada",
+      "nome": "Assistente sobre documentação operacional",
+      "texto": "Respostas sobre bases de conhecimento com RAG, fontes citadas e custo controlado."
+    },
+    {
+      "area": "Ventura Analytics",
+      "nome": "Segurança e IA para clientes",
+      "texto": "Levar revisão de segurança e IA aplicada para os projetos de dados e automação que entrego."
+    }
+  ],
+  "cambio": {
+    "_leia": "Reais por 1 unidade de cada moeda. Usado para mostrar os preços em dólar e euro (arredondados para cima, de 50 em 50). Atualize de tempos em tempos.",
+    "data": "2026-11-27",
+    "fonte": "Banco Central Europeu (via frankfurter.app)",
+    "USD": 5.4984,
+    "EUR": 6.0246
+  },
+  "idiomas": {
+    "fala": [
+      {
+        "nome": "Português (Brasil)",
+        "nivel": "Nativo"
+      },
+      {
+        "nome": "Português (Portugal)",
+        "nivel": "Leitura, escrita e conversação"
+      },
+      {
+        "nome": "Inglês",
+        "nivel": "Intermediário, com reuniões e chamadas"
+      }
+    ],
+    "escrita": [
+      {
+        "nome": "Espanhol",
+        "nivel": "Básico"
+      },
+      {
+        "nome": "Francês",
+        "nivel": "Básico"
+      },
+      {
+        "nome": "Italiano",
+        "nivel": "Básico"
+      },
+      {
+        "nome": "Japonês",
+        "nivel": "Básico"
+      }
+    ],
+    "nota": "Nos idiomas da segunda lista, trabalho por escrito, com apoio de tradução: e-mail, documentos e mensagens. Chamadas e reuniões, só em português ou inglês."
+  }
+}

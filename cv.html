@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo · Wendel Ventura</title>
+  <meta name="description" content="Currículo de Wendel Ventura por área de atuação, para leitura e impressão.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="assets/img/marca.svg">
+  <link rel="stylesheet" href="assets/css/cv.css?v=20261128r">
+</head>
+<body>
+  <div class="toolbar" id="toolbar">
+    <a href="index.html#curriculos" class="tb-link" data-i18n="cv.001">Voltar ao site</a>
+    <label class="tb-field">
+      <span data-i18n="cv.002">Versão</span>
+      <select id="area-select" aria-label="Versão do currículo" data-i18n-attr="aria-label|cv.005"></select>
+    </label>
+    <label class="tb-field">
+      <span data-i18n="cv.lang">Idioma</span>
+      <select id="lang-select" aria-label="Idioma" data-i18n-attr="aria-label|cv.lang.aria"></select>
+    </label>
+    <a id="pdf-link" class="tb-btn" href="#" data-i18n="cv.003">Baixar PDF</a>
+  </div>
+
+  <main class="page" id="cv" aria-live="polite">
+    <p data-i18n="cv.004">Carregando…</p>
+  </main>
+
+  <script src="assets/js/i18n.js?v=20261128r"></script>
+  <script src="assets/js/dados.js?v=20261128r"></script>
+  <script src="assets/js/cv.js?v=20261128r"></script>
+</body>
+</html>
